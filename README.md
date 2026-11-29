@@ -10,6 +10,7 @@
 <details open>
 <summary><strong>On this page</strong></summary>
 
+- [Cognitive physics, metacognition and Substance D](#cognitive-physics-metacognition-and-substance-d)
 - [Interactive laboratory directory](#interactive-laboratory-directory)
 - [Documents](#documents)
 - [Research companions and supporting documents](#research-companions-and-supporting-documents)
@@ -45,6 +46,18 @@ For the network-wide subject menu and evidence boundaries, start with the [EFMW 
 **Progression:** proposed mechanism → falsifiable test → negative result → introspection concept → prospective independent benchmark. This is an intellectual dependency map, **not** a proof of an EFMW-specific physical mechanism or an independently demonstrated auditing advantage.
 
 **Monitoring benchmarks:** [EXP-001–003 evidence and limitations](https://github.com/enuminous/EFMW-EXP-001/blob/main/EVIDENCE_INDEX.md) traces the frozen results, benign-pulse failure and exploratory variance-fault reversal.
+
+## Cognitive physics, metacognition and Substance D
+
+**28 November 2026 — research progression:** synthetic cognitive perturbation → contextual warrant → recursive framework revision → bounded foundational corrigibility test.
+
+- **[EFMW-LOG-001 — Foundational Corrigibility Under Recursive Expansion](EFMW-LOG-001-Foundational-Corrigibility-Under-Recursive-Expansion.md)** — Proposed bounded challenge protocol; thresholds not frozen; NOT RUN.
+- **[Substance D: From Logos to Über-Logos](EFMW-Substance-D-From-Logos-to-Uber-Logos-2026-11-28.md)** — Conceptual hierarchy, contraction principle and false fixed-point counterexample; no empirical validation.
+- **[EFMW-CS-001 — The False Alarm Problem](EFMW-CS-001-False-Alarms-and-Contextual-Warrant-2026-11-28.md)** — Single observed contextual-warrant failure; internal cause unresolved; mitigation benchmark not run.
+- **[Plasticity Is Not Truth — PSY-001–008](EFMW-PSY-001-008-Recursive-Cognitive-Coherence.md)** — Exploratory synthetic results; independent replay and biological validation pending.
+- **[Mushrooms research archive](https://github.com/enuminous/Mushrooms)** · [Interactive laboratory source](https://github.com/enuminous/Mushrooms/blob/main/index.html) · [GitHub Pages address](https://enuminous.github.io/Mushrooms/) — PSY-001–016 scripts and 15 historical CSV exports; PSY-001 has no historical CSV. PSY-017 NOT RUN. Visualizations are illustrative; Pages deployment not independently checked.
+
+**Evidence boundary:** No human data, drug administration, receptor model or clinical validation. Plasticity levels are not doses. Substance D is a conceptual framework, not a chemical or validated cognitive mechanism. Accuracy, coverage and useful output must be evaluated jointly.
 
 ## Interactive laboratory directory
 
