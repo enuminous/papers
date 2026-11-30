@@ -43,6 +43,8 @@ For determinants normalized by μ², local log partition-function scale derivati
 ## QG-040 — Finite topology ambiguity
 Adding θ∫E₄ dV leaves local classical equations unchanged on closed four-manifolds but multiplies the relative saddle weight by exp(−64π²θ). Thus local field equations and spectra do not uniquely determine relative topology weights without finite coupling data.
 
+This Gauss–Bonnet saddle factor rederives a known result. For the same closed Euclidean saddles, S⁴ and S²×S², [Maulik Parikh, *Phys. Rev. D* **84**, 044048 (2011)](https://doi.org/10.1103/PhysRevD.84.044048), [Eq. (12)](https://arxiv.org/pdf/0909.3307#page=5), obtains the factor exp(4πα/G). In Parikh’s Euclidean action convention, θ = −α/(16πG), so this is exactly exp(−64π²θ). Parikh omits the fluctuation prefactor, so this precedent neither verifies nor rules out the separate candidate prefactor correction in QG-042.
+
 ## QG-041 — Contour obstruction
 A local quadratic spectrum does not specify the global integration cycle or its thimble coefficients. Absolute physical saddle normalization remains unresolved.
 
