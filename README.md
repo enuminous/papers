@@ -1,5 +1,7 @@
 # eNuminous papers
 
+> **Funding disclosure correction · December 1, 2026:** [An Application Is Not an Award — A Mea Culpa](An-Application-Is-Not-an-Award-A-Mea-Culpa-2026-12-01.md). Pending requests are not confirmed funding. Public statement of the submission-control failure, evidence boundaries and proposed corrective requirements.
+
 > **Research corrigendum · November 30, 2026:** [Five-family EFMW error-propagation correction](https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md). Historical full-vector gluing and literal source/action equivalence are superseded; Millennium-problem verification claims are withdrawn; different historical EFMW equations are not established as equivalent; EXP-001 reporting follows the frozen reconciliation. Original papers are preserved for provenance. Dependent unconditional claims require distinct valid evidence; no exhaustive portfolio correction is asserted.
 
 <!-- ENUMINOUS-UNIFIED-NAV:START -->
