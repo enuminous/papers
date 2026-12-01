@@ -1,0 +1,83 @@
+{
+  "id": "SD-001A",
+  "arithmetic": "exact integer coefficients in Z[phi]; no floating point geometry",
+  "icosahedron": {
+    "vertices": 12,
+    "antipodalPairs": 6,
+    "edges": 30,
+    "degrees": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  "configuration": {
+    "count": 64,
+    "distinctProjectedPoints": 64,
+    "centralSymmetry": true,
+    "originPresent": false,
+    "hypercubeEdges": 192,
+    "triangles": 0
+  },
+  "zonotope": {
+    "facets": 30,
+    "vertices": 32,
+    "edges": 60,
+    "nonHullPoints": 32
+  },
+  "tetrahedralBarycentricLattice": [
+    {
+      "m": 0,
+      "vertices": 1
+    },
+    {
+      "m": 1,
+      "vertices": 4
+    },
+    {
+      "m": 2,
+      "vertices": 10
+    },
+    {
+      "m": 3,
+      "vertices": 20
+    },
+    {
+      "m": 4,
+      "vertices": 35
+    },
+    {
+      "m": 5,
+      "vertices": 56
+    },
+    {
+      "m": 6,
+      "vertices": 84
+    },
+    {
+      "m": 7,
+      "vertices": 120
+    }
+  ],
+  "groupings": {
+    "perfectMatchings": 15,
+    "invariantUnderFiveCycle": 0,
+    "fourSymbolWords": 64,
+    "fourSymbolHammingEdges": 288
+  },
+  "recursiveTetrahedra": {
+    "depth": 3,
+    "cells": 64,
+    "distinctCornerVertices": 130
+  },
+  "scope": "Counts and obstructions for specified constructions only; actual Blueprint Filter incidence not supplied."
+}
