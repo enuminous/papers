@@ -1,0 +1,151 @@
+{
+  "id": "SD-001B",
+  "arithmetic": "exact bounded integer and Z[phi] arithmetic",
+  "standing": {
+    "primitiveUnorientedDirections": 289,
+    "uniqueMatching": 249,
+    "uniqueOrderedOrientedFrame": 216,
+    "minimizerMultiplicity": {
+      "1": 249,
+      "4": 36,
+      "9": 4
+    },
+    "allDirectionsSameMatchingUnderReversal": 289,
+    "icosahedralGraphAutomorphisms": 120,
+    "matchingCovarianceChecks": 34680,
+    "orderedFrameCovarianceChecks": 25920,
+    "labelCovarianceChecks": 7680,
+    "sample": {
+      "direction": [
+        1,
+        -4,
+        -4
+      ],
+      "frame": [
+        [
+          4,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ]
+    },
+    "special": {
+      "vertexAxis": {
+        "minimizingMatchings": 15,
+        "uniqueOrderedOrientedFrame": false
+      },
+      "edgeMidpoint": {
+        "minimizingMatchings": 1,
+        "uniqueOrderedOrientedFrame": false
+      },
+      "faceNormal": {
+        "minimizingMatchings": 9,
+        "uniqueOrderedOrientedFrame": false
+      }
+    }
+  },
+  "ego": {
+    "sharedLabels": 64,
+    "distinctProjectedPositions": 37,
+    "hullVertices": [
+      [
+        -3,
+        0
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        -3,
+        3
+      ]
+    ],
+    "preimageMultiplicity": {
+      "1": 18,
+      "2": 12,
+      "3": 6,
+      "4": 1
+    }
+  },
+  "source": {
+    "levels": [
+      {
+        "depth": 0,
+        "cells": 1,
+        "vertices": 4,
+        "volumeUnits": 262144
+      },
+      {
+        "depth": 1,
+        "cells": 4,
+        "vertices": 5,
+        "volumeUnits": 262144
+      },
+      {
+        "depth": 2,
+        "cells": 16,
+        "vertices": 9,
+        "volumeUnits": 262144
+      },
+      {
+        "depth": 3,
+        "cells": 64,
+        "vertices": 25,
+        "volumeUnits": 262144
+      }
+    ],
+    "distinctCellCenters": 64,
+    "externalFaces": 4,
+    "internalFaces": 126,
+    "faceAdjacencyDegreeHistogram": {
+      "3": 4,
+      "4": 60
+    },
+    "faceAdjacencyTriangles": 64,
+    "connected": true,
+    "cellContactGraphEdges": 126,
+    "volumePreserved": true
+  },
+  "comparison": {
+    "Q6": {
+      "vertices": 64,
+      "edges": 192,
+      "degree": 6,
+      "triangles": 0
+    },
+    "faceAdjacencyIsQ6": false
+  },
+  "scope": "Candidate observer-dependent rendering and full-volume cell subdivision; Blueprint node/valve type and incidence not established."
+}
