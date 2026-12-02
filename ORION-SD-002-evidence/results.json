@@ -1,0 +1,167 @@
+{
+  "binary": {
+    "adjacency_agreement_pairs": 1824,
+    "all_unordered_pairs": 2016,
+    "cyclic_edges": 192,
+    "graph_isomorphism_via_encoding": false,
+    "preserved_cyclic_edges": 96,
+    "roundtrips_each_direction": 64
+  },
+  "breath_operations": {
+    "identity_checks": 192,
+    "if_each_valve_has_independent_phase": 1728,
+    "if_independent_phase_is_an_extra_coordinate": 192,
+    "inverse_checks": 192
+  },
+  "date": "2026-12-02",
+  "experiment": "ORION-SD-002",
+  "graph_metrics": {
+    "arbitrary_change_K4_product": {
+      "components": 1,
+      "degree_histogram": {
+        "9": 64
+      },
+      "diameter": 3,
+      "edges": 288,
+      "has_K4": true,
+      "triangles": 192,
+      "vertices": 64
+    },
+    "binary_Q6": {
+      "components": 1,
+      "degree_histogram": {
+        "6": 64
+      },
+      "diameter": 6,
+      "edges": 192,
+      "has_K4": false,
+      "triangles": 0,
+      "vertices": 64
+    },
+    "cyclic_C4_product": {
+      "components": 1,
+      "degree_histogram": {
+        "6": 64
+      },
+      "diameter": 6,
+      "edges": 192,
+      "has_K4": false,
+      "triangles": 0,
+      "vertices": 64
+    },
+    "independent_simultaneous_breath": {
+      "components": 1,
+      "degree_histogram": {
+        "26": 64
+      },
+      "diameter": 2,
+      "edges": 832,
+      "has_K4": true,
+      "triangles": 2816,
+      "vertices": 64
+    },
+    "linear_P4_product": {
+      "components": 1,
+      "degree_histogram": {
+        "3": 8,
+        "4": 24,
+        "5": 24,
+        "6": 8
+      },
+      "diameter": 9,
+      "edges": 144,
+      "has_K4": false,
+      "triangles": 0,
+      "vertices": 64
+    },
+    "synchronized_breath": {
+      "components": 16,
+      "degree_histogram": {
+        "2": 64
+      },
+      "diameter": null,
+      "edges": 64,
+      "has_K4": false,
+      "triangles": 0,
+      "vertices": 64
+    }
+  },
+  "gray": {
+    "adjacency_agreement_pairs": 2016,
+    "all_unordered_pairs": 2016,
+    "cyclic_edges": 192,
+    "graph_isomorphism_via_encoding": true,
+    "preserved_cyclic_edges": 192,
+    "roundtrips_each_direction": 64
+  },
+  "icosahedron_symmetry": {
+    "antipodal_axes": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "distinct_axis_actions": 60,
+    "edges": 30,
+    "globally_invariant_pairings": 0,
+    "graph_automorphisms": 120,
+    "order_5_axis_permutation": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      1
+    ],
+    "pairing_orbit_sizes": [
+      5,
+      10
+    ],
+    "pairings": 15,
+    "pairings_fixed_by_order_5": 0,
+    "vertices": 12
+  },
+  "status": {
+    "actual_blueprint_filter_geometry": "UNRESOLVED",
+    "count_and_gray_bijection": "PASS",
+    "equal_weight_tetrahedral_embedding_injective": "FAIL",
+    "graph_equivalence_for_gray_cyclic_surrogate": "PASS",
+    "lean_kernel_check": "NOT RUN",
+    "ordinary_binary_preserves_cyclic_adjacency": "FAIL",
+    "physical_validation": "NOT TESTED",
+    "unique_axis_pairing_from_icosahedral_symmetry": "FAIL",
+    "unique_transition_graph_from_count": "FAIL"
+  },
+  "tetrahedral_geometry_surrogate": {
+    "colliding_unordered_pairs": 96,
+    "distinct_equal_weight_barycentres": 20,
+    "multiplicity_histogram": {
+      "1": 4,
+      "3": 12,
+      "6": 4
+    },
+    "ordered_triples": 64,
+    "uniform_tetrahedral_grid_points_n5": 56,
+    "uniform_tetrahedral_grid_points_n6": 84
+  }
+}
