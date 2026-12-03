@@ -1,0 +1,337 @@
+{
+  "experiment": "ORION-MMP-003",
+  "method": "deterministic exhaustive small instances; fixed-seed large cases",
+  "checks": 114236,
+  "failures": 0,
+  "exhaustiveTargets": 2040,
+  "membershipOracleCalls": 2100156,
+  "exhaustiveCNFValuations": 87360,
+  "smallCNFAssignments": 18424,
+  "largeTargets": 108,
+  "exhaustive": [
+    {
+      "n": 3,
+      "N": 8,
+      "targets": 8,
+      "cnfClauses": 6,
+      "oracle": {
+        "sum": 35,
+        "worst": 7,
+        "mean": 4.375
+      },
+      "reverse": {
+        "sum": 35,
+        "worst": 7,
+        "mean": 4.375
+      },
+      "nonlinearChart": {
+        "sum": 35,
+        "worst": 7,
+        "mean": 4.375
+      },
+      "maxPropagationInspections": 23,
+      "maxIndexLiterals": 14,
+      "residualQueries": 3,
+      "inverseGates": 2,
+      "cnfValuationsChecked": 64
+    },
+    {
+      "n": 4,
+      "N": 16,
+      "targets": 16,
+      "cnfClauses": 10,
+      "oracle": {
+        "sum": 135,
+        "worst": 15,
+        "mean": 8.4375
+      },
+      "reverse": {
+        "sum": 135,
+        "worst": 15,
+        "mean": 8.4375
+      },
+      "nonlinearChart": {
+        "sum": 135,
+        "worst": 15,
+        "mean": 8.4375
+      },
+      "maxPropagationInspections": 47,
+      "maxIndexLiterals": 26,
+      "residualQueries": 4,
+      "inverseGates": 4,
+      "cnfValuationsChecked": 256
+    },
+    {
+      "n": 5,
+      "N": 32,
+      "targets": 32,
+      "cnfClauses": 14,
+      "oracle": {
+        "sum": 527,
+        "worst": 31,
+        "mean": 16.46875
+      },
+      "reverse": {
+        "sum": 527,
+        "worst": 31,
+        "mean": 16.46875
+      },
+      "nonlinearChart": {
+        "sum": 527,
+        "worst": 31,
+        "mean": 16.46875
+      },
+      "maxPropagationInspections": 71,
+      "maxIndexLiterals": 38,
+      "residualQueries": 5,
+      "inverseGates": 6,
+      "cnfValuationsChecked": 1024
+    },
+    {
+      "n": 6,
+      "N": 64,
+      "targets": 64,
+      "cnfClauses": 18,
+      "oracle": {
+        "sum": 2079,
+        "worst": 63,
+        "mean": 32.484375
+      },
+      "reverse": {
+        "sum": 2079,
+        "worst": 63,
+        "mean": 32.484375
+      },
+      "nonlinearChart": {
+        "sum": 2079,
+        "worst": 63,
+        "mean": 32.484375
+      },
+      "maxPropagationInspections": 95,
+      "maxIndexLiterals": 50,
+      "residualQueries": 6,
+      "inverseGates": 8,
+      "cnfValuationsChecked": 4096
+    },
+    {
+      "n": 7,
+      "N": 128,
+      "targets": 128,
+      "cnfClauses": 22,
+      "oracle": {
+        "sum": 8255,
+        "worst": 127,
+        "mean": 64.4921875
+      },
+      "reverse": {
+        "sum": 8255,
+        "worst": 127,
+        "mean": 64.4921875
+      },
+      "nonlinearChart": {
+        "sum": 8255,
+        "worst": 127,
+        "mean": 64.4921875
+      },
+      "maxPropagationInspections": 119,
+      "maxIndexLiterals": 62,
+      "residualQueries": 7,
+      "inverseGates": 10,
+      "cnfValuationsChecked": 16384
+    },
+    {
+      "n": 8,
+      "N": 256,
+      "targets": 256,
+      "cnfClauses": 26,
+      "oracle": {
+        "sum": 32895,
+        "worst": 255,
+        "mean": 128.49609375
+      },
+      "reverse": {
+        "sum": 32895,
+        "worst": 255,
+        "mean": 128.49609375
+      },
+      "nonlinearChart": {
+        "sum": 32895,
+        "worst": 255,
+        "mean": 128.49609375
+      },
+      "maxPropagationInspections": 143,
+      "maxIndexLiterals": 74,
+      "residualQueries": 8,
+      "inverseGates": 12,
+      "cnfValuationsChecked": 65536
+    },
+    {
+      "n": 9,
+      "N": 512,
+      "targets": 512,
+      "cnfClauses": 30,
+      "oracle": {
+        "sum": 131327,
+        "worst": 511,
+        "mean": 256.498046875
+      },
+      "reverse": {
+        "sum": 131327,
+        "worst": 511,
+        "mean": 256.498046875
+      },
+      "nonlinearChart": {
+        "sum": 131327,
+        "worst": 511,
+        "mean": 256.498046875
+      },
+      "maxPropagationInspections": 167,
+      "maxIndexLiterals": 86,
+      "residualQueries": 9,
+      "inverseGates": 14,
+      "cnfValuationsChecked": 0
+    },
+    {
+      "n": 10,
+      "N": 1024,
+      "targets": 1024,
+      "cnfClauses": 34,
+      "oracle": {
+        "sum": 524799,
+        "worst": 1023,
+        "mean": 512.4990234375
+      },
+      "reverse": {
+        "sum": 524799,
+        "worst": 1023,
+        "mean": 512.4990234375
+      },
+      "nonlinearChart": {
+        "sum": 524799,
+        "worst": 1023,
+        "mean": 512.4990234375
+      },
+      "maxPropagationInspections": 191,
+      "maxIndexLiterals": 98,
+      "residualQueries": 10,
+      "inverseGates": 16,
+      "cnfValuationsChecked": 0
+    }
+  ],
+  "scalable": [
+    {
+      "n": 16,
+      "targets": 12,
+      "cnfClauses": 58,
+      "inverseGates": 28,
+      "inputBits": 16,
+      "outputBits": 16,
+      "coordinateQueries": 16,
+      "oracleWorstCaseFormula": "2^16-1",
+      "maxIndexLiterals": 170,
+      "maxPropagationInspections": 335
+    },
+    {
+      "n": 32,
+      "targets": 12,
+      "cnfClauses": 122,
+      "inverseGates": 60,
+      "inputBits": 32,
+      "outputBits": 32,
+      "coordinateQueries": 32,
+      "oracleWorstCaseFormula": "2^32-1",
+      "maxIndexLiterals": 362,
+      "maxPropagationInspections": 719
+    },
+    {
+      "n": 64,
+      "targets": 12,
+      "cnfClauses": 250,
+      "inverseGates": 124,
+      "inputBits": 64,
+      "outputBits": 64,
+      "coordinateQueries": 64,
+      "oracleWorstCaseFormula": "2^64-1",
+      "maxIndexLiterals": 746,
+      "maxPropagationInspections": 1487
+    },
+    {
+      "n": 128,
+      "targets": 12,
+      "cnfClauses": 506,
+      "inverseGates": 252,
+      "inputBits": 128,
+      "outputBits": 128,
+      "coordinateQueries": 128,
+      "oracleWorstCaseFormula": "2^128-1",
+      "maxIndexLiterals": 1514,
+      "maxPropagationInspections": 3023
+    },
+    {
+      "n": 256,
+      "targets": 12,
+      "cnfClauses": 1018,
+      "inverseGates": 508,
+      "inputBits": 256,
+      "outputBits": 256,
+      "coordinateQueries": 256,
+      "oracleWorstCaseFormula": "2^256-1",
+      "maxIndexLiterals": 3050,
+      "maxPropagationInspections": 6095
+    },
+    {
+      "n": 512,
+      "targets": 12,
+      "cnfClauses": 2042,
+      "inverseGates": 1020,
+      "inputBits": 512,
+      "outputBits": 512,
+      "coordinateQueries": 512,
+      "oracleWorstCaseFormula": "2^512-1",
+      "maxIndexLiterals": 6122,
+      "maxPropagationInspections": 12239
+    },
+    {
+      "n": 1024,
+      "targets": 12,
+      "cnfClauses": 4090,
+      "inverseGates": 2044,
+      "inputBits": 1024,
+      "outputBits": 1024,
+      "coordinateQueries": 1024,
+      "oracleWorstCaseFormula": "2^1024-1",
+      "maxIndexLiterals": 12266,
+      "maxPropagationInspections": 24527
+    },
+    {
+      "n": 2048,
+      "targets": 12,
+      "cnfClauses": 8186,
+      "inverseGates": 4092,
+      "inputBits": 2048,
+      "outputBits": 2048,
+      "coordinateQueries": 2048,
+      "oracleWorstCaseFormula": "2^2048-1",
+      "maxIndexLiterals": 24554,
+      "maxPropagationInspections": 49103
+    },
+    {
+      "n": 4096,
+      "targets": 12,
+      "cnfClauses": 16378,
+      "inverseGates": 8188,
+      "inputBits": 4096,
+      "outputBits": 4096,
+      "coordinateQueries": 4096,
+      "oracleWorstCaseFormula": "2^4096-1",
+      "maxIndexLiterals": 49130,
+      "maxPropagationInspections": 98255
+    }
+  ],
+  "verdict": {
+    "restrictedMembershipQueryLowerBound": "PASS (analytic plus exhaustive checks)",
+    "chartIndependence": "PASS for public bijections; exhaustive identity/reversal/nonlinear examples",
+    "hardnessAfterExplicitAccess": "FAIL (linear-size exact inverse and unit propagation)",
+    "p_vs_np": "UNRESOLVED"
+  }
+}

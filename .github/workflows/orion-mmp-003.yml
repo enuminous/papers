@@ -1,0 +1,27 @@
+name: ORION MMP-003 access-cost replay
+on:
+  push:
+    paths:
+      - 'ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md'
+      - 'ORION-MMP-003-evidence/**'
+      - '.github/workflows/orion-mmp-003.yml'
+  pull_request:
+    paths:
+      - 'ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md'
+      - 'ORION-MMP-003-evidence/**'
+      - '.github/workflows/orion-mmp-003.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check ORION-MMP-003-evidence/run.mjs
+      - run: node ORION-MMP-003-evidence/run.mjs > /tmp/orion-mmp-003.json
+      - run: diff -u ORION-MMP-003-evidence/results.json /tmp/orion-mmp-003.json
+      - run: cat /tmp/orion-mmp-003.json
