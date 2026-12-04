@@ -1,0 +1,26 @@
+name: MRPE-Q001 reproducibility replay
+on:
+  push:
+    paths:
+      - 'MRPE-Q001-Physical-Representation-and-Computational-Complexity-2026-12-03.md'
+      - 'research/mrpe-q001/**'
+      - '.github/workflows/mrpe-q001.yml'
+  pull_request:
+    paths:
+      - 'MRPE-Q001-Physical-Representation-and-Computational-Complexity-2026-12-03.md'
+      - 'research/mrpe-q001/**'
+      - '.github/workflows/mrpe-q001.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check research/mrpe-q001/run.mjs
+      - run: node research/mrpe-q001/run.mjs > /tmp/mrpe-q001-replay.json
+      - run: node research/mrpe-q001/verify.mjs research/mrpe-q001/results.json /tmp/mrpe-q001-replay.json
