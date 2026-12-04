@@ -1,0 +1,9 @@
+Evaluations 192 caps 0
+xor_sat A solved 24 no search 0 total_proxy 162240 median_nodes 7.0 rows 0
+xor_sat C solved 24 no search 0 total_proxy 435772 median_nodes 17.0 rows 0
+xor_sat D solved 24 no search 0 total_proxy 439804 median_nodes 17.0 rows 0
+xor_sat F solved 24 no search 0 total_proxy 439804 median_nodes 17.0 rows 0
+xor_unsat A solved 24 no search 0 total_proxy 351155 median_nodes 15.0 rows 0
+xor_unsat C solved 24 no search 0 total_proxy 770325 median_nodes 36.0 rows 0
+xor_unsat D solved 24 no search 0 total_proxy 774357 median_nodes 36.0 rows 0
+xor_unsat F solved 24 no search 0 total_proxy 774357 median_nodes 36.0 rows 0

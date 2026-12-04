@@ -1,0 +1,17 @@
+xor_sat n=10 complete
+xor_sat n=14 complete
+xor_sat n=18 complete
+xor_sat n=22 complete
+xor_unsat n=10 complete
+xor_unsat n=14 complete
+xor_unsat n=18 complete
+xor_unsat n=22 complete
+mixed n=10 complete
+mixed n=14 complete
+mixed n=18 complete
+mixed n=22 complete
+random3sat n=10 complete
+random3sat n=14 complete
+random3sat n=18 complete
+random3sat n=22 complete
+Completed 576 arm evaluations in 1.158 seconds
