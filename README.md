@@ -112,6 +112,8 @@ Research papers, proposals, theorem discussions and experimental plans. Browse t
 
 ## Documents
 
+- **[The Signed-Memory Identity: Exact Equivalence, Cancellation, and the Limits of Recursive Inference](The-Signed-Memory-Identity-Equivalence-Cancellation-and-Cognition-2026-12-04.md)** — 4 December 2026. Mathematical paper: finite-history proof, cancellation, information loss, matched-EWMA equivalence, Sutherland's exploratory boundary, and falsifiable human-cognition tests. No new benchmark run or human data.
+
 - **[QG-037–042 — Semiclassical closure and underdetermination](QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md)** — November 29, 2026. Terminal analytical record: exceptional modes, geometric measure, curvature counterterms, heat-kernel coefficients and finite topology/contour obstructions. Logical stop accepted; full RG closure and independent spectral replication remain unresolved.
 
 - **[Monolithic Zoo audit of the Alpöge RH reconstruction](RH-Reconstruction-Zoo-Audit-2026-11-24.md)** · November 24, 2026. All 868,718 published ownership entries match source locations. Seven literature-table rows contain export errors, and §18.3 leaves the manuscript’s uniform chain estimates open. [PDF](RH-Reconstruction-Zoo-Audit-2026-11-24.pdf) · [Replay evidence and full Zoo roster](research/rh-reconstruction-zoo-2026-11-24/RH-Reconstruction-Zoo-Evidence.zip)
