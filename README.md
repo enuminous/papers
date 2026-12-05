@@ -112,6 +112,8 @@ Research papers, proposals, theorem discussions and experimental plans. Browse t
 
 ## Documents
 
+- **[C1-GRAV-001 — Pulsar Decay, Positive Energy, and Driven Vector Resonance](C1-GRAV-001-Pulsar-Decay-Positive-Energy-and-Vector-Resonance-2026-12-04.md)** — Calculated December 4; published December 5, 2026. Three bounded model calculations: toy scalar-tensor pulsar decay, a conditional positive-energy theorem application, and prescribed-pump vector resonance in a separately declared extension. **20 numerical gates and 3 symbolic checks passed; no observational fit, experimental validation, full nonlinear vector-star evolution, or new physical law is claimed.** [Code and evidence](research/c1-grav-001/) · [Replay ZIP](research/c1-grav-001/C1-GRAV-001-Reproducible-Research.zip).
+
 - **[The Signed-Memory Identity: Exact Equivalence, Cancellation, and the Limits of Recursive Inference](The-Signed-Memory-Identity-Equivalence-Cancellation-and-Cognition-2026-12-04.md)** — 4 December 2026. Mathematical paper: finite-history proof, cancellation, information loss, matched-EWMA equivalence, Sutherland's exploratory boundary, and falsifiable human-cognition tests. No new benchmark run or human data.
 
 - **[QG-037–042 — Semiclassical closure and underdetermination](QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md)** — November 29, 2026. Terminal analytical record: exceptional modes, geometric measure, curvature counterterms, heat-kernel coefficients and finite topology/contour obstructions. Logical stop accepted; full RG closure and independent spectral replication remain unresolved.

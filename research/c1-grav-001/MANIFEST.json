@@ -1,0 +1,20 @@
+{
+  "AUDIT.md": "dd1ffa6eb3cd572cdc828c6a158bf82f130e7a37ce01567aefcf22fce7496483",
+  "DERIVATIONS.md": "9bb5888228a41b05c5004a3e30685d8ed44c8ba5b5227bfbf7d40315c0d4d455",
+  "FINDINGS.md": "6ccdd2b5bbd081b61fcc65604d1e6d80b1de45f8d1304352f2bc8b7775021a3b",
+  "PROTOCOL.md": "8932222da0787a6895d818fabd4f337c7c189020416796c9ff96126f178e66ac",
+  "README.md": "6108d5691ae80e1c49dd963c9d53d398b45ed21aa36b2374c56ee02f0d678c10",
+  "build_report.py": "4748099fa698f31183c241836ec370ec24774cd72c753ada64d48f5d9cb4f93a",
+  "requirements.txt": "6eadd5750ad4ac421433314852a6c96f49ca2c61c3cec9fef89fb83ae7b7ef8e",
+  "results/dipole_threshold_kinematics.csv": "84d62771a8a6546d9c6e5cf39dc43afc97c077b21e9874b79782fd0c0643760f",
+  "results/energy_profile.csv": "a18d18b02b57a402bf5a10f2a5659ac5d6251d4a7be515368b3cb88664c73484",
+  "results/floquet_scan.csv": "a2aa50ba8751751b697f3c215b5eeaa22c212e9747726b4ad7ca2ebe6ff6cbbd",
+  "results/overview.png": "d16b4c65c62b7d3db422d855b824d7eb423da77a152c034dff958c0aae22e719",
+  "results/results.json": "330390357162b51a0462e34c28dee486008be8f29743f491c951643d348e3a7b",
+  "results/symbolic_checks.json": "e4841427ea810f5d1b462bdb830438e90cce21ad55f34d08708f59f57b0e1793",
+  "results/vector_pump.csv": "42e638d213b13e26f65fadf6b1c46eb987beeaf67bdf8bbdb72a2da173a3bcea",
+  "run.log": "1b1c3012caaaedf2288e8ce5b0210f34528216f46c85db49a40860e84e7d2342",
+  "run.py": "fb2cdfcfe105f0e269deaf6e96cf37e5e27edd94481ade5522985353e5660f71",
+  "stellar_solver.py": "96205ebaf0de0f2230f1c96f91ab43f2c125ac5375a4e50a1ce059322e08ca5c",
+  "symbolic_checks.py": "eb1aab5d2d6f2145e1f16e58fc549384f43947f447b9987cfe3af61d1462b2f1"
+}
