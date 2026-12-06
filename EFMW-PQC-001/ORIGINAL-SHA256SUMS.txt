@@ -1,0 +1,9 @@
+# SHA-256 values measured from the original local execution files before publication.
+# The JSON, per-system CSV and ZIP are original-archive artifacts, not committed here.
+d74ddb8d5b5cc09a5092a8d30b8c5332265364909d536ab43d6cb02eda684c5e  PROTOCOL.md
+4a29a6bba2b76997313f20dc1339da3e6827010885b668dcd052c3b7a5df5a49  REPORT.md
+3b20fb84ceaa24a56003b935dc3e86583bf25a8102efd17b87f49a74a1485db7  per_system.csv
+552d75bbefc8cf35f26d5b5da73add526f3b8a83889ed3c1d4a63c0f8d3b4f26  results.csv
+93672014598a722c99512f24f0fe9d9b974b2a0a16b0136bdfb9b0b788061688  results.json
+4a466db49e44652d92869732669d2abcf1e60d351d3e722a3be241e58f09ef04  run.py
+79b5b1a40214e1fc4a5169b3b02322342cca8e996f7e2d44bf0fe3ac2f905e61  EFMW-PQC-001-reproducibility.zip
