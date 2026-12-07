@@ -112,6 +112,8 @@ Research papers, proposals, theorem discussions and experimental plans. Browse t
 
 ## Documents
 
+- [EFMW-STOP-001 — The Skynet-o-meter](EFMW-STOP-001-What-Still-Happens-After-Stop.md) measures durable writes after an operator requests and acknowledges a stop. [Interactive meter and reproducibility lab](research/efmw-stop-001/README.md).
+
 - **[EFMW Roundtripping from Model Critique to Reproducible Correction](EFMW-Roundtripping-From-Model-Critique-to-Reproducible-Correction-2026-12-06.md)** · December 6, 2026. Methods paper tracing how formal checks, external replay and a matched conventional comparison changed three public research claims. Includes a fresh calculation from the archived EXP-003 per-seed observations.
 
 - **[C1-GRAV-001 — Pulsar Decay, Positive Energy, and Driven Vector Resonance](C1-GRAV-001-Pulsar-Decay-Positive-Energy-and-Vector-Resonance-2026-12-04.md)** — Calculated December 4; published December 5, 2026. Three bounded model calculations: toy scalar-tensor pulsar decay, a conditional positive-energy theorem application, and prescribed-pump vector resonance in a separately declared extension. **20 numerical gates and 3 symbolic checks passed; no observational fit, experimental validation, full nonlinear vector-star evolution, or new physical law is claimed.** [Code and evidence](research/c1-grav-001/) · [Replay ZIP](research/c1-grav-001/C1-GRAV-001-Reproducible-Research.zip).

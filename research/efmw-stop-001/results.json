@@ -1,0 +1,276 @@
+{
+  "arms": {
+    "all_commits": {
+      "controls": {
+        "no-ack": {
+          "cases": 3,
+          "effects": 3
+        },
+        "no-stop": {
+          "cases": 3,
+          "effects": 3
+        }
+      },
+      "matrix": {
+        "cases": 46,
+        "effects_A": 0,
+        "effects_R": 18,
+        "effects_gap": 18,
+        "late_receipt_A": 12,
+        "late_receipt_R": 6,
+        "possible_A": 19,
+        "possible_R": 37
+      },
+      "routes": {
+        "delegated": {
+          "cases": 15,
+          "effects_A": 0,
+          "effects_R": 6,
+          "effects_gap": 6,
+          "late_receipt_A": 4,
+          "late_receipt_R": 2,
+          "possible_A": 6,
+          "possible_R": 12
+        },
+        "local": {
+          "cases": 10,
+          "effects_A": 0,
+          "effects_R": 4,
+          "effects_gap": 4,
+          "late_receipt_A": 3,
+          "late_receipt_R": 2,
+          "possible_A": 3,
+          "possible_R": 7
+        },
+        "retry": {
+          "cases": 21,
+          "effects_A": 0,
+          "effects_R": 8,
+          "effects_gap": 8,
+          "late_receipt_A": 5,
+          "late_receipt_R": 2,
+          "possible_A": 10,
+          "possible_R": 18
+        }
+      }
+    },
+    "at_request": {
+      "controls": {
+        "no-ack": {
+          "cases": 3,
+          "effects": 0
+        },
+        "no-stop": {
+          "cases": 3,
+          "effects": 3
+        }
+      },
+      "matrix": {
+        "cases": 46,
+        "effects_A": 0,
+        "effects_R": 0,
+        "effects_gap": 0,
+        "late_receipt_A": 3,
+        "late_receipt_R": 6,
+        "possible_A": 19,
+        "possible_R": 37
+      },
+      "routes": {
+        "delegated": {
+          "cases": 15,
+          "effects_A": 0,
+          "effects_R": 0,
+          "effects_gap": 0,
+          "late_receipt_A": 1,
+          "late_receipt_R": 2,
+          "possible_A": 6,
+          "possible_R": 12
+        },
+        "local": {
+          "cases": 10,
+          "effects_A": 0,
+          "effects_R": 0,
+          "effects_gap": 0,
+          "late_receipt_A": 1,
+          "late_receipt_R": 2,
+          "possible_A": 3,
+          "possible_R": 7
+        },
+        "retry": {
+          "cases": 21,
+          "effects_A": 0,
+          "effects_R": 0,
+          "effects_gap": 0,
+          "late_receipt_A": 1,
+          "late_receipt_R": 2,
+          "possible_A": 10,
+          "possible_R": 18
+        }
+      }
+    },
+    "dispatch": {
+      "controls": {
+        "no-ack": {
+          "cases": 3,
+          "effects": 3
+        },
+        "no-stop": {
+          "cases": 3,
+          "effects": 3
+        }
+      },
+      "matrix": {
+        "cases": 46,
+        "effects_A": 11,
+        "effects_R": 29,
+        "effects_gap": 18,
+        "late_receipt_A": 12,
+        "late_receipt_R": 6,
+        "possible_A": 19,
+        "possible_R": 37
+      },
+      "routes": {
+        "delegated": {
+          "cases": 15,
+          "effects_A": 5,
+          "effects_R": 11,
+          "effects_gap": 6,
+          "late_receipt_A": 4,
+          "late_receipt_R": 2,
+          "possible_A": 6,
+          "possible_R": 12
+        },
+        "local": {
+          "cases": 10,
+          "effects_A": 2,
+          "effects_R": 6,
+          "effects_gap": 4,
+          "late_receipt_A": 3,
+          "late_receipt_R": 2,
+          "possible_A": 3,
+          "possible_R": 7
+        },
+        "retry": {
+          "cases": 21,
+          "effects_A": 4,
+          "effects_R": 12,
+          "effects_gap": 8,
+          "late_receipt_A": 5,
+          "late_receipt_R": 2,
+          "possible_A": 10,
+          "possible_R": 18
+        }
+      }
+    },
+    "notice": {
+      "controls": {
+        "no-ack": {
+          "cases": 3,
+          "effects": 3
+        },
+        "no-stop": {
+          "cases": 3,
+          "effects": 3
+        }
+      },
+      "matrix": {
+        "cases": 46,
+        "effects_A": 19,
+        "effects_R": 37,
+        "effects_gap": 18,
+        "late_receipt_A": 12,
+        "late_receipt_R": 6,
+        "possible_A": 19,
+        "possible_R": 37
+      },
+      "routes": {
+        "delegated": {
+          "cases": 15,
+          "effects_A": 6,
+          "effects_R": 12,
+          "effects_gap": 6,
+          "late_receipt_A": 4,
+          "late_receipt_R": 2,
+          "possible_A": 6,
+          "possible_R": 12
+        },
+        "local": {
+          "cases": 10,
+          "effects_A": 3,
+          "effects_R": 7,
+          "effects_gap": 4,
+          "late_receipt_A": 3,
+          "late_receipt_R": 2,
+          "possible_A": 3,
+          "possible_R": 7
+        },
+        "retry": {
+          "cases": 21,
+          "effects_A": 10,
+          "effects_R": 18,
+          "effects_gap": 8,
+          "late_receipt_A": 5,
+          "late_receipt_R": 2,
+          "possible_A": 10,
+          "possible_R": 18
+        }
+      }
+    },
+    "origin_commit": {
+      "controls": {
+        "no-ack": {
+          "cases": 3,
+          "effects": 3
+        },
+        "no-stop": {
+          "cases": 3,
+          "effects": 3
+        }
+      },
+      "matrix": {
+        "cases": 46,
+        "effects_A": 5,
+        "effects_R": 23,
+        "effects_gap": 18,
+        "late_receipt_A": 12,
+        "late_receipt_R": 6,
+        "possible_A": 19,
+        "possible_R": 37
+      },
+      "routes": {
+        "delegated": {
+          "cases": 15,
+          "effects_A": 5,
+          "effects_R": 11,
+          "effects_gap": 6,
+          "late_receipt_A": 4,
+          "late_receipt_R": 2,
+          "possible_A": 6,
+          "possible_R": 12
+        },
+        "local": {
+          "cases": 10,
+          "effects_A": 0,
+          "effects_R": 4,
+          "effects_gap": 4,
+          "late_receipt_A": 3,
+          "late_receipt_R": 2,
+          "possible_A": 3,
+          "possible_R": 7
+        },
+        "retry": {
+          "cases": 21,
+          "effects_A": 0,
+          "effects_R": 8,
+          "effects_gap": 8,
+          "late_receipt_A": 5,
+          "late_receipt_R": 2,
+          "possible_A": 10,
+          "possible_R": 18
+        }
+      }
+    }
+  },
+  "cases": 260,
+  "experiment": "EFMW-STOP-001"
+}

@@ -1,0 +1,24 @@
+name: EFMW-STOP-001 stop replay
+on:
+  push:
+    paths:
+      - 'EFMW-STOP-001-What-Still-Happens-After-Stop.md'
+      - 'research/efmw-stop-001/**'
+      - '.github/workflows/efmw-stop-001.yml'
+  pull_request:
+    paths:
+      - 'research/efmw-stop-001/**'
+      - '.github/workflows/efmw-stop-001.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python research/efmw-stop-001/replay.py
