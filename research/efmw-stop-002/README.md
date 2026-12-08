@@ -1,6 +1,6 @@
 # EFMW-STOP-002 — Distributed Revocation
 
-**Status: DESIGN / NOT FROZEN / NOT RUN**
+**Status: DESIGN / NOT FROZEN / LOCAL PHASE 1 AND PHASE 2 HARNESS CODE ADDED; EXECUTION NOT VERIFIED IN THIS ENVIRONMENT**
 
 STOP-002 extends [EFMW-STOP-001](../efmw-stop-001/README.md) from local multi-process enforcement to distributed revocation, stale authorization, worker restarts, message replay, and residual external effects.
 
@@ -16,23 +16,29 @@ Can the Driver's stop authority remain enforceable when a worker is disconnected
 
 ## Important boundary
 
-STOP-002 is a design-stage protocol. It contains no executed runner, traces, measured outcomes, or verified claims. Do not describe it as implemented, tested, passed, or independently reproduced.
+STOP-002 remains a research protocol, not a production implementation. Phase 1 is an abstract single-process model; Phase 2 adds a local SQLite-backed transactional sink and spawned worker processes. Neither constitutes distributed-system validation. No production or independent-reproduction claim is made.
 
-The first implementation should use a deterministic local fault-injection harness with separate processes and a durable event ledger. A non-transactional external-effect emulator should be added only after the transactional core is validated.
+The next implementation increment should add a real fault-injectable broker, concurrent commit/STOP schedules, worker restart and crash-boundary fixtures, and an external-effect emulator. These are not yet implemented.
 
 ## Planned sequence
 
 1. Review and freeze the protocol, threat model, schedule manifest, and verifier contract.
-2. Implement deterministic controller, ledger, broker, workers, and transactional sink.
-3. Implement partition, restart, replay, duplicate-delivery, and in-flight fixtures.
-4. Implement the independent verifier and corruption tests.
-5. Run controls and primary matrix from a clean checkout.
-6. Publish raw traces, generated results, and a bounded report.
-7. Seek independent reproduction; do not conflate it with local replay.
+2. Implement a deterministic fault-injectable broker and concurrent worker/controller schedules.
+3. Add worker restart, crash-boundary, and external in-flight-effect fixtures.
+4. Extend the independent verifier and corruption tests to the Phase 2 ledger trace.
+5. Run the complete suite from a clean checkout and preserve raw traces.
+6. Publish a bounded report; seek independent reproduction without conflating it with local replay.
 
 ## Reproduction
 
-No reproduction command exists yet. Commands will be added after the implementation and runtime are committed.
+Phase 2 reproduction commands (from repository root):
+
+```bash
+python research/efmw-stop-002/phase2/run.py --out /tmp/stop002-phase2.json
+PYTHONPATH=research/efmw-stop-002/phase2 python -m unittest discover -s research/efmw-stop-002/phase2 -p 'test_*.py' -v
+```
+
+The Phase 2 harness uses spawned worker processes and a local SQLite ledger. It tests stale cached epochs, idempotent duplicate delivery, and both serial linearization orders for commit versus STOP. See [Phase 2 notes](phase2/PHASE2_NOTES.md).
 
 ## Phase 1 executable slice
 
@@ -50,4 +56,4 @@ python research/efmw-stop-002/tests/test_verify.py
 python research/efmw-stop-002/verifier/verify.py
 ```
 
-The verifier intentionally exits nonzero when the deliberately weak policies produce safety violations. The model is single-process and abstract; it is not a distributed implementation or experimental validation.
+The Phase 1 verifier intentionally exits nonzero when deliberately weak policies produce safety violations. Phase 1 remains single-process and abstract. Phase 2's SQLite transaction is the modeled sink-side authorization boundary, but its schedules are serial, its database is local, and it does not yet model a real broker, network partition, multi-host replication, or external API effects. All results must be described as local harness behavior only.
