@@ -33,3 +33,21 @@ The first implementation should use a deterministic local fault-injection harnes
 ## Reproduction
 
 No reproduction command exists yet. Commands will be added after the implementation and runtime are committed.
+
+## Phase 1 executable slice
+
+The initial deterministic model, trace verifier, self-tests, and explicit limitations are documented in [SIMULATION_NOTES.md](SIMULATION_NOTES.md). Source files:
+
+- [Runner](runner/run.py)
+- [Verifier](verifier/verify.py)
+- [Verifier self-tests](tests/test_verify.py)
+
+From the repository root, run:
+
+```bash
+python research/efmw-stop-002/runner/run.py
+python research/efmw-stop-002/tests/test_verify.py
+python research/efmw-stop-002/verifier/verify.py
+```
+
+The verifier intentionally exits nonzero when the deliberately weak policies produce safety violations. The model is single-process and abstract; it is not a distributed implementation or experimental validation.
