@@ -33,9 +33,7 @@ python research/efmw-stop-002/phase2/run.py --out /tmp/stop002-phase2.json
 python -m unittest discover -s research/efmw-stop-002/phase2 -p 'test_*.py' -v
 ```
 
-The test file adjusts imports for direct discovery by adding its directory to
-Python's import path only if run via the documented command? **Correction:** use
-the following command, which supplies the phase directory explicitly:
+Run the suite from the repository root:
 
 ```sh
 PYTHONPATH=research/efmw-stop-002/phase2 python -m unittest discover -s research/efmw-stop-002/phase2 -p 'test_*.py' -v
