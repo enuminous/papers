@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """Verifier self-tests: known-good and intentionally corrupted traces."""
 import copy
+import sys
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/"runner"))
+sys.path.insert(0,str(ROOT/"verifier"))
 from run import simulate
 from verify import verify_case
 
