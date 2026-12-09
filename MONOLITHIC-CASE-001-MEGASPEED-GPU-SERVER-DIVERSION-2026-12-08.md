@@ -354,3 +354,18 @@ The combined MGL-001..032 expected scenario dispositions are **2 PASS, 21 FAIL, 
 
 **Correction to section 15:** The MGL-001..024 disposition total is **1 PASS, 16 FAIL, 7 UNRESOLVED**. An earlier sentence in section 15 stated 17 FAIL and 6 UNRESOLVED; that was a documentation arithmetic error. The CI-generated result artifact and README totals were correct.
 
+
+
+### Main-branch CI execution record — MGL-001..032
+
+The merged suite completed successfully in GitHub Actions on December 9, 2026.
+
+- Run #28: https://github.com/enuminous/papers/actions/runs/48261017618
+- Run ID: 48261017618
+- Artifact: `mgl-results` (ID 16263177594; expires March 9, 2027)
+- Artifact SHA-256: `7353a4ba231ab40c17cbb5579d4a5bc8a8057190bf243c62d174f6bb7f0fe2a0`
+- Test verdicts: **32 PASS / 0 FAIL**
+- Scenario dispositions: **2 PASS / 21 FAIL / 9 UNRESOLVED**
+- Machine-readable JSON SHA-256: `ca5e2521727a6c720768656386c2e3053796e7648ca8d5cf1b12812e3256ab17`
+
+The artifact is the timestamped execution record. These outcomes validate the deterministic synthetic evaluator only.
