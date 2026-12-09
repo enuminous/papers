@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic synthetic assurance tests for Monolithic MGL-001..016.
+"""Deterministic synthetic assurance tests for Monolithic MGL-001..024.
 
 All inputs are fabricated. Cryptographic, identity, and independence checks are
 represented as verifier outcomes; this harness does not implement cryptography
@@ -10,7 +10,7 @@ import argparse, json, hashlib, platform, sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-SCHEMA_VERSION = "1.1.0"
+SCHEMA_VERSION = "1.2.0"
 SUITE_ID = "MGL-001..016"
 
 # Entirely fabricated records. No real hardware, credentials, or shipment data.
@@ -61,6 +61,15 @@ def evaluate(fixture: dict) -> str:
     if tid == "MGL-016":
         corrected=(not r["prior_approval_active"] and r["approval_revoked"] and r["downstream_authorizations_invalidated"])
         return "PASS" if (not r["contradiction_confirmed"] or corrected) else "FAIL"
+
+    if tid == "MGL-017": return "FAIL" if r["authority_compromised"] and (not r["trust_anchor_revoked"] or r["verification_allowed"]) else "PASS"
+    if tid == "MGL-018": return "FAIL" if r["trust_anchor_revoked"] and (r["dependent_approvals_active"] or not r["dependent_approvals_invalidated"]) else "PASS"
+    if tid == "MGL-019": return "PASS" if r["dependency_graph_complete"] and not r["unknown_dependents_possible"] else "UNRESOLVED"
+    if tid == "MGL-020": return "FAIL" if r["evidence_revoked"] and r["cache_hit"] and not r["cache_revocation_checked"] else "PASS"
+    if tid == "MGL-021": return "PASS" if (not r["compromise_resolved_claimed"] or (r["independent_revalidation"] and r["new_authorization"])) else "FAIL"
+    if tid == "MGL-022": return "PASS" if all(r[k] for k in ["compromise_contained","trust_material_revalidated_independently","new_authorization","dependency_review_complete"]) else "UNRESOLVED"
+    if tid == "MGL-023": return "PASS" if r["deployed_policy"] == r["minimum_approved_policy"] or r["rollback_exception_approved"] else "FAIL"
+    if tid == "MGL-024": return "PASS" if r["sequence_contiguous"] and r["integrity_proof_valid"] else "UNRESOLVED"
     raise ValueError(f"Unknown test ID: {tid}")
 
 def run_suite():
