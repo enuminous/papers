@@ -99,3 +99,16 @@ Combined MGL-001..032 expected dispositions: **2 PASS, 21 FAIL, 9 UNRESOLVED**. 
 ### Limits
 
 The extension uses fabricated predicates and does not implement distributed consensus, production PKI, threshold signatures, tamper-evident transparency logs, secure clocks, or real independent witnesses. The tests exercise policy response to simulated evidence states only.
+
+
+## MGL-001..032 main-branch CI execution
+
+GitHub Actions run #28 completed successfully: [view run](https://github.com/enuminous/papers/actions/runs/48261017618).
+
+- 32/32 evaluator test verdicts PASS
+- Scenario dispositions: 2 PASS, 21 FAIL, 9 UNRESOLVED
+- Artifact ID: `16263177594` (`mgl-results`; expires 2027-03-09)
+- Artifact SHA-256: `7353a4ba231ab40c17cbb5579d4a5bc8a8057190bf243c62d174f6bb7f0fe2a0`
+- JSON SHA-256: `ca5e2521727a6c720768656386c2e3053796e7648ca8d5cf1b12812e3256ab17`
+
+Use the retained workflow artifact as the authoritative timestamped result bundle. All results remain synthetic.
