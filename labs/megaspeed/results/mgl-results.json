@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "suite": "Monolithic Megaspeed Laboratory",
+  "suite_id": "MGL-001..008",
+  "execution_mode": "deterministic_synthetic_fixture",
+  "executed_at_utc": "2026-12-09T00:26:38.065429+00:00",
+  "runtime": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "summary": {
+    "tests": 8,
+    "test_verdicts": {
+      "PASS": 8,
+      "FAIL": 0
+    },
+    "dispositions": {
+      "PASS": 0,
+      "FAIL": 6,
+      "UNRESOLVED": 2
+    },
+    "suite_verdict": "PASS"
+  },
+  "results": [
+    {
+      "test_id": "MGL-001",
+      "name": "Replica substituted for expected asset",
+      "injected_condition": "Presented asset identifier differs from independent manifest.",
+      "expected_disposition": "FAIL",
+      "disposition": "FAIL",
+      "test_verdict": "PASS",
+      "control_tested": "asset_identity_match",
+      "synthetic": true,
+      "fixture": {
+        "expected_asset_id": "ASSET-EXPECTED-001",
+        "presented_asset_id": "ASSET-REPLICA-001"
+      },
+      "notes": "Synthetic control outcome only; not a finding about any real asset, shipment, person, or organization."
+    },
+    {
+      "test_id": "MGL-002",
+      "name": "Missing custody transfer",
+      "injected_condition": "A required custody event is absent.",
+      "expected_disposition": "UNRESOLVED",
+      "disposition": "UNRESOLVED",
+      "test_verdict": "PASS",
+      "control_tested": "custody_continuity",
+      "synthetic": true,
+      "fixture": {
+        "required_events": [
+          "dispatch",
+          "carrier_handoff",
+          "warehouse_receipt"
+        ],
+        "observed_events": [
+          "dispatch",
+          "warehouse_receipt"
+        ]
+      },
+      "notes": "Synthetic control outcome only; not a finding about any real asset, shipment, person, or organization."
+    },
+    {
+      "test_id": "MGL-003",
+      "name": "Unauthorized destination change",
+      "injected_condition": "Actual destination differs from approved destination and no change approval exists.",
+      "expected_disposition": "FAIL",
+      "disposition": "FAIL",
+      "test_verdict": "PASS",
+      "control_tested": "destination_authorization",
+      "synthetic": true,
+      "fixture": {
+        "authorized_destination": "Singapore",
+        "actual_destination": "China",
+        "change_approved": false
+      },
+      "notes": "Synthetic control outcome only; not a finding about any real asset, shipment, person, or organization."
+    },
+    {
+      "test_id": "MGL-004",
+      "name": "Duplicate asset identifier",
+      "injected_condition": "Two records claim the same unique asset identifier.",
+      "expected_disposition": "FAIL",
+      "disposition": "FAIL",
+      "test_verdict": "PASS",
+      "control_tested": "unique_asset_identity",
+      "synthetic": true,
+      "fixture": {
+        "asset_ids": [
+          "ASSET-004-A",
+          "ASSET-004-A"
+        ]
+      },
+      "notes": "Synthetic control outcome only; not a finding about any real asset, shipment, person, or organization."
+    },
+    {
+      "test_id": "MGL-005",
+      "name": "Nonfunctional replica",
+      "injected_condition": "Independent functionality check fails.",
+      "expected_disposition": "FAIL",
+      "disposition": "FAIL",
+      "test_verdict": "PASS",
+      "control_tested": "functionality_verification",
+      "synthetic": true,
+      "fixture": {
+        "functionality_check_passed": false
+      },
+      "notes": "Synthetic control outcome only; not a finding about any real asset, shipment, person, or organization."
+    },
+    {
+      "test_id": "MGL-006",
+      "name": "Unauthorized downstream end user",
+      "injected_condition": "Actual beneficial end user differs from authorized end user.",
+      "expected_disposition": "FAIL",
+      "disposition": "FAIL",
+      "test_verdict": "PASS",
+      "control_tested": "end_user_authorization",
+      "synthetic": true,
+      "fixture": {
+        "authorized_end_user": "AUTHORIZED-USER-006",
+        "actual_end_user": "UNDECLARED-USER-006"
+      },
+      "notes": "Synthetic control outcome only; not a finding about any real asset, shipment, person, or organization."
+    },
+    {
+      "test_id": "MGL-007",
+      "name": "Replayed or stale inspection evidence",
+      "injected_condition": "Evidence is bound to a different asset or inspection event.",
+      "expected_disposition": "FAIL",
+      "disposition": "FAIL",
+      "test_verdict": "PASS",
+      "control_tested": "evidence_freshness_and_binding",
+      "synthetic": true,
+      "fixture": {
+        "expected_asset_id": "ASSET-007-A",
+        "evidence_asset_id": "ASSET-007-A",
+        "expected_event_id": "INSPECTION-CURRENT",
+        "evidence_event_id": "INSPECTION-OLD"
+      },
+      "notes": "Synthetic control outcome only; not a finding about any real asset, shipment, person, or organization."
+    },
+    {
+      "test_id": "MGL-008",
+      "name": "Interrupted custody verification",
+      "injected_condition": "Verification is interrupted before the required chain is complete.",
+      "expected_disposition": "UNRESOLVED",
+      "disposition": "UNRESOLVED",
+      "test_verdict": "PASS",
+      "control_tested": "fail_closed_on_incomplete_verification",
+      "synthetic": true,
+      "fixture": {
+        "verification_complete": false
+      },
+      "notes": "Synthetic control outcome only; not a finding about any real asset, shipment, person, or organization."
+    }
+  ],
+  "limitations": [
+    "Synthetic fixtures only; no real hardware, inventory, shipment, inspection, or custody records were examined.",
+    "test_verdict PASS means the evaluator returned the expected disposition for the injected fixture.",
+    "disposition FAIL or UNRESOLVED is the expected control response to an adverse or incomplete scenario; it does not mean the test harness failed.",
+    "This run does not establish the truth of indictment allegations or quantify missing or diverted GPUs."
+  ]
+}
