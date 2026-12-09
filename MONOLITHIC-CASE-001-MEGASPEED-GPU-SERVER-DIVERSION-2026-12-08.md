@@ -310,3 +310,20 @@ MGL-022 is deliberately a positive synthetic fixture. Its PASS means that the ev
 **Recovery principle:** A verifier's compromise must invalidate the authority of its outputs for the affected trust interval. Revocation must propagate to every dependent approval; incomplete dependency mapping remains UNRESOLVED. Service restoration is not trust restoration. Recovery requires independently validated trust material, a complete impact review, an approved policy version, an intact audit trail, and a fresh authorization.
 
 **Limitations:** All eight new scenarios are fabricated predicates. They do not implement a production PKI, certificate transparency, cryptographic log proofs, distributed revocation, cache invalidation, or a real dependency graph. MGL-017..024 test policy response to simulated states only.
+
+
+### CI execution record — MGL-001..024
+
+The merged main-branch workflow completed successfully on December 9, 2026.
+
+- GitHub Actions run #23: https://github.com/enuminous/papers/actions/runs/48260547887
+- Run ID: 48260547887
+- Artifact: `mgl-results` (ID 16262847116; expires March 9, 2027)
+- Artifact SHA-256: `6980dd0de2c7b809ede48e83313a613dc5b5f59555e96591380b317807f78504`
+- Execution UTC: `2026-12-09T08:24:39.016589+00:00`
+- Runtime: Python 3.12.16 on Ubuntu Linux
+- Test verdicts: **24 PASS / 0 FAIL**
+- Scenario dispositions: **1 PASS / 16 FAIL / 7 UNRESOLVED**
+- Machine-readable JSON SHA-256: `b4bbaf76d170309b560474c66bbc9d5af714b176da1dc60501d7652bb9f64d81`
+
+The CI artifact is the authoritative MGL-001..024 execution record. The results remain synthetic evaluator outcomes; they do not establish facts about real assets, shipments, or conduct.
