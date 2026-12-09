@@ -2,11 +2,11 @@
   "schema_version": "1.1.0",
   "suite": "Monolithic Megaspeed Laboratory",
   "suite_id": "MGL-001..016",
-  "execution_mode": "deterministic_synthetic_fixture_logic_verification",
-  "executed_at_utc": "2026-12-09T08:20:17.120266+00:00",
+  "execution_mode": "deterministic_synthetic_fixture",
+  "executed_at_utc": "2026-12-09T08:20:58.208662+00:00",
   "runtime": {
-    "python": "3.13.5",
-    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+    "python": "3.12.16",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
   },
   "summary": {
     "tests": 16,
