@@ -400,7 +400,7 @@ These links provide direct access to nested reports, protocols, source snapshots
 
 
 
-## Neuralese assurance and interpretability series
+- **Programme synthesis paper:** [Emergent Neural Communication and Latent-State Assurance](NEURAL-EMERGENT-COMMUNICATION-AND-LATENT-STATE-ASSURANCE-2026-12-09.md) — definitions, experiment-by-experiment evidence, assurance principles, limitations, and next research agenda.\n\n## Neuralese assurance and interpretability series
 
 The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates emergent inter-agent communication from latent reasoning and records evidence boundaries.
 
