@@ -1,7 +1,7 @@
 # MGL-001..016 Execution Summary
 
-- Execution UTC: `2026-12-09T08:20:17.120266+00:00`
-- Execution mode: deterministic synthetic fixture logic verification
+- Execution UTC: `2026-12-09T08:20:58.208662+00:00`
+- Execution mode: deterministic synthetic fixture (GitHub Actions)
 - Suite verdict: **PASS**
 - Test verdicts: **16 PASS / 0 FAIL**
 - Scenario dispositions: **0 PASS / 11 FAIL / 5 UNRESOLVED**
