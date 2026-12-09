@@ -65,18 +65,19 @@ def make_batch(
     targets = pool[target_indices_in_pool]
     target_positions = rng.integers(0, N_CANDIDATES, size=batch_size)
 
-    # Randomly rank the pool for each example; exclude the target and take
-    # three distinct distractors. This vectorized construction avoids
-    # duplicate candidates and avoids a slow per-example Python sampling loop.
+    # Rank the pool for each example; exclude the target and take three
+    # distinct distractors. This avoids duplicate candidates and slow loops.
     scores = rng.random((batch_size, len(pool)))
     scores[np.arange(batch_size), target_indices_in_pool] = -1.0
     distractor_indices = np.argpartition(
-        scores, - (N_CANDIDATES - 1), axis=1
+        scores, -(N_CANDIDATES - 1), axis=1
     )[:, -(N_CANDIDATES - 1):]
     distractors = pool[distractor_indices]
 
     slots = np.arange(N_CANDIDATES)[None, :]
-    distractor_slots = slots - (slots > target_positions[:, None])
+    distractor_slots = np.clip(
+        slots - (slots > target_positions[:, None]), 0, N_CANDIDATES - 2
+    )
     candidates = distractors[np.arange(batch_size)[:, None], distractor_slots]
     candidates[np.arange(batch_size), target_positions] = targets
 
