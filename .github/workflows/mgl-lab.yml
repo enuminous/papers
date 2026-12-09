@@ -1,0 +1,32 @@
+name: MGL synthetic assurance tests
+on:
+  push:
+    paths:
+      - 'labs/megaspeed/**'
+      - '.github/workflows/mgl-lab.yml'
+  pull_request:
+    paths:
+      - 'labs/megaspeed/**'
+      - '.github/workflows/mgl-lab.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Execute MGL result generator
+        run: python labs/megaspeed/mgl_lab.py
+      - name: Run unit tests
+        run: python -m unittest discover -s labs/megaspeed -p 'test_*.py' -v
+      - name: Upload machine-readable results
+        uses: actions/upload-artifact@v4
+        with:
+          name: mgl-results
+          path: |
+            labs/megaspeed/results/mgl-results.json
+            labs/megaspeed/results/mgl-summary.md
