@@ -74,37 +74,43 @@ theorem restoration_requires_two_valid_approvals
     (h : TrustTransition .recoveryPending .trusted) :
     ∃ r : RecoveryRecord, r.approvalAValid ∧ r.approvalBValid := by
   obtain ⟨r, gates⟩ := restoration_requires_all_gates h
-  exact ⟨r, gates.2.2.1.1⟩
+  rcases gates with ⟨_, _, ha, hb, _, _, _, _, _⟩
+  exact ⟨r, ha, hb⟩
 
 theorem restoration_requires_distinct_approvers
     (h : TrustTransition .recoveryPending .trusted) :
     ∃ r : RecoveryRecord, r.approvalA ≠ r.approvalB := by
   obtain ⟨r, gates⟩ := restoration_requires_all_gates h
-  exact ⟨r, gates.2.2.2.1⟩
+  rcases gates with ⟨_, _, _, _, hdistinct, _, _, _, _⟩
+  exact ⟨r, hdistinct⟩
 
 theorem restoration_requires_revocation_reconciliation
     (h : TrustTransition .recoveryPending .trusted) :
     ∃ r : RecoveryRecord, r.revocationLedgerReconciled := by
   obtain ⟨r, gates⟩ := restoration_requires_all_gates h
-  exact ⟨r, gates.2.2.2.2.1⟩
+  rcases gates with ⟨_, _, _, _, _, hledger, _, _, _⟩
+  exact ⟨r, hledger⟩
 
 theorem restoration_requires_decision_review
     (h : TrustTransition .recoveryPending .trusted) :
     ∃ r : RecoveryRecord, r.affectedDecisionsReviewed := by
   obtain ⟨r, gates⟩ := restoration_requires_all_gates h
-  exact ⟨r, gates.2.2.2.2.2.1⟩
+  rcases gates with ⟨_, _, _, _, _, _, hreview, _, _⟩
+  exact ⟨r, hreview⟩
 
 theorem restoration_requires_incident_interval_coverage
     (h : TrustTransition .recoveryPending .trusted) :
     ∃ r : RecoveryRecord, r.incidentIntervalCovered := by
   obtain ⟨r, gates⟩ := restoration_requires_all_gates h
-  exact ⟨r, gates.2.2.2.2.2.2.1⟩
+  rcases gates with ⟨_, _, _, _, _, _, _, hinterval, _⟩
+  exact ⟨r, hinterval⟩
 
 theorem restoration_requires_fresh_epoch
     (h : TrustTransition .recoveryPending .trusted) :
     ∃ r : RecoveryRecord, r.freshTrustEpochCreated := by
   obtain ⟨r, gates⟩ := restoration_requires_all_gates h
-  exact ⟨r, gates.2.2.2.2.2.2.2⟩
+  rcases gates with ⟨_, _, _, _, _, _, _, _, hfresh⟩
+  exact ⟨r, hfresh⟩
 
 /-- Revoked evidence or evidence from another trust epoch is never accepted. -/
 def evidenceAccepted (revoked epochMatches : Bool) : Bool :=
