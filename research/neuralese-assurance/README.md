@@ -2,7 +2,11 @@
 
 **Monolithic LLC · Research programme · 9 December 2026**
 
-Status: **PROPOSED / FIRST EXPERIMENT IMPLEMENTED AS SOURCE / NOT RUN**
+Status: **NEURAL-001 EXPLORATORY PILOT COMPLETE / CONFIRMATORY PROGRAMME OPEN**
+
+- [NEURAL-001 pilot report](NEURAL-001-PILOT-2026-12-09.md) — three-seed synthetic run; learned channel carried task-relevant information in the toy game. Human-readable semantics and deployment relevance remain UNRESOLVED.
+- [Protocol](PROTOCOL.md) — experimental design and analysis plan.
+- [Executable experiment](run_neural001.py) · [tests](test_neural001.py) · [dependencies](requirements.txt).
 
 ## Research question
 
@@ -52,14 +56,12 @@ This is a deliberately small synthetic test. It does not establish human-like la
 - **UNRESOLVED:** run missing, evidence insufficient, or result inconclusive.
 - **NOT RUN:** no execution has been performed.
 
-No results are claimed until source, environment, seeds, logs, and output artifacts are preserved.
-
 ## Programme sequence
 
 | Experiment | Focus | Status |
 |---|---|---|
-| NEURAL-001 | Continuous emergent referential communication | Source drafted; NOT RUN |
-| NEURAL-002 | Message semantics and compositional generalization | Planned |
+| NEURAL-001 | Continuous emergent referential communication | Exploratory pilot complete; confirmatory run pending |
+| NEURAL-002 | Message semantics and compositional generalization | Next |
 | NEURAL-003 | Adversarial message manipulation and deception | Planned |
 | NEURAL-004 | Causal intervention and latent-state transition audit | Planned |
 | NEURAL-005 | Revocation, channel shutdown, and recovery authority | Planned |
@@ -94,10 +96,3 @@ The script writes per-seed JSON results under `results/`. The default protocol i
 - Shibo Hao et al. (2024), [Training Large Language Models to Reason in a Continuous Latent Space](https://arxiv.org/abs/2412.06769) (Coconut).
 - Tobias J. Wieczorek et al. (2024), [A framework for the emergence and analysis of language in social learning agents](https://www.nature.com/articles/s41467-024-51887-5).
 - Brendon Boldt and David Mortensen (2024), [A Review of the Applications of Deep Learning-Based Emergent Communication](https://openreview.net/forum?id=jeSkCqXQ7j).
-
-## Repository layout
-
-- `PROTOCOL.md` — experimental design and analysis plan.
-- `run_neural001.py` — executable synthetic referential game.
-- `test_neural001.py` — source-level tests and invariants.
-- `requirements.txt` — minimal Python dependencies.
