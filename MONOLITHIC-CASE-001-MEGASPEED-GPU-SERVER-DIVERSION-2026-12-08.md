@@ -288,3 +288,25 @@ GitHub Actions run **#11** completed successfully on December 9, 2026. The resul
 - Scenario dispositions: 11 FAIL / 5 UNRESOLVED / 0 PASS
 
 The committed JSON and Markdown summaries record this CI execution. The test suite's cryptographic checks remain simulated verifier outcomes, not real cryptographic validation.
+
+
+## 15. Recursive assurance and recovery extension: MGL-017 through MGL-024
+
+The laboratory now includes eight additional synthetic tests addressing compromise of the verification authority and recovery of trust:
+
+| Test | Injected condition | Expected disposition |
+|---|---|---|
+| MGL-017 | Verification authority is compromised but remains usable | FAIL |
+| MGL-018 | Revoked trust anchor leaves dependent approvals active | FAIL |
+| MGL-019 | Incomplete dependency graph prevents reliable impact analysis | UNRESOLVED |
+| MGL-020 | Revoked evidence is accepted from cache without revocation check | FAIL |
+| MGL-021 | Recovery resumes without independent revalidation and new authorization | FAIL |
+| MGL-022 | Compromise containment, independent trust revalidation, dependency review, and new authorization all succeed | PASS |
+| MGL-023 | Recovery rolls back to a superseded vulnerable policy | FAIL |
+| MGL-024 | Recovery audit-log integrity cannot be established | UNRESOLVED |
+
+MGL-022 is deliberately a positive synthetic fixture. Its PASS means that the evaluator accepts a complete set of recovery gates. It is not evidence that a real system has recovered. The combined expected dispositions for MGL-001..024 are 1 PASS, 17 FAIL, and 6 UNRESOLVED; all 24 test verdicts should PASS if the evaluator correctly returns those expected outcomes.
+
+**Recovery principle:** A verifier's compromise must invalidate the authority of its outputs for the affected trust interval. Revocation must propagate to every dependent approval; incomplete dependency mapping remains UNRESOLVED. Service restoration is not trust restoration. Recovery requires independently validated trust material, a complete impact review, an approved policy version, an intact audit trail, and a fresh authorization.
+
+**Limitations:** All eight new scenarios are fabricated predicates. They do not implement a production PKI, certificate transparency, cryptographic log proofs, distributed revocation, cache invalidation, or a real dependency graph. MGL-017..024 test policy response to simulated states only.
