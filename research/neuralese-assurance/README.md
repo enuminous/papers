@@ -38,7 +38,7 @@ Five independently initialized pairs, seeds 41–45, were trained for 1,200 upda
 
 **Disposition: CANDIDATE EMERGENT COMPOSITIONAL PROTOCOL — synthetic task only.** The linear probe was fitted only on messages for the 12 seen combinations and evaluated on the four held-out combinations. This supports compositional information in the learned vectors within this deliberately small task. The shuffled control is above the 0.25 nominal choice chance and is not treated as a clean chance baseline; the zero-message control also reflects candidate priors. Neither is hidden or normalized away.
 
-This is not evidence of natural language, general reasoning, consciousness, production-agent interoperability, or semantic understanding outside the task. The result is locally executed and recorded; the exact five-seed command is now in CI for an independent replay.
+This is not evidence of natural language, general reasoning, consciousness, production-agent interoperability, or semantic understanding outside the task. The exact five-seed command passed GitHub Actions run [#32](https://github.com/enuminous/papers/actions/runs/48339641306). CI means: seen 1.000, held-out 1.000, zero-message 0.1461, shuffled-message 0.3211, linear attribute probe 1.000. This is a successful CI replay of the same implementation and configuration, not an independent implementation or external replication.
 
 - [NEURAL-005 protocol](NEURAL-005-PROTOCOL.md)
 - [Executable runner](run_neural005.py)
