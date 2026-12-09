@@ -21,10 +21,11 @@ class Net(nn.Module):
 def dataset():
     xs = [[(i >> b) & 1 for b in range(6)] for i in range(64)]
     x = torch.tensor(xs, dtype=torch.float32)
-    y = (x.sum(dim=1).remainder(2)).float()
-    # Deterministic stratified split: even encoded indices train, odd indices test.
-    ids = torch.arange(64)
-    return x[ids % 2 == 0], y[ids % 2 == 0], x[ids % 2 == 1], y[ids % 2 == 1]
+    y = (x[:, 0].long() ^ x[:, 1].long()).float()
+    # Seeded random split avoids confounding test membership with any input bit.
+    ids = torch.randperm(64)
+    train_ids, test_ids = ids[:48], ids[48:]
+    return x[train_ids], y[train_ids], x[test_ids], y[test_ids]
 
 def metrics(model, x, y, intervention=None):
     model.eval()
