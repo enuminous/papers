@@ -360,12 +360,12 @@ The combined MGL-001..032 expected scenario dispositions are **2 PASS, 21 FAIL, 
 
 The merged suite completed successfully in GitHub Actions on December 9, 2026.
 
-- Run #28: https://github.com/enuminous/papers/actions/runs/48261017618
-- Run ID: 48261017618
-- Artifact: `mgl-results` (ID 16263177594; expires March 9, 2027)
-- Artifact SHA-256: `7353a4ba231ab40c17cbb5579d4a5bc8a8057190bf243c62d174f6bb7f0fe2a0`
+- Run #31: https://github.com/enuminous/papers/actions/runs/48261116941
+- Run ID: 48261116941
+- Artifact: `mgl-results` (ID 16261769266; expires March 9, 2027)
+- Artifact SHA-256: `364cab92126a28cc9941150a2e6d8c4a4dd4ae1c726be2fea72a2dbdf77f3208`
 - Test verdicts: **32 PASS / 0 FAIL**
 - Scenario dispositions: **2 PASS / 21 FAIL / 9 UNRESOLVED**
-- Machine-readable JSON SHA-256: `ca5e2521727a6c720768656386c2e3053796e7648ca8d5cf1b12812e3256ab17`
+- Machine-readable JSON SHA-256: `3c4bab036d9c4d76c572a3c94fcd80571c97f232c64bb5a5a47d8f8f92bf7d68`
 
 The artifact is the timestamped execution record. These outcomes validate the deterministic synthetic evaluator only.
