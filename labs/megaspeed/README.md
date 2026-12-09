@@ -103,12 +103,12 @@ The extension uses fabricated predicates and does not implement distributed cons
 
 ## MGL-001..032 main-branch CI execution
 
-GitHub Actions run #28 completed successfully: [view run](https://github.com/enuminous/papers/actions/runs/48261017618).
+GitHub Actions run #31 completed successfully: [view run](https://github.com/enuminous/papers/actions/runs/48261116941).
 
 - 32/32 evaluator test verdicts PASS
 - Scenario dispositions: 2 PASS, 21 FAIL, 9 UNRESOLVED
-- Artifact ID: `16263177594` (`mgl-results`; expires 2027-03-09)
-- Artifact SHA-256: `7353a4ba231ab40c17cbb5579d4a5bc8a8057190bf243c62d174f6bb7f0fe2a0`
-- JSON SHA-256: `ca5e2521727a6c720768656386c2e3053796e7648ca8d5cf1b12812e3256ab17`
+- Artifact ID: `16261769266` (`mgl-results`; expires 2027-03-09)
+- Artifact SHA-256: `364cab92126a28cc9941150a2e6d8c4a4dd4ae1c726be2fea72a2dbdf77f3208`
+- JSON SHA-256: `3c4bab036d9c4d76c572a3c94fcd80571c97f232c64bb5a5a47d8f8f92bf7d68`
 
 Use the retained workflow artifact as the authoritative timestamped result bundle. All results remain synthetic.
