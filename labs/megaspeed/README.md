@@ -112,3 +112,21 @@ GitHub Actions run #31 completed successfully: [view run](https://github.com/enu
 - JSON SHA-256: `3c4bab036d9c4d76c572a3c94fcd80571c97f232c64bb5a5a47d8f8f92bf7d68`
 
 Use the retained workflow artifact as the authoritative timestamped result bundle. All results remain synthetic.
+
+
+## Lean formal model
+
+A separate, dependency-free Lean policy model now captures the recovery-authority
+boundary and its proof obligations: [formal/megaspeed/README.md](../../formal/megaspeed/README.md)
+and [MGLRecovery.lean](../../formal/megaspeed/MGLRecovery.lean).
+
+The model proves that restoration from `recoveryPending` to `trusted` entails
+containment, independent recovery-authority validation, two valid distinct
+approvers, revocation-ledger reconciliation, affected-decision review, complete
+coverage of the compromise interval, and a fresh trust epoch. It also proves
+rejection of revoked/stale-epoch evidence and fail-closed treatment of
+incomplete evidence.
+
+This is a policy-level Lean model, not a cryptographic or distributed-systems
+implementation. The source has not yet been compiled in this environment;
+kernel verification remains pending until the Lean check is run.
