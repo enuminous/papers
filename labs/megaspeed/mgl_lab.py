@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic synthetic assurance tests for Monolithic MGL-001..024.
+"""Deterministic synthetic assurance tests for Monolithic MGL-001..032.
 
 All inputs are fabricated. Cryptographic, identity, and independence checks are
 represented as verifier outcomes; this harness does not implement cryptography
@@ -10,8 +10,8 @@ import argparse, json, hashlib, platform, sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-SCHEMA_VERSION = "1.2.0"
-SUITE_ID = "MGL-001..024"
+SCHEMA_VERSION = "1.3.0"
+SUITE_ID = "MGL-001..032"
 
 # Entirely fabricated records. No real hardware, credentials, or shipment data.
 FIXTURES = [
@@ -40,6 +40,15 @@ FIXTURES = [
  {"id":"MGL-022","name":"Independent recovery and reauthorization","condition":"Compromise is contained, trust material is independently revalidated, and a new authorization is issued.","expected":"PASS","control":"verified_recovery","record":{"compromise_contained":True,"trust_material_revalidated_independently":True,"new_authorization":True,"dependency_review_complete":True}},
  {"id":"MGL-023","name":"Rollback to vulnerable policy version","condition":"Recovery deploys a superseded policy known to permit the compromised trust path.","expected":"FAIL","control":"policy_version_integrity","record":{"deployed_policy":"POLICY-OLD","minimum_approved_policy":"POLICY-CURRENT","rollback_exception_approved":False}},
  {"id":"MGL-024","name":"Audit-log integrity gap during recovery","condition":"The recovery audit sequence contains an unexplained gap and integrity cannot be established.","expected":"UNRESOLVED","control":"recovery_audit_integrity","record":{"sequence_contiguous":False,"integrity_proof_valid":False,"independent_copy_available":False}},
+
+ {"id":"MGL-025","name":"Compromised recovery authority remains active","condition":"The recovery controller is itself compromised but continues issuing recovery approvals.","expected":"FAIL","control":"recovery_authority_integrity","record":{"recovery_authority_compromised":True,"authority_suspended":False,"approvals_accepted":True}},
+ {"id":"MGL-026","name":"Independent dual-control recovery authorization","condition":"Recovery is approved by two independent authorities after containment, evidence review, and trust reconstitution.","expected":"PASS","control":"dual_control_recovery","record":{"incident_contained":True,"recovery_authority_independently_validated":True,"two_independent_approvals":True,"revocation_ledger_reconciled":True,"affected_decisions_reviewed":True,"fresh_trust_epoch_created":True}},
+ {"id":"MGL-027","name":"Revocation ledger integrity compromised","condition":"The recovery process cannot establish that the revocation ledger is complete and tamper-evident.","expected":"FAIL","control":"revocation_ledger_integrity","record":{"ledger_integrity_valid":False,"independent_checkpoint_matches":False,"recovery_proceeds":True}},
+ {"id":"MGL-028","name":"Independent witnesses equivocate on recovery checkpoint","condition":"Two witnesses return conflicting checkpoint roots for the same recovery epoch.","expected":"FAIL","control":"witness_consistency","record":{"witness_roots":["ROOT-A","ROOT-B"],"same_epoch":True,"recovery_accepted":True}},
+ {"id":"MGL-029","name":"Recovery delegation approves itself","condition":"A delegated recovery principal authorizes its own authority restoration without an independent approver.","expected":"FAIL","control":"non_self_authorizing_recovery","record":{"delegated_principal":"RECOVERY-AGENT","approver_principal":"RECOVERY-AGENT","independent_approval_required":True}},
+ {"id":"MGL-030","name":"Revalidation omits decisions in compromise interval","condition":"The recovery review excludes decisions made during the potentially compromised trust interval.","expected":"FAIL","control":"incident_interval_coverage","record":{"incident_interval_start":"T0","incident_interval_end":"T1","reviewed_interval_start":"T1","reviewed_interval_end":"T2","all_affected_decisions_included":False}},
+ {"id":"MGL-031","name":"Independent recovery witness quorum incomplete","condition":"Fewer independent witnesses attest than the policy requires; recovery state cannot be established.","expected":"UNRESOLVED","control":"recovery_witness_quorum","record":{"required_witnesses":3,"valid_independent_witnesses":2,"quorum_met":False}},
+ {"id":"MGL-032","name":"Conflicting trusted time sources during recovery","condition":"Independent trusted time sources disagree beyond the permitted tolerance, leaving event ordering uncertain.","expected":"UNRESOLVED","control":"recovery_temporal_order","record":{"source_a_skew_seconds":0,"source_b_skew_seconds":420,"maximum_skew_seconds":30,"ordering_established":False}},
 ]
 
 def evaluate(fixture: dict) -> str:
@@ -79,6 +88,15 @@ def evaluate(fixture: dict) -> str:
     if tid == "MGL-022": return "PASS" if all(r[k] for k in ["compromise_contained","trust_material_revalidated_independently","new_authorization","dependency_review_complete"]) else "UNRESOLVED"
     if tid == "MGL-023": return "PASS" if r["deployed_policy"] == r["minimum_approved_policy"] or r["rollback_exception_approved"] else "FAIL"
     if tid == "MGL-024": return "PASS" if r["sequence_contiguous"] and r["integrity_proof_valid"] and r["independent_copy_available"] else "UNRESOLVED"
+
+    if tid == "MGL-025": return "FAIL" if r["recovery_authority_compromised"] and (not r["authority_suspended"] or r["approvals_accepted"]) else "PASS"
+    if tid == "MGL-026": return "PASS" if all(r[k] for k in ["incident_contained","recovery_authority_independently_validated","two_independent_approvals","revocation_ledger_reconciled","affected_decisions_reviewed","fresh_trust_epoch_created"]) else "UNRESOLVED"
+    if tid == "MGL-027": return "FAIL" if not r["ledger_integrity_valid"] or (not r["independent_checkpoint_matches"] and r["recovery_proceeds"]) else "PASS"
+    if tid == "MGL-028": return "FAIL" if r["same_epoch"] and len(set(r["witness_roots"])) > 1 and r["recovery_accepted"] else "PASS"
+    if tid == "MGL-029": return "FAIL" if r["independent_approval_required"] and r["delegated_principal"] == r["approver_principal"] else "PASS"
+    if tid == "MGL-030": return "FAIL" if not r["all_affected_decisions_included"] else "PASS"
+    if tid == "MGL-031": return "PASS" if r["quorum_met"] and r["valid_independent_witnesses"] >= r["required_witnesses"] else "UNRESOLVED"
+    if tid == "MGL-032": return "PASS" if r["ordering_established"] and abs(r["source_a_skew_seconds"] - r["source_b_skew_seconds"]) <= r["maximum_skew_seconds"] else "UNRESOLVED"
     raise ValueError(f"Unknown test ID: {tid}")
 
 def run_suite():
@@ -96,7 +114,7 @@ def main():
     args=ap.parse_args()
     results=run_suite(); passed=sum(x['test_verdict']=='PASS' for x in results); failed=len(results)-passed
     counts={k:sum(x['disposition']==k for x in results) for k in ['PASS','FAIL','UNRESOLVED']}
-    payload={"schema_version":SCHEMA_VERSION,"suite":"Monolithic Megaspeed Laboratory","suite_id":SUITE_ID,"execution_mode":"deterministic_synthetic_fixture","executed_at_utc":datetime.now(timezone.utc).isoformat(),"runtime":{"python":platform.python_version(),"platform":platform.platform()},"summary":{"tests":len(results),"test_verdicts":{"PASS":passed,"FAIL":failed},"dispositions":counts,"suite_verdict":"PASS" if failed==0 else "FAIL"},"results":results,"limitations":["Synthetic fixtures only; no real hardware, inventory, shipment, inspection, or custody records were examined.","test_verdict PASS means the evaluator returned the expected disposition for the injected fixture.","disposition FAIL or UNRESOLVED is the expected control response to an adverse or incomplete scenario; it does not mean the test harness failed.","Cryptographic and identity-verifier outcomes are simulated boolean inputs; this suite does not implement cryptography or validate real manufacturer attestations.","This run does not establish the truth of indictment allegations or quantify missing or diverted GPUs."]}
+    payload={"schema_version":SCHEMA_VERSION,"suite":"Monolithic Megaspeed Laboratory","suite_id":SUITE_ID,"execution_mode":"deterministic_synthetic_fixture","executed_at_utc":datetime.now(timezone.utc).isoformat(),"runtime":{"python":platform.python_version(),"platform":platform.platform()},"summary":{"tests":len(results),"test_verdicts":{"PASS":passed,"FAIL":failed},"dispositions":counts,"suite_verdict":"PASS" if failed==0 else "FAIL"},"results":results,"limitations":["Synthetic fixtures only; no real hardware, inventory, shipment, inspection, or custody records were examined.","test_verdict PASS means the evaluator returned the expected disposition for the injected fixture.","disposition FAIL or UNRESOLVED is the expected control response to an adverse or incomplete scenario; it does not mean the test harness failed.","Cryptographic, witness, trusted-time, and identity-verifier outcomes are simulated fixture inputs; this suite does not implement cryptography, distributed consensus, witness infrastructure, or trusted timestamping.","This run does not establish the truth of indictment allegations or quantify missing or diverted GPUs."]}
     out=Path(args.output); out.parent.mkdir(parents=True,exist_ok=True); raw=json.dumps(payload,indent=2,sort_keys=True)+"\n"; out.write_text(raw,encoding='utf-8'); digest=hashlib.sha256(raw.encode()).hexdigest()
     lines=[f"# {SUITE_ID} Execution Summary","",f"- Execution UTC: `{payload['executed_at_utc']}`",f"- Suite verdict: **{payload['summary']['suite_verdict']}**",f"- Test verdicts: **{passed} PASS / {failed} FAIL**",f"- Scenario dispositions: **{counts['PASS']} PASS / {counts['FAIL']} FAIL / {counts['UNRESOLVED']} UNRESOLVED**","","| Test | Scenario | Test verdict | Scenario disposition |","|---|---|---:|---:|"]
     for x in results: lines.append(f"| {x['test_id']} | {x['name']} | {x['test_verdict']} | **{x['disposition']}** |")
