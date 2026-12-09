@@ -19,6 +19,7 @@ inductive TrustState where
 structure RecoveryRecord where
   incidentContained : Prop
   recoveryAuthorityIndependentlyValidated : Prop
+  recoveryPrincipal : String
   approvalA : String
   approvalB : String
   approvalAValid : Prop
@@ -35,6 +36,8 @@ def mayRestore (r : RecoveryRecord) : Prop :=
   r.approvalAValid ∧
   r.approvalBValid ∧
   r.approvalA ≠ r.approvalB ∧
+  r.recoveryPrincipal ≠ r.approvalA ∧
+  r.recoveryPrincipal ≠ r.approvalB ∧
   r.revocationLedgerReconciled ∧
   r.affectedDecisionsReviewed ∧
   r.incidentIntervalCovered ∧
@@ -80,35 +83,43 @@ theorem restoration_requires_distinct_approvers
     (h : TrustTransition .recoveryPending .trusted) :
     ∃ r : RecoveryRecord, r.approvalA ≠ r.approvalB := by
   obtain ⟨r, gates⟩ := restoration_requires_all_gates h
-  rcases gates with ⟨_, _, _, _, hdistinct, _, _, _, _⟩
+  rcases gates with ⟨_, _, _, _, hdistinct, _, _, _, _, _, _⟩
   exact ⟨r, hdistinct⟩
+
+theorem restoration_forbids_recovery_principal_approval
+    (h : TrustTransition .recoveryPending .trusted) :
+    ∃ r : RecoveryRecord, r.recoveryPrincipal ≠ r.approvalA ∧
+      r.recoveryPrincipal ≠ r.approvalB := by
+  obtain ⟨r, gates⟩ := restoration_requires_all_gates h
+  rcases gates with ⟨_, _, _, _, _, hA, hB, _, _, _, _⟩
+  exact ⟨r, hA, hB⟩
 
 theorem restoration_requires_revocation_reconciliation
     (h : TrustTransition .recoveryPending .trusted) :
     ∃ r : RecoveryRecord, r.revocationLedgerReconciled := by
   obtain ⟨r, gates⟩ := restoration_requires_all_gates h
-  rcases gates with ⟨_, _, _, _, _, hledger, _, _, _⟩
+  rcases gates with ⟨_, _, _, _, _, _, _, hledger, _, _, _⟩
   exact ⟨r, hledger⟩
 
 theorem restoration_requires_decision_review
     (h : TrustTransition .recoveryPending .trusted) :
     ∃ r : RecoveryRecord, r.affectedDecisionsReviewed := by
   obtain ⟨r, gates⟩ := restoration_requires_all_gates h
-  rcases gates with ⟨_, _, _, _, _, _, hreview, _, _⟩
+  rcases gates with ⟨_, _, _, _, _, _, _, _, hreview, _, _⟩
   exact ⟨r, hreview⟩
 
 theorem restoration_requires_incident_interval_coverage
     (h : TrustTransition .recoveryPending .trusted) :
     ∃ r : RecoveryRecord, r.incidentIntervalCovered := by
   obtain ⟨r, gates⟩ := restoration_requires_all_gates h
-  rcases gates with ⟨_, _, _, _, _, _, _, hinterval, _⟩
+  rcases gates with ⟨_, _, _, _, _, _, _, _, _, hinterval, _⟩
   exact ⟨r, hinterval⟩
 
 theorem restoration_requires_fresh_epoch
     (h : TrustTransition .recoveryPending .trusted) :
     ∃ r : RecoveryRecord, r.freshTrustEpochCreated := by
   obtain ⟨r, gates⟩ := restoration_requires_all_gates h
-  rcases gates with ⟨_, _, _, _, _, _, _, _, hfresh⟩
+  rcases gates with ⟨_, _, _, _, _, _, _, _, _, _, hfresh⟩
   exact ⟨r, hfresh⟩
 
 /-- Revoked evidence or evidence from another trust epoch is never accepted. -/
