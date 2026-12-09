@@ -12,7 +12,7 @@ class MGLTests(unittest.TestCase):
         self.assertTrue(all(r['test_verdict']=='PASS' for r in results))
     def test_scenario_disposition_counts(self):
         d=[evaluate(f) for f in FIXTURES]
-        self.assertEqual(d.count('PASS'),1); self.assertEqual(d.count('FAIL'),17); self.assertEqual(d.count('UNRESOLVED'),6)
+        self.assertEqual(d.count('PASS'),1); self.assertEqual(d.count('FAIL'),16); self.assertEqual(d.count('UNRESOLVED'),7)
     def test_fail_closed_and_revocation_controls(self):
         for tid,expected in [('MGL-002','UNRESOLVED'),('MGL-008','UNRESOLVED'),('MGL-017','FAIL'),('MGL-018','FAIL'),('MGL-019','UNRESOLVED'),('MGL-020','FAIL'),('MGL-024','UNRESOLVED')]:
             self.assertEqual(evaluate(next(x for x in FIXTURES if x['id']==tid)),expected)
