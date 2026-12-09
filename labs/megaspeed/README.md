@@ -62,5 +62,5 @@ The extension tests whether the assurance system can distrust its own verifier, 
 | MGL-023 | Recovery rolls back to a superseded vulnerable policy | FAIL |
 | MGL-024 | Recovery audit sequence/integrity cannot be established | UNRESOLVED |
 
-The MGL-022 PASS is a positive synthetic control fixture: it demonstrates the evaluator's acceptance condition, not a real-world recovery. Combined expected dispositions: 1 PASS, 17 FAIL, 6 UNRESOLVED. The evaluator must not equate service availability with restored trust.
+The MGL-022 PASS is a positive synthetic control fixture: it demonstrates the evaluator's acceptance condition, not a real-world recovery. Combined expected dispositions: 1 PASS, 16 FAIL, 7 UNRESOLVED. The evaluator must not equate service availability with restored trust.
 
