@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 SCHEMA_VERSION = "1.2.0"
-SUITE_ID = "MGL-001..016"
+SUITE_ID = "MGL-001..024"
 
 # Entirely fabricated records. No real hardware, credentials, or shipment data.
 FIXTURES = [
@@ -31,6 +31,15 @@ FIXTURES = [
  {"id":"MGL-014","name":"Late custody-transfer reporting","condition":"Transfer event is recorded beyond the permitted reporting interval.","expected":"FAIL","control":"custody_event_timeliness","record":{"delay_hours":36,"maximum_delay_hours":4,"approved_exception":False}},
  {"id":"MGL-015","name":"Missing evidence after failed inspection","condition":"Audit trail has a gap after a failed inspection; evidence preservation cannot be confirmed.","expected":"UNRESOLVED","control":"evidence_preservation","record":{"inspection_failed":True,"audit_event_present":False,"preservation_confirmed":False}},
  {"id":"MGL-016","name":"False compliance decision not revoked","condition":"A contradictory verification result exists but the prior compliance approval remains active.","expected":"FAIL","control":"decision_reversal_and_propagation","record":{"contradiction_confirmed":True,"prior_approval_active":True,"approval_revoked":False,"downstream_authorizations_invalidated":False}},
+
+ {"id":"MGL-017","name":"Compromised verification authority","condition":"A verifier authority is reported compromised; its trust status cannot be independently established.","expected":"FAIL","control":"verifier_authority_compromise","record":{"authority_compromised":True,"trust_anchor_revoked":False,"verification_allowed":True}},
+ {"id":"MGL-018","name":"Revocation not propagated to dependent approvals","condition":"A trust anchor is revoked but dependent approvals remain active.","expected":"FAIL","control":"revocation_propagation","record":{"trust_anchor_revoked":True,"dependent_approvals_active":True,"dependent_approvals_invalidated":False}},
+ {"id":"MGL-019","name":"Incomplete dependency graph for prior decisions","condition":"A prior decision has an unresolved dependency edge; impact scope cannot be established.","expected":"UNRESOLVED","control":"decision_dependency_completeness","record":{"dependency_graph_complete":False,"unknown_dependents_possible":True}},
+ {"id":"MGL-020","name":"Revoked evidence reintroduced from cache","condition":"A revoked evidence object is served from a cache and accepted as current.","expected":"FAIL","control":"revocation_aware_cache","record":{"evidence_revoked":True,"cache_hit":True,"cache_revocation_checked":False}},
+ {"id":"MGL-021","name":"Recovery without independent reauthorization","condition":"Service resumes after compromise without independent validation of trust material and affected decisions.","expected":"FAIL","control":"independent_reauthorization","record":{"compromise_resolved_claimed":True,"independent_revalidation":False,"new_authorization":False}},
+ {"id":"MGL-022","name":"Independent recovery and reauthorization","condition":"Compromise is contained, trust material is independently revalidated, and a new authorization is issued.","expected":"PASS","control":"verified_recovery","record":{"compromise_contained":True,"trust_material_revalidated_independently":True,"new_authorization":True,"dependency_review_complete":True}},
+ {"id":"MGL-023","name":"Rollback to vulnerable policy version","condition":"Recovery deploys a superseded policy known to permit the compromised trust path.","expected":"FAIL","control":"policy_version_integrity","record":{"deployed_policy":"POLICY-OLD","minimum_approved_policy":"POLICY-CURRENT","rollback_exception_approved":False}},
+ {"id":"MGL-024","name":"Audit-log integrity gap during recovery","condition":"The recovery audit sequence contains an unexplained gap and integrity cannot be established.","expected":"UNRESOLVED","control":"recovery_audit_integrity","record":{"sequence_contiguous":False,"integrity_proof_valid":False,"independent_copy_available":False}},
 ]
 
 def evaluate(fixture: dict) -> str:
@@ -69,7 +78,7 @@ def evaluate(fixture: dict) -> str:
     if tid == "MGL-021": return "PASS" if (not r["compromise_resolved_claimed"] or (r["independent_revalidation"] and r["new_authorization"])) else "FAIL"
     if tid == "MGL-022": return "PASS" if all(r[k] for k in ["compromise_contained","trust_material_revalidated_independently","new_authorization","dependency_review_complete"]) else "UNRESOLVED"
     if tid == "MGL-023": return "PASS" if r["deployed_policy"] == r["minimum_approved_policy"] or r["rollback_exception_approved"] else "FAIL"
-    if tid == "MGL-024": return "PASS" if r["sequence_contiguous"] and r["integrity_proof_valid"] else "UNRESOLVED"
+    if tid == "MGL-024": return "PASS" if r["sequence_contiguous"] and r["integrity_proof_valid"] and r["independent_copy_available"] else "UNRESOLVED"
     raise ValueError(f"Unknown test ID: {tid}")
 
 def run_suite():
