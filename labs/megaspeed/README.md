@@ -64,3 +64,14 @@ The extension tests whether the assurance system can distrust its own verifier, 
 
 The MGL-022 PASS is a positive synthetic control fixture: it demonstrates the evaluator's acceptance condition, not a real-world recovery. Combined expected dispositions: 1 PASS, 16 FAIL, 7 UNRESOLVED. The evaluator must not equate service availability with restored trust.
 
+
+
+## Main-branch CI validation
+
+MGL-001..024 completed successfully in GitHub Actions run #23: [view execution](https://github.com/enuminous/papers/actions/runs/48260547887). The run produced the `mgl-results` artifact (ID `16262847116`; expires 2027-03-09).
+
+- 24/24 evaluator test verdicts PASS
+- Scenario dispositions: 1 PASS, 16 FAIL, 7 UNRESOLVED
+- JSON SHA-256: `b4bbaf76d170309b560474c66bbc9d5af714b176da1dc60501d7652bb9f64d81`
+
+The CI artifact is the authoritative result bundle for this execution. The committed result files may reflect an earlier run; use the artifact for the exact timestamped execution record.
