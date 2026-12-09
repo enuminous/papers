@@ -398,3 +398,13 @@ These links provide direct access to nested reports, protocols, source snapshots
 
 
 
+
+
+## Neuralese assurance and interpretability series
+
+The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates emergent inter-agent communication from latent reasoning and tests each claim within explicit evidence limits.
+
+- **NEURAL-001 — Synthetic referential-game pilot:** exploratory result report; toy task only. [Protocol and source](research/neuralese-assurance/).
+- **NEURAL-002 — Independent protocol transfer:** source and protocol added; **NOT RUN** pending execution evidence. [Protocol](research/neuralese-assurance/NEURAL-002-PROTOCOL.md).
+- **NEURAL-003 — Adversarial channel integrity:** deterministic synthetic gate fixtures for malformed, unauthorized, replayed, stale, corrupted and semantically ambiguous messages. Semantic truth is explicitly **UNRESOLVED**; this is not a cryptographic or production security assessment. [Protocol](research/neuralese-assurance/NEURAL-003-PROTOCOL.md) · [Runner](research/neuralese-assurance/run_neural003.py) · [Tests](research/neuralese-assurance/test_neural003.py).
+
