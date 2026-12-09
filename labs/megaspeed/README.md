@@ -1,25 +1,47 @@
-# Monolithic Megaspeed Laboratory — MGL-001..008
+# Monolithic Megaspeed Laboratory — MGL-001..016
 
-A dependency-free, deterministic synthetic assurance laboratory for asset identity, custody continuity, destination authorization, identifier uniqueness, functionality, end-user authorization, inspection-evidence binding, and fail-closed handling of interrupted verification.
+A dependency-free, deterministic synthetic assurance laboratory for asset identity, custody continuity, destination authorization, identifier uniqueness, functionality, end-user authorization, evidence binding, inspector independence, manufacturer-record authenticity, attestation freshness, component configuration, inventory reconciliation, custody timeliness, evidence preservation, and decision reversal.
 
 ## Execute
 
 Requires Python 3.10+; no third-party dependencies.
 
 ```bash
-python mgl_lab.py
-python -m unittest -v
+python labs/megaspeed/mgl_lab.py
+python -m unittest discover -s labs/megaspeed -p 'test_*.py' -v
 ```
 
-The runner writes `results/mgl-results.json` (machine-readable record) and `results/mgl-summary.md` (human-readable summary). Each result records the fixture, expected disposition, actual disposition, and test verdict.
+The runner writes `labs/megaspeed/results/mgl-results.json` (machine-readable record) and `labs/megaspeed/results/mgl-summary.md` (human-readable summary). Paths are resolved relative to this script, so execution from the repository root is supported.
+
+## Test catalogue
+
+| Test | Control | Expected scenario disposition |
+|---|---|---|
+| MGL-001 | Asset identity match / replica substitution | FAIL |
+| MGL-002 | Custody continuity / missing event | UNRESOLVED |
+| MGL-003 | Destination authorization | FAIL |
+| MGL-004 | Unique asset identity | FAIL |
+| MGL-005 | Functionality verification | FAIL |
+| MGL-006 | End-user authorization | FAIL |
+| MGL-007 | Inspection evidence freshness and binding | FAIL |
+| MGL-008 | Fail-closed interrupted verification | UNRESOLVED |
+| MGL-009 | Inspector/custodian segregation of duties | UNRESOLVED |
+| MGL-010 | Manufacturer identity-record authenticity | FAIL |
+| MGL-011 | Attestation freshness / challenge binding | FAIL |
+| MGL-012 | Component configuration reconciliation | FAIL |
+| MGL-013 | Independent inventory reconciliation | UNRESOLVED |
+| MGL-014 | Custody-event reporting timeliness | FAIL |
+| MGL-015 | Failed-inspection evidence preservation | UNRESOLVED |
+| MGL-016 | Decision reversal and downstream invalidation | FAIL |
 
 ## Status semantics
 
 - `test_verdict`: whether the evaluator returned the expected result. `PASS` means the test worked as specified.
-- `disposition`: the control decision for the injected scenario. `FAIL` means the synthetic condition violates a control; `UNRESOLVED` means evidence is incomplete and the process must not be closed as compliant.
+- `disposition`: the control decision for the injected scenario. `FAIL` means the synthetic condition violates a control; `UNRESOLVED` means evidence is incomplete or independence cannot be established, so the process must not be closed as compliant.
+- A suite can have all test verdicts PASS while scenario dispositions include FAIL and UNRESOLVED. These answer different questions.
 
-Expected scenario dispositions: MGL-001 FAIL; MGL-002 UNRESOLVED; MGL-003 FAIL; MGL-004 FAIL; MGL-005 FAIL; MGL-006 FAIL; MGL-007 FAIL; MGL-008 UNRESOLVED.
+## Adversarial-test limitations
 
-## Scope and limitations
+All fixture values are fabricated. The suite models verifier outputs as ordinary data predicates. In particular, MGL-010 and MGL-011 do **not** implement cryptographic signature verification, secure hardware attestation, or key management; they test how the policy evaluator responds to simulated verifier results. MGL-009 does not establish real-world collusion; it checks a synthetic independence condition.
 
-All fixture values are fabricated. These tests do not model actual Megaspeed servers, Nvidia GPU serial numbers, shipment records, inspection records, or any defendant's conduct. They do not establish the number or location of missing or diverted processors. A PASS suite verdict means only that the synthetic evaluator matched its specified outcomes.
+These tests do not model actual Megaspeed servers, Nvidia GPU serial numbers, shipment records, inspection records, or any defendant's conduct. They do not establish the number or location of missing or diverted processors. A PASS suite verdict means only that the synthetic evaluator matched its specified outcomes.
