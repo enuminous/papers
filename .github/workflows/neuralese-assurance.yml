@@ -32,3 +32,5 @@ jobs:
         run: python run_neural002.py --pairs 2 --steps 50 --batch-size 32 --batches 2 --output /tmp/neural002-smoke.json
       - name: NEURAL-003 synthetic assurance smoke run
         run: python run_neural003.py --output /tmp/neural003-smoke.json
+      - name: NEURAL-004 causal intervention run
+        run: python run_neural004.py --seed 41 --epochs 500 --output /tmp/neural004-results.json
