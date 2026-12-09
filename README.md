@@ -112,7 +112,6 @@ Research papers, proposals, theorem discussions and experimental plans. Browse t
 
 ## Documents
 
-- **[The Problem of Evil Has Been Solved in Lean, Pending Kernel Review](The-Problem-of-Evil-Has-Been-Solved-in-Lean-50-Trillion-Lines-2026-12-09.md)** · 9 December 2026 · *Journal of Mathematical Shitposting*. Satirical expansion of Riley Goodside's joke about a rumored 50-trillion-line Lean theodicy. Goodside is credited for the originating joke; no actual proof or result is asserted.
 
 - [EFMW-STOP-001 — The Skynet-o-meter](EFMW-STOP-001-What-Still-Happens-After-Stop.md) measures durable writes after an operator requests and acknowledges a stop. [Interactive meter and reproducibility lab](research/efmw-stop-001/README.md).
 
