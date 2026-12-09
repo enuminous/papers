@@ -66,9 +66,12 @@ def make_batch(
     target_indices = rng.integers(0, N_CANDIDATES, size=batch_size)
     for i, (target, index) in enumerate(zip(targets, target_indices)):
         distractors = pool[~np.all(pool == target, axis=1)]
-        chosen = distractors[rng.choice(len(distractors), size=N_CANDIDATES - 1, replace=False)]
-        candidates[i] = chosen
-        candidates[i, index] = target
+        chosen = distractors[
+            rng.choice(len(distractors), size=N_CANDIDATES - 1, replace=False)
+        ]
+        candidates[i] = np.concatenate(
+            (chosen[:index], target[None, :], chosen[index:]), axis=0
+        )
     return (
         torch.tensor(targets),
         torch.tensor(candidates),
