@@ -408,3 +408,6 @@ The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates 
 - **NEURAL-002 — Independent protocol transfer:** source and protocol added; **NOT RUN** pending execution evidence. [Protocol](research/neuralese-assurance/NEURAL-002-PROTOCOL.md).
 - **NEURAL-003 — Adversarial channel integrity:** deterministic synthetic gate fixtures for malformed, unauthorized, replayed, stale, corrupted and semantically ambiguous messages. Semantic truth is explicitly **UNRESOLVED**; this is not a cryptographic or production security assessment. [Protocol](research/neuralese-assurance/NEURAL-003-PROTOCOL.md) · [Runner](research/neuralese-assurance/run_neural003.py) · [Tests](research/neuralese-assurance/test_neural003.py).
 
+
+
+- **NEURAL-004 — Causal intervention on latent representations:** controlled synthetic six-bit parity classifier; zeroing, permutation, coordinate ablation and noise interventions. [Protocol](research/neuralese-assurance/NEURAL-004-PROTOCOL.md) · [Runner](research/neuralese-assurance/run_neural004.py) · [Results template](research/neuralese-assurance/NEURAL-004-RESULTS-TEMPLATE.md). Results are limited to the synthetic model.
