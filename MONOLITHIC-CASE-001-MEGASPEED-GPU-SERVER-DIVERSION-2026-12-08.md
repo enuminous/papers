@@ -327,3 +327,30 @@ The merged main-branch workflow completed successfully on December 9, 2026.
 - Machine-readable JSON SHA-256: `b4bbaf76d170309b560474c66bbc9d5af714b176da1dc60501d7652bb9f64d81`
 
 The CI artifact is the authoritative MGL-001..024 execution record. The results remain synthetic evaluator outcomes; they do not establish facts about real assets, shipments, or conduct.
+
+
+## 16. Adversarial recovery-authority extension: MGL-025 through MGL-032
+
+The next extension tests whether recovery can remain trustworthy when the recovery mechanism itself is subject to compromise, equivocation, self-authorization, incomplete incident scope, or uncertain event ordering.
+
+| Test | Injected condition | Expected disposition |
+|---|---|---|
+| MGL-025 | Compromised recovery authority continues issuing approvals | FAIL |
+| MGL-026 | Independent dual-control recovery satisfies every required gate | PASS |
+| MGL-027 | Revocation ledger integrity/checkpoint cannot be established while recovery proceeds | FAIL |
+| MGL-028 | Independent witnesses provide conflicting roots for the same recovery epoch | FAIL |
+| MGL-029 | Delegated recovery principal approves its own restoration | FAIL |
+| MGL-030 | Revalidation excludes decisions made during the compromise interval | FAIL |
+| MGL-031 | Independent witness quorum is below the required threshold | UNRESOLVED |
+| MGL-032 | Trusted time sources conflict; event ordering remains uncertain | UNRESOLVED |
+
+MGL-026 is a positive synthetic control fixture. Its PASS requires all six gates: incident containment, independent validation of the recovery authority, two independent approvals, revocation-ledger reconciliation, review of affected decisions, and a fresh trust epoch. Any missing gate returns UNRESOLVED.
+
+The combined MGL-001..032 expected scenario dispositions are **2 PASS, 21 FAIL, and 9 UNRESOLVED**, with all 32 evaluator test verdicts expected to PASS. These are synthetic evaluator results, not real-world findings.
+
+**Recovery-of-recovery principle:** No authority may restore itself. Recovery authority must itself be independently validated; revocation state must be reconciled against an independent checkpoint; witnesses must agree on the same epoch; delegation must not create self-approval; and the full compromise interval must be included in impact review. When quorum or event ordering cannot be established, recovery remains UNRESOLVED.
+
+**Limitations:** The new cases are fabricated predicates. They do not implement production PKI, threshold cryptography, distributed consensus, tamper-evident transparency logs, secure time services, or real independent witnesses. They test policy response to simulated states only.
+
+**Correction to section 15:** The MGL-001..024 disposition total is **1 PASS, 16 FAIL, 7 UNRESOLVED**. An earlier sentence in section 15 stated 17 FAIL and 6 UNRESOLVED; that was a documentation arithmetic error. The CI-generated result artifact and README totals were correct.
+

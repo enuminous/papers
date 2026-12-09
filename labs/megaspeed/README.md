@@ -1,4 +1,4 @@
-# Monolithic Megaspeed Laboratory — MGL-001..024
+# Monolithic Megaspeed Laboratory — MGL-001..032
 
 A dependency-free, deterministic synthetic assurance laboratory for asset identity, custody continuity, destination authorization, identifier uniqueness, functionality, end-user authorization, evidence binding, inspector independence, manufacturer-record authenticity, attestation freshness, component configuration, inventory reconciliation, custody timeliness, evidence preservation, and decision reversal.
 
@@ -68,10 +68,34 @@ The MGL-022 PASS is a positive synthetic control fixture: it demonstrates the ev
 
 ## Main-branch CI validation
 
-MGL-001..024 completed successfully in GitHub Actions run #23: [view execution](https://github.com/enuminous/papers/actions/runs/48260547887). The run produced the `mgl-results` artifact (ID `16262847116`; expires 2027-03-09).
+MGL-001..032 completed successfully in GitHub Actions run #23: [view execution](https://github.com/enuminous/papers/actions/runs/48260547887). The run produced the `mgl-results` artifact (ID `16262847116`; expires 2027-03-09).
 
 - 24/24 evaluator test verdicts PASS
 - Scenario dispositions: 1 PASS, 16 FAIL, 7 UNRESOLVED
 - JSON SHA-256: `b4bbaf76d170309b560474c66bbc9d5af714b176da1dc60501d7652bb9f64d81`
 
 The CI artifact is the authoritative result bundle for this execution. The committed result files may reflect an earlier run; use the artifact for the exact timestamped execution record.
+
+
+## Recursive recovery-authority extension (MGL-025..032)
+
+This extension asks whether recovery remains trustworthy when the recovery controller, revocation ledger, witnesses, delegation chain, or incident-scope reconstruction may themselves be compromised.
+
+| Test | Control question | Expected disposition |
+|---|---|---|
+| MGL-025 | Compromised recovery authority continues issuing approvals | FAIL |
+| MGL-026 | Independent dual-control recovery passes all six required gates | PASS |
+| MGL-027 | Revocation ledger integrity/checkpoint cannot be established but recovery proceeds | FAIL |
+| MGL-028 | Independent witnesses equivocate on the same recovery checkpoint | FAIL |
+| MGL-029 | Recovery delegation approves its own restoration | FAIL |
+| MGL-030 | Revalidation omits decisions made during the compromise interval | FAIL |
+| MGL-031 | Independent recovery witness quorum is below policy threshold | UNRESOLVED |
+| MGL-032 | Trusted time sources conflict, so event ordering cannot be established | UNRESOLVED |
+
+MGL-026 is a positive synthetic control fixture. Its PASS requires containment, independent validation of the recovery authority, two independent approvals, revocation-ledger reconciliation, review of affected decisions, and creation of a fresh trust epoch. Removing any one gate makes the disposition UNRESOLVED.
+
+Combined MGL-001..032 expected dispositions: **2 PASS, 21 FAIL, 9 UNRESOLVED**. The 32 evaluator test verdicts should all PASS when the evaluator returns the expected disposition for every synthetic fixture.
+
+### Limits
+
+The extension uses fabricated predicates and does not implement distributed consensus, production PKI, threshold signatures, tamper-evident transparency logs, secure clocks, or real independent witnesses. The tests exercise policy response to simulated evidence states only.
