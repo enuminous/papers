@@ -1,4 +1,4 @@
-# Monolithic Megaspeed Laboratory — MGL-001..016
+# Monolithic Megaspeed Laboratory — MGL-001..024
 
 A dependency-free, deterministic synthetic assurance laboratory for asset identity, custody continuity, destination authorization, identifier uniqueness, functionality, end-user authorization, evidence binding, inspector independence, manufacturer-record authenticity, attestation freshness, component configuration, inventory reconciliation, custody timeliness, evidence preservation, and decision reversal.
 
@@ -32,7 +32,7 @@ The runner writes `labs/megaspeed/results/mgl-results.json` (machine-readable re
 | MGL-013 | Independent inventory reconciliation | UNRESOLVED |
 | MGL-014 | Custody-event reporting timeliness | FAIL |
 | MGL-015 | Failed-inspection evidence preservation | UNRESOLVED |
-| MGL-016 | Decision reversal and downstream invalidation | FAIL |
+| MGL-016 | Decision reversal and downstream invalidation | FAIL |\n| MGL-017 | Compromised verification authority | FAIL |\n| MGL-018 | Revocation propagation to dependent approvals | FAIL |\n| MGL-019 | Decision dependency graph completeness | UNRESOLVED |\n| MGL-020 | Revocation-aware cache handling | FAIL |\n| MGL-021 | Independent reauthorization after compromise | FAIL |\n| MGL-022 | Independently validated recovery | PASS |\n| MGL-023 | Policy-version rollback protection | FAIL |\n| MGL-024 | Recovery audit-log integrity | UNRESOLVED |
 
 ## Status semantics
 
@@ -45,3 +45,22 @@ The runner writes `labs/megaspeed/results/mgl-results.json` (machine-readable re
 All fixture values are fabricated. The suite models verifier outputs as ordinary data predicates. In particular, MGL-010 and MGL-011 do **not** implement cryptographic signature verification, secure hardware attestation, or key management; they test how the policy evaluator responds to simulated verifier results. MGL-009 does not establish real-world collusion; it checks a synthetic independence condition.
 
 These tests do not model actual Megaspeed servers, Nvidia GPU serial numbers, shipment records, inspection records, or any defendant's conduct. They do not establish the number or location of missing or diverted processors. A PASS suite verdict means only that the synthetic evaluator matched its specified outcomes.
+
+
+## Recursive assurance and recovery extension (MGL-017..024)
+
+The extension tests whether the assurance system can distrust its own verifier, propagate revocation, enumerate dependent decisions, prevent revoked evidence from re-entering through caches, and recover only through independent validation.
+
+| Test | Control question | Expected disposition |
+|---|---|---|
+| MGL-017 | Compromised verifier authority remains usable | FAIL |
+| MGL-018 | Revoked trust anchor leaves dependent approvals active | FAIL |
+| MGL-019 | Dependency graph is incomplete; impact scope is unknown | UNRESOLVED |
+| MGL-020 | Revoked evidence is accepted from cache without rechecking revocation | FAIL |
+| MGL-021 | Recovery resumes without independent revalidation and new authorization | FAIL |
+| MGL-022 | Containment, independent trust revalidation, dependency review, and new authorization all succeed | PASS |
+| MGL-023 | Recovery rolls back to a superseded vulnerable policy | FAIL |
+| MGL-024 | Recovery audit sequence/integrity cannot be established | UNRESOLVED |
+
+The MGL-022 PASS is a positive synthetic control fixture: it demonstrates the evaluator's acceptance condition, not a real-world recovery. Combined expected dispositions: 1 PASS, 17 FAIL, 6 UNRESOLVED. The evaluator must not equate service availability with restored trust.
+
