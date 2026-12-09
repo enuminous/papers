@@ -275,3 +275,16 @@ The combined suite now contains 16 cases. Synthetic logic verification returned 
 - Laboratory: https://github.com/enuminous/papers/tree/main/labs/megaspeed
 - Machine-readable results: https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-results.json
 - Execution summary: https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-summary.md
+
+
+### CI execution record
+
+GitHub Actions run **#11** completed successfully on December 9, 2026. The result generator, unit-test step, and machine-readable artifact upload all completed successfully.
+
+- Run: https://github.com/enuminous/papers/actions/runs/48259987013
+- Artifact ID: 16262232174 (mgl-results; retained by GitHub until March 9, 2027)
+- Executed UTC: 2026-12-09T08:20:58.208662+00:00
+- Test verdicts: 16 PASS / 0 FAIL
+- Scenario dispositions: 11 FAIL / 5 UNRESOLVED / 0 PASS
+
+The committed JSON and Markdown summaries record this CI execution. The test suite's cryptographic checks remain simulated verifier outcomes, not real cryptographic validation.
