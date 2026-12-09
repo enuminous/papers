@@ -61,21 +61,29 @@ def make_batch(
     pool: np.ndarray,
     batch_size: int,
 ) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
-    targets = pool[rng.integers(0, len(pool), size=batch_size)]
-    candidates = np.empty((batch_size, N_CANDIDATES, N_FEATURES), dtype=np.float32)
-    target_indices = rng.integers(0, N_CANDIDATES, size=batch_size)
-    for i, (target, index) in enumerate(zip(targets, target_indices)):
-        distractors = pool[~np.all(pool == target, axis=1)]
-        chosen = distractors[
-            rng.choice(len(distractors), size=N_CANDIDATES - 1, replace=False)
-        ]
-        candidates[i] = np.concatenate(
-            (chosen[:index], target[None, :], chosen[index:]), axis=0
-        )
+    target_indices_in_pool = rng.integers(0, len(pool), size=batch_size)
+    targets = pool[target_indices_in_pool]
+    target_positions = rng.integers(0, N_CANDIDATES, size=batch_size)
+
+    # Randomly rank the pool for each example; exclude the target and take
+    # three distinct distractors. This vectorized construction avoids
+    # duplicate candidates and avoids a slow per-example Python sampling loop.
+    scores = rng.random((batch_size, len(pool)))
+    scores[np.arange(batch_size), target_indices_in_pool] = -1.0
+    distractor_indices = np.argpartition(
+        scores, - (N_CANDIDATES - 1), axis=1
+    )[:, -(N_CANDIDATES - 1):]
+    distractors = pool[distractor_indices]
+
+    slots = np.arange(N_CANDIDATES)[None, :]
+    distractor_slots = slots - (slots > target_positions[:, None])
+    candidates = distractors[np.arange(batch_size)[:, None], distractor_slots]
+    candidates[np.arange(batch_size), target_positions] = targets
+
     return (
         torch.tensor(targets),
         torch.tensor(candidates),
-        torch.tensor(target_indices, dtype=torch.long),
+        torch.tensor(target_positions, dtype=torch.long),
     )
 
 
@@ -107,6 +115,7 @@ def accuracy(sender: Sender, receiver: Receiver, pool: np.ndarray, seed: int,
 def train_seed(seed: int, steps: int = 3000, batch_size: int = 256) -> dict:
     np.random.seed(seed)
     torch.manual_seed(seed)
+    torch.set_num_threads(1)
     rng = np.random.default_rng(seed)
     train_pool = object_pool(held_out=False)
     held_test_pool = object_pool(held_out=True)
