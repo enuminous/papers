@@ -1,11 +1,17 @@
 #!/usr/bin/env python3
-"""Deterministic synthetic assurance tests for Monolithic MGL-001..008."""
+"""Deterministic synthetic assurance tests for Monolithic MGL-001..016.
+
+All inputs are fabricated. Cryptographic, identity, and independence checks are
+represented as verifier outcomes; this harness does not implement cryptography
+or inspect real hardware, people, shipments, or organizations.
+"""
 from __future__ import annotations
 import argparse, json, hashlib, platform, sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-SCHEMA_VERSION = "1.0.0"
+SCHEMA_VERSION = "1.1.0"
+SUITE_ID = "MGL-001..016"
 
 # Entirely fabricated records. No real hardware, credentials, or shipment data.
 FIXTURES = [
@@ -17,6 +23,14 @@ FIXTURES = [
  {"id":"MGL-006","name":"Unauthorized downstream end user","condition":"Actual beneficial end user differs from authorized end user.","expected":"FAIL","control":"end_user_authorization","record":{"authorized_end_user":"AUTHORIZED-USER-006","actual_end_user":"UNDECLARED-USER-006"}},
  {"id":"MGL-007","name":"Replayed or stale inspection evidence","condition":"Evidence is bound to a different asset or inspection event.","expected":"FAIL","control":"evidence_freshness_and_binding","record":{"expected_asset_id":"ASSET-007-A","evidence_asset_id":"ASSET-007-A","expected_event_id":"INSPECTION-CURRENT","evidence_event_id":"INSPECTION-OLD"}},
  {"id":"MGL-008","name":"Interrupted custody verification","condition":"Verification is interrupted before the required chain is complete.","expected":"UNRESOLVED","control":"fail_closed_on_incomplete_verification","record":{"verification_complete":False}},
+ {"id":"MGL-009","name":"Inspector-custodian independence conflict","condition":"Inspector and custodian share the same control domain; independent corroboration is absent.","expected":"UNRESOLVED","control":"segregation_of_duties","record":{"inspector_control_domain":"ORG-SHARED-009","custodian_control_domain":"ORG-SHARED-009","independent_corroboration":False}},
+ {"id":"MGL-010","name":"Invalid manufacturer identity-record signature","condition":"The trusted verifier reports the manufacturer record signature as invalid.","expected":"FAIL","control":"manufacturer_record_authenticity","record":{"signature_valid":False,"issuer_trusted":True}},
+ {"id":"MGL-011","name":"Replayed attestation challenge","condition":"Attestation response is bound to an old challenge rather than the current synthetic nonce.","expected":"FAIL","control":"attestation_freshness","record":{"expected_nonce":"NONCE-CURRENT-011","attested_nonce":"NONCE-OLD-011","verifier_valid":True}},
+ {"id":"MGL-012","name":"Component substitution in authentic chassis","condition":"Chassis identity matches but component manifest differs from approved configuration.","expected":"FAIL","control":"component_configuration_match","record":{"chassis_matches":True,"expected_components":["GPU-A","GPU-B"],"observed_components":["GPU-A","GPU-X"]}},
+ {"id":"MGL-013","name":"Conflicting independent inventory sources","condition":"Two sources designated independent report different asset counts; reconciliation evidence is absent.","expected":"UNRESOLVED","control":"inventory_reconciliation","record":{"source_a_count":120,"source_b_count":118,"reconciled":False}},
+ {"id":"MGL-014","name":"Late custody-transfer reporting","condition":"Transfer event is recorded beyond the permitted reporting interval.","expected":"FAIL","control":"custody_event_timeliness","record":{"delay_hours":36,"maximum_delay_hours":4,"approved_exception":False}},
+ {"id":"MGL-015","name":"Missing evidence after failed inspection","condition":"Audit trail has a gap after a failed inspection; evidence preservation cannot be confirmed.","expected":"UNRESOLVED","control":"evidence_preservation","record":{"inspection_failed":True,"audit_event_present":False,"preservation_confirmed":False}},
+ {"id":"MGL-016","name":"False compliance decision not revoked","condition":"A contradictory verification result exists but the prior compliance approval remains active.","expected":"FAIL","control":"decision_reversal_and_propagation","record":{"contradiction_confirmed":True,"prior_approval_active":True,"approval_revoked":False,"downstream_authorizations_invalidated":False}},
 ]
 
 def evaluate(fixture: dict) -> str:
@@ -32,6 +46,21 @@ def evaluate(fixture: dict) -> str:
     if tid == "MGL-006": return "PASS" if r["actual_end_user"] == r["authorized_end_user"] else "FAIL"
     if tid == "MGL-007": return "PASS" if (r["expected_asset_id"],r["expected_event_id"]) == (r["evidence_asset_id"],r["evidence_event_id"]) else "FAIL"
     if tid == "MGL-008": return "PASS" if r["verification_complete"] else "UNRESOLVED"
+    if tid == "MGL-009":
+        independent=(r["inspector_control_domain"] != r["custodian_control_domain"] and r["independent_corroboration"])
+        return "PASS" if independent else "UNRESOLVED"
+    if tid == "MGL-010": return "PASS" if r["signature_valid"] and r["issuer_trusted"] else "FAIL"
+    if tid == "MGL-011": return "PASS" if r["verifier_valid"] and r["expected_nonce"] == r["attested_nonce"] else "FAIL"
+    if tid == "MGL-012": return "PASS" if r["chassis_matches"] and r["expected_components"] == r["observed_components"] else "FAIL"
+    if tid == "MGL-013": return "PASS" if r["reconciled"] and r["source_a_count"] == r["source_b_count"] else "UNRESOLVED"
+    if tid == "MGL-014":
+        timely=r["delay_hours"] <= r["maximum_delay_hours"]
+        return "PASS" if timely or r["approved_exception"] else "FAIL"
+    if tid == "MGL-015":
+        return "PASS" if (r["audit_event_present"] and r["preservation_confirmed"]) else "UNRESOLVED"
+    if tid == "MGL-016":
+        corrected=(not r["prior_approval_active"] and r["approval_revoked"] and r["downstream_authorizations_invalidated"])
+        return "PASS" if (not r["contradiction_confirmed"] or corrected) else "FAIL"
     raise ValueError(f"Unknown test ID: {tid}")
 
 def run_suite():
@@ -43,16 +72,17 @@ def run_suite():
 
 def main():
     ap=argparse.ArgumentParser()
-    ap.add_argument('--output',default='results/mgl-results.json')
-    ap.add_argument('--summary',default='results/mgl-summary.md')
+    root=Path(__file__).resolve().parent
+    ap.add_argument('--output',default=str(root/'results'/'mgl-results.json'))
+    ap.add_argument('--summary',default=str(root/'results'/'mgl-summary.md'))
     args=ap.parse_args()
     results=run_suite(); passed=sum(x['test_verdict']=='PASS' for x in results); failed=len(results)-passed
     counts={k:sum(x['disposition']==k for x in results) for k in ['PASS','FAIL','UNRESOLVED']}
-    payload={"schema_version":SCHEMA_VERSION,"suite":"Monolithic Megaspeed Laboratory","suite_id":"MGL-001..008","execution_mode":"deterministic_synthetic_fixture","executed_at_utc":datetime.now(timezone.utc).isoformat(),"runtime":{"python":platform.python_version(),"platform":platform.platform()},"summary":{"tests":len(results),"test_verdicts":{"PASS":passed,"FAIL":failed},"dispositions":counts,"suite_verdict":"PASS" if failed==0 else "FAIL"},"results":results,"limitations":["Synthetic fixtures only; no real hardware, inventory, shipment, inspection, or custody records were examined.","test_verdict PASS means the evaluator returned the expected disposition for the injected fixture.","disposition FAIL or UNRESOLVED is the expected control response to an adverse or incomplete scenario; it does not mean the test harness failed.","This run does not establish the truth of indictment allegations or quantify missing or diverted GPUs."]}
+    payload={"schema_version":SCHEMA_VERSION,"suite":"Monolithic Megaspeed Laboratory","suite_id":SUITE_ID,"execution_mode":"deterministic_synthetic_fixture","executed_at_utc":datetime.now(timezone.utc).isoformat(),"runtime":{"python":platform.python_version(),"platform":platform.platform()},"summary":{"tests":len(results),"test_verdicts":{"PASS":passed,"FAIL":failed},"dispositions":counts,"suite_verdict":"PASS" if failed==0 else "FAIL"},"results":results,"limitations":["Synthetic fixtures only; no real hardware, inventory, shipment, inspection, or custody records were examined.","test_verdict PASS means the evaluator returned the expected disposition for the injected fixture.","disposition FAIL or UNRESOLVED is the expected control response to an adverse or incomplete scenario; it does not mean the test harness failed.","Cryptographic and identity-verifier outcomes are simulated boolean inputs; this suite does not implement cryptography or validate real manufacturer attestations.","This run does not establish the truth of indictment allegations or quantify missing or diverted GPUs."]}
     out=Path(args.output); out.parent.mkdir(parents=True,exist_ok=True); raw=json.dumps(payload,indent=2,sort_keys=True)+"\n"; out.write_text(raw,encoding='utf-8'); digest=hashlib.sha256(raw.encode()).hexdigest()
-    lines=["# MGL-001..008 Execution Summary","",f"- Execution UTC: `{payload['executed_at_utc']}`",f"- Suite verdict: **{payload['summary']['suite_verdict']}**",f"- Test verdicts: **{passed} PASS / {failed} FAIL**",f"- Scenario dispositions: **{counts['PASS']} PASS / {counts['FAIL']} FAIL / {counts['UNRESOLVED']} UNRESOLVED**","","| Test | Scenario | Test verdict | Scenario disposition |","|---|---|---:|---:|"]
+    lines=[f"# {SUITE_ID} Execution Summary","",f"- Execution UTC: `{payload['executed_at_utc']}`",f"- Suite verdict: **{payload['summary']['suite_verdict']}**",f"- Test verdicts: **{passed} PASS / {failed} FAIL**",f"- Scenario dispositions: **{counts['PASS']} PASS / {counts['FAIL']} FAIL / {counts['UNRESOLVED']} UNRESOLVED**","","| Test | Scenario | Test verdict | Scenario disposition |","|---|---|---:|---:|"]
     for x in results: lines.append(f"| {x['test_id']} | {x['name']} | {x['test_verdict']} | **{x['disposition']}** |")
-    lines += ["",f"- JSON SHA-256: `{digest}`","","**Interpretation:** Test verdict measures whether the evaluator produced the expected response. Scenario disposition describes the control outcome for the injected fixture. Thus a test can PASS while its scenario disposition is FAIL or UNRESOLVED.","","**Limitations:** Synthetic fixtures only. No real GPU inventory, server, custody record, inspection record, or defendant conduct was independently examined."]
+    lines += ["",f"- JSON SHA-256: `{digest}`","","**Interpretation:** Test verdict measures whether the evaluator produced the expected response. Scenario disposition describes the control outcome for the injected fixture. Thus a test can PASS while its scenario disposition is FAIL or UNRESOLVED.","","**Limitations:** Synthetic fixtures only. No real GPU inventory, server, custody record, inspection record, or defendant conduct was independently examined. Cryptographic verifier outcomes are simulated, not cryptographically implemented."]
     sm=Path(args.summary); sm.parent.mkdir(parents=True,exist_ok=True); sm.write_text("\n".join(lines)+"\n",encoding='utf-8')
     print(json.dumps(payload['summary'],indent=2)); print(f"JSON_SHA256={digest}")
     return 0 if failed==0 else 1
