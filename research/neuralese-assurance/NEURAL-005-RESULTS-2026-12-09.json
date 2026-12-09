@@ -1,0 +1,17 @@
+{
+  "config": {"attributes":4,"batch_size":128,"candidate_count":4,"heldout_object_count":4,"heldout_object_ids":[3,5,10,12],"message_dimensions":8,"seed_base":41,"seeds":5,"steps_per_seed":1200,"train_object_count":12},
+  "criteria": {"compositional_probe":"mean heldout linear attribute probe >= 0.90","heldout_generalization":"mean heldout accuracy >= 0.80","interpretation":"Exploratory gates, not proof of natural language.","message_dependence":"heldout intact - zero-message >= 0.20","task_learning":"mean seen accuracy >= 0.90"},
+  "disposition":"CANDIDATE_EMERGENT_COMPOSITIONAL_PROTOCOL",
+  "experiment":"NEURAL-005",
+  "means":{"heldout_accuracy":1.0,"heldout_linear_attribute_probe_accuracy":1.0,"heldout_shuffled_message_accuracy":0.319140625,"heldout_zero_message_accuracy":0.1453125,"seen_accuracy":1.0},
+  "per_seed":[
+    {"heldout_accuracy":1.0,"heldout_linear_attribute_probe_accuracy":1.0,"heldout_shuffled_message_accuracy":0.3046875,"heldout_zero_message_accuracy":0.1796875,"seed":41,"seen_accuracy":1.0},
+    {"heldout_accuracy":1.0,"heldout_linear_attribute_probe_accuracy":1.0,"heldout_shuffled_message_accuracy":0.36328125,"heldout_zero_message_accuracy":0.0810546875,"seed":42,"seen_accuracy":1.0},
+    {"heldout_accuracy":1.0,"heldout_linear_attribute_probe_accuracy":1.0,"heldout_shuffled_message_accuracy":0.3486328125,"heldout_zero_message_accuracy":0.0791015625,"seed":43,"seen_accuracy":1.0},
+    {"heldout_accuracy":1.0,"heldout_linear_attribute_probe_accuracy":1.0,"heldout_shuffled_message_accuracy":0.2958984375,"heldout_zero_message_accuracy":0.1728515625,"seed":44,"seen_accuracy":1.0},
+    {"heldout_accuracy":1.0,"heldout_linear_attribute_probe_accuracy":1.0,"heldout_shuffled_message_accuracy":0.283203125,"heldout_zero_message_accuracy":0.2138671875,"seed":45,"seen_accuracy":1.0}
+  ],
+  "result_sha256":"e64d2e14008b968df0ab18378ec379937344c1a175d05c6f3bdbaf3441e5ea2e",
+  "status":"EXPLORATORY_SYNTHETIC_RUN",
+  "warning":"Synthetic referential game; results do not establish human-like language, general reasoning, or deployed-agent behavior."
+}
