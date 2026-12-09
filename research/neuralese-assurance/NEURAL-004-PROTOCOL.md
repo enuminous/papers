@@ -5,7 +5,7 @@
 
 ## Design
 
-A small feed-forward classifier learns six-bit parity. Its eight-dimensional bottleneck is the intervention target. The dataset is exhaustively enumerated, then deterministically split into training and test sets. Training, architecture, optimizer, and random seed are fixed in the runner.
+A small feed-forward classifier learns XOR of the first two bits in a six-bit input; the remaining four bits are distractor features. Its eight-dimensional bottleneck is the intervention target. The 64 inputs are exhaustively enumerated and split by a seeded random permutation (48 train / 16 test), preventing test membership from being determined by a single input bit. Training, architecture, optimizer, and random seed are fixed in the runner.
 
 ## Interventions
 
