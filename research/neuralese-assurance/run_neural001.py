@@ -65,7 +65,9 @@ def make_batch(
     candidates = np.empty((batch_size, N_CANDIDATES, N_FEATURES), dtype=np.float32)
     target_indices = rng.integers(0, N_CANDIDATES, size=batch_size)
     for i, (target, index) in enumerate(zip(targets, target_indices)):
-        candidates[i] = pool[rng.choice(len(pool), size=N_CANDIDATES, replace=False)]
+        distractors = pool[~np.all(pool == target, axis=1)]
+        chosen = distractors[rng.choice(len(distractors), size=N_CANDIDATES - 1, replace=False)]
+        candidates[i] = chosen
         candidates[i, index] = target
     return (
         torch.tensor(targets),
@@ -104,7 +106,6 @@ def train_seed(seed: int, steps: int = 3000, batch_size: int = 256) -> dict:
     torch.manual_seed(seed)
     rng = np.random.default_rng(seed)
     train_pool = object_pool(held_out=False)
-    seen_test_pool = train_pool
     held_test_pool = object_pool(held_out=True)
 
     sender, receiver = Sender(), Receiver()
@@ -126,7 +127,7 @@ def train_seed(seed: int, steps: int = 3000, batch_size: int = 256) -> dict:
         "seed": seed,
         "steps": steps,
         "chance": 1.0 / N_CANDIDATES,
-        "seen_intact": accuracy(sender, receiver, seen_test_pool, seed + 1000),
+        "seen_intact": accuracy(sender, receiver, train_pool, seed + 1000),
         "heldout_intact": accuracy(sender, receiver, held_test_pool, seed + 2000),
         "heldout_zero": accuracy(sender, receiver, held_test_pool, seed + 2000, "zero"),
         "heldout_permuted": accuracy(sender, receiver, held_test_pool, seed + 2000, "permuted"),
