@@ -1,0 +1,30 @@
+name: Neuralese Assurance Lab
+
+on:
+  push:
+    paths:
+      - "research/neuralese-assurance/**"
+      - ".github/workflows/neuralese-assurance.yml"
+  pull_request:
+    paths:
+      - "research/neuralese-assurance/**"
+      - ".github/workflows/neuralese-assurance.yml"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: research/neuralese-assurance
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: research/neuralese-assurance/requirements.txt
+      - run: python -m pip install -r requirements.txt pytest
+      - run: python -m pytest -q
+      - name: Exploratory smoke run
+        run: python run_neural001.py --seeds 0 --steps 50 --output /tmp/neural001-smoke
