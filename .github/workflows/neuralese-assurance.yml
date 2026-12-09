@@ -34,3 +34,5 @@ jobs:
         run: python run_neural003.py --output /tmp/neural003-smoke.json
       - name: NEURAL-004 causal intervention run
         run: python run_neural004.py --seed 41 --epochs 500 --output /tmp/neural004-results.json
+      - name: NEURAL-005 emergent protocol experiment
+        run: python run_neural005.py --seeds 5 --steps 1200 --batch-size 128 --seed-base 41 --output /tmp/neural005-results.json
