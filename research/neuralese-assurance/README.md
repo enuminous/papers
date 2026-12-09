@@ -24,8 +24,7 @@ The first implementation measures:
 - held-out target accuracy on attribute combinations excluded from training;
 - in-distribution accuracy;
 - sensitivity to Gaussian channel noise;
-- causal dependence on the message, using zeroed and batch-permuted message controls;
-- message dimensionality and simple linear attribute decodability as descriptive diagnostics.
+- causal dependence on the message, using zeroed and batch-permuted message controls.
 
 This is a deliberately small synthetic test. It does not establish human-like language, semantic understanding, general-purpose communication, or safety of deployed agents.
 
@@ -84,6 +83,8 @@ python -m pip install -r requirements.txt
 python -m pytest -q
 python run_neural001.py --seeds 0,1,2 --steps 3000
 ```
+
+GitHub Actions workflow `.github/workflows/neuralese-assurance.yml` runs the unit tests and a short smoke run on relevant pushes and pull requests. A workflow file being committed is not evidence that a workflow has passed; check the Actions run before treating CI as verified.
 
 The script writes per-seed JSON results under `results/`. The default protocol is exploratory until thresholds, sample sizes, and the environment are frozen in a dated preregistration. Do not describe a source-level test as an executed experiment.
 
