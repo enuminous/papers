@@ -27,7 +27,6 @@ structure RecoveryRecord where
   affectedDecisionsReviewed : Prop
   incidentIntervalCovered : Prop
   freshTrustEpochCreated : Prop
-  deriving Repr
 
 /-- Distinct principals are required; a recovery principal cannot approve itself. -/
 def mayRestore (r : RecoveryRecord) : Prop :=
