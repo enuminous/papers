@@ -76,7 +76,7 @@ theorem restoration_requires_two_valid_approvals
     (h : TrustTransition .recoveryPending .trusted) :
     ∃ r : RecoveryRecord, r.approvalAValid ∧ r.approvalBValid := by
   obtain ⟨r, gates⟩ := restoration_requires_all_gates h
-  rcases gates with ⟨_, _, ha, hb, _, _, _, _, _⟩
+  rcases gates with ⟨_, _, ha, hb, _, _, _, _, _, _, _⟩
   exact ⟨r, ha, hb⟩
 
 theorem restoration_requires_distinct_approvers
