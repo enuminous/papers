@@ -6,7 +6,7 @@ from run_neural003 import run, Gate, Envelope, SCHEMA
 def test_expected_fixture_dispositions():
     result = run()
     assert result["counts"]["FAIL"] == 0
-    assert result["counts"]["PASS"] == 9
+    assert result["counts"]["PASS"] == 10
     assert result["counts"]["UNRESOLVED"] == 1
 
 def test_replay_is_rejected_after_acceptance():
