@@ -1,5 +1,5 @@
 name: MGL synthetic assurance tests
-run-name: MGL-001..016 validation
+run-name: MGL-001..024 recursive assurance validation
 on:
   push:
     paths:
