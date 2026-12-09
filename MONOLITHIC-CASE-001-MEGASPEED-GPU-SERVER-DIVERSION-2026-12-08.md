@@ -241,3 +241,13 @@ This report is a public-source technical assessment. It is not a forensic examin
    https://www.justice.gov/sites/default/files/2026-12/shao_indictment.pdf
 
 **Monolithic LLC — Evidence before assertion. Verification before assurance.**
+
+
+## 13. Reproducible synthetic laboratory
+
+The proposed MGL-001 through MGL-008 controls have been implemented as a deterministic, dependency-free synthetic laboratory. The initial local execution returned **8/8 test verdicts PASS**, with scenario dispositions of **6 FAIL, 2 UNRESOLVED, 0 PASS**. GitHub Actions independently executed the committed suite successfully (run 48196184840). These are synthetic control-test outcomes only, not findings about actual Megaspeed assets or shipments.
+
+- Laboratory source: https://github.com/enuminous/papers/tree/main/labs/megaspeed
+- Machine-readable results: https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-results.json
+- Human-readable execution summary: https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-summary.md
+- CI run: https://github.com/enuminous/papers/actions/runs/48196184840
