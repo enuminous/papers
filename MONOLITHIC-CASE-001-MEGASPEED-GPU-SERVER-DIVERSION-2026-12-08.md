@@ -251,3 +251,27 @@ The proposed MGL-001 through MGL-008 controls have been implemented as a determi
 - Machine-readable results: https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-results.json
 - Human-readable execution summary: https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-summary.md
 - CI run: https://github.com/enuminous/papers/actions/runs/48196184840
+
+
+## 14. Adversarial assurance extension: MGL-009 through MGL-016
+
+The laboratory has been extended with eight additional synthetic scenarios:
+
+| Test | Adversarial condition | Expected disposition |
+|---|---|---|
+| MGL-009 | Inspector/custodian share a control domain; independence cannot be established | UNRESOLVED |
+| MGL-010 | Manufacturer identity-record signature verifier reports invalid | FAIL |
+| MGL-011 | Attestation response is bound to a stale challenge | FAIL |
+| MGL-012 | Component manifest differs despite matching chassis identity | FAIL |
+| MGL-013 | Independent inventory sources conflict without reconciliation | UNRESOLVED |
+| MGL-014 | Custody transfer is reported outside the permitted interval without exception | FAIL |
+| MGL-015 | Audit evidence is missing after a failed inspection | UNRESOLVED |
+| MGL-016 | Contradicted approval remains active and downstream authorizations remain valid | FAIL |
+
+The combined suite now contains 16 cases. Synthetic logic verification returned 16/16 expected test verdicts, with scenario dispositions of 11 FAIL and 5 UNRESOLVED. These are expected control responses to fabricated adverse or incomplete fixtures, not findings about actual equipment or conduct.
+
+**Critical limitation:** MGL-010 and MGL-011 consume simulated verifier outcomes. The lab does not implement cryptographic signature verification, secure hardware attestation, or key management. MGL-009 tests a synthetic independence predicate, not real-world collusion. A production implementation would require independent security review and validated cryptographic components.
+
+- Laboratory: https://github.com/enuminous/papers/tree/main/labs/megaspeed
+- Machine-readable results: https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-results.json
+- Execution summary: https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-summary.md
