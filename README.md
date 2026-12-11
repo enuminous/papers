@@ -412,3 +412,13 @@ The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates 
 - **NEURAL-005 — Emergent protocol formation and compositional generalization:** five-seed local exploratory run: seen and held-out accuracy 1.00; held-out linear attribute probe 1.00; zero-message control 0.145; shuffled-message control 0.319. Meets the preregistered synthetic gates as a **candidate emergent compositional protocol**, not evidence of natural language or general reasoning. The exact five-seed command passed CI run [#32](https://github.com/enuminous/papers/actions/runs/48339641306) (same implementation/configuration replay, not independent external replication). [Protocol](research/neuralese-assurance/NEURAL-005-PROTOCOL.md) · [Runner](research/neuralese-assurance/run_neural005.py) · [Results](research/neuralese-assurance/NEURAL-005-RESULTS-2026-12-09.json).
 
 **Evidence boundary:** workflow success means code and tests executed, not that a broad scientific hypothesis is established. NEURAL-005 is a deliberately small synthetic task; its shuffled control is above nominal chance and is not treated as a clean chance baseline.
+
+## Rainbow Bridge — dual-projection research
+
+**RB-001 — Dual Projection and Shared Invariant**: v0.1 synthetic protocol and executable benchmark. Tests whether correspondence between symbolic and numeric projections carries predictive information unavailable to either marginal alone. The finite witness is mathematically exact; the synthetic benchmark is a manipulation check, not evidence of a universal language–mathematics substrate.
+
+- [RB-001 protocol and evidence ledger](research/rb-001/README.md)
+- [Benchmark runner](research/rb-001/rb001.py)
+- [Unit tests](research/rb-001/test_rb001.py)
+
+**Status:** protocol committed; independent execution of the committed runner and test suite still required. Human neuroscience, natural-language, Voynich, and physical-dimensional claims remain outside the scope of this synthetic benchmark.
