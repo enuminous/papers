@@ -159,7 +159,7 @@ This protocol is designed to let the committed-joke hypothesis fail. It does not
 
 ## References
 
-- Rugg, G. (2004). “An Elegant Hoax? A Possible Solution to the Voynich Manuscript.” *Cryptologia* 28(1), 31–46. https://doi.org/10.1080/016111004123312862魅
+- Rugg, G. (2004). “An Elegant Hoax? A Possible Solution to the Voynich Manuscript.” *Cryptologia* 28(1), 31–46. https://doi.org/10.1080/016111004123312862
 - Rugg, G. & Taylor, G. (2017). “Hoaxing statistical features of the Voynich Manuscript.” *Cryptologia* 41(3), 247–268. https://doi.org/10.1080/01611194.2016.1206753
 - Schinner, A. (2007). “The Voynich Manuscript: Evidence of the Hoax Hypothesis.” *Cryptologia* 31(2), 95–107. https://doi.org/10.1080/01611190601133539
 - Daruka, I. (2021). “On the Voynich manuscript.” *Cryptologia* 45(1), 44–80. https://doi.org/10.1080/01611194.2019.1706063
