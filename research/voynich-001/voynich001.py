@@ -16,7 +16,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 SOURCE = "https://www.voynich.nu/data/ZL3b-n.txt"
-LINE_RE = re.compile(r"^<(?P<loc>f[^>]+)>\s+(?P<body>.*)$")
+LINE_RE = re.compile(r"^<(?P<loc>f\d+[rv]\d?\.\d+,(?:@P|\+P|=P)[^>]*)>\s+(?P<body>.*)$")
 FOLIO_RE = re.compile(r"^(f\d+[rv](?:\d+)?)")
 WORD_RE = re.compile(r"[a-z]+", re.IGNORECASE)
 
