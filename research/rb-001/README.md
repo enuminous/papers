@@ -100,3 +100,8 @@ These are design expectations, not observed results until the script is run. Bec
 ## Versioning
 
 - v0.1: finite witness, transparent synthetic benchmark, controls, and preregistered interpretation.
+
+
+## Follow-on study: RB-002
+
+[RB-002 — Dual-View Referential Communication](RB-002-PROTOCOL.md) specifies a prospective agent communication experiment using the NEURAL-005 referential-game geometry. It adds communication-only, structured-only, joint, and correspondence-destroying controls. **Protocol draft only; implementation and execution NOT RUN.** The protocol requires freezing control semantics and configuration before results are inspected.
