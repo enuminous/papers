@@ -45,7 +45,7 @@ The source blueprint's thirteen layers can be summarized as follows. The descrip
 | 7 | Dodecahedron | Dodecahedral form | Product; dual of Layer 5 |
 | 8 | Cube | Cubic form | Partial products |
 | 9 | Merkaba | Integrated duality | Useful byproducts |
-| 10 | 15:5:1 hourglass | Return-side hourglass | Compost |
+| 10 | 1551 hourglass | Phase / return-side | Compost |
 | 11 | Toroidal field | Toroidal recycling field | Raw-organics return / recycling center |
 | 12 | Asymptotic shell | Expanded outer shell | Boundary; flow cannot cross |
 
@@ -53,7 +53,7 @@ The blueprint itself is a running document. Its geometric, material, and process
 
 This matters especially for the paired geometries. The icosahedron and dodecahedron are dual polyhedra; so are the octahedron and cube. A dual relationship is a meaningful structural relationship, not an identity. But showing that two named solids differ is not yet the same as showing that two layers in a dynamical system cannot be represented by one state or one operation.
 
-The same caution applies to the two hourglasses. The blueprint gives Layer 2 a 3:1:3 designation and a compacted-organics role, while Layer 10 is designated 15:5:1 and assigned compost. Those are different descriptors. To establish different dynamics, the model would need a defined profile function and explicit material-state transition rules.
+The same caution applies to the two hourglasses. The blueprint gives Layer 2 a 3:1:3 designation and a compacted-organics role, while Layer 10 is designated 1551, has the Phase / return-side medium, and is assigned compost. Those are different descriptors. To establish different dynamics, the model would need a defined profile function and explicit material-state transition rules.
 
 ## What Lean checked
 
@@ -81,7 +81,7 @@ The error was in the proof, not in the machine or the Lean installation. The fir
 
 That failure was retained as part of the development history rather than described away. The theorem was rewritten with explicit cases: first test whether the geometries are equal; if so, test whether the media are equal; if both are equal, the inequality of the records forces the functions to differ.
 
-The corrected version was committed as 57bf38f4420e6a6c1d2ee0669eb1195ee67c959. The [Lean verification workflow](https://github.com/enuminous/Orion-Game/actions/runs/48688008646) then completed successfully under Lean 4.36.0. The repository's separate deterministic checks also completed successfully for the pull request.
+The corrected version was committed as 57bf38f4420e6a6c1d2ee0669eb1195ee67c959. The [Lean verification workflow](https://github.com/enuminous/Orion-Game/actions/runs/48688008646) then completed successfully under Lean 4.36.0. That run is evidence of a successful automated compilation, but it is not independent confirmation; the corrected file must be recompiled and checked independently before the descriptor result is called double-checked. The repository's separate deterministic checks also completed successfully for the pull request.
 
 The chronology is modest but important: an attempted proof failed, the failure was read, the proof was repaired, and the revised source passed the automated check. That is a more useful record than reporting only the final green indicator.
 
@@ -90,12 +90,18 @@ The chronology is modest but important: an attempted proof failed, the failure w
 The result is best stated in three verdicts.
 
 - **PASS — descriptor-level separation.** The thirteen signatures encoded in ORION-003 are pairwise distinct. The formal file checks the count and the absence of duplicate signatures.
-- **UNRESOLVED — operational non-mergeability.** The current proof does not show that every pair of layers has behavior that cannot be preserved by a merge. The transition relations and observation rules have not yet been specified.
+- **UNRESOLVED — operational non-mergeability.** The current proof does not show that every pair of layers has behavior that cannot be preserved by a merge. The transition relations and observation rules have not yet been specified. The Lean compilation also still requires independent confirmation before the descriptor check should be described as double-checked.
 - **NOT CLAIMED — thirteen-layer minimality.** No lower-bound theorem has been established. Distinct labels do not prove that thirteen independent structural types are necessary.
 
 This is not a retreat from the experiment. It is the experiment's actual boundary.
 
 A formal proof can make a claim precise and make its derivation reproducible. It cannot make an under-specified claim true by formalizing it. If the function field is simply assigned a different label for every layer, a duplicate check will confirm that the labels differ. The interesting scientific question is whether those differences correspond to independently testable behavior.
+
+## The architecture is not uniformly generative
+
+A subsequent review from the ORION build group adds a structural constraint that the next formalization must preserve. Only Layers 1 through 5 hold the “infinite toys”: the Time-sphere bubble and generative side. Layers 7 through 11 are the mirror of that side, not a second generative infinity. Layer 0 and Layer 12 are the boundaries, while Layer 6 is the Filter and door between the two sides.
+
+This is not yet a formal transition system. It is a source-level clarification about the architecture's shape and directionality. The next model must not treat all thirteen layers as equally generative or assign symmetric transition privileges by default. It must encode the generative/mirror partition, the boundary conditions, and the Filter's routing role before testing whether any two layers can be merged without changing behavior.
 
 ## The next experiment: try to merge the layers
 
@@ -112,7 +118,7 @@ Several pairs deserve early attention:
 - **Layers 0 and 12:** define center emission/reflection and outer-boundary no-crossing behavior, then test whether a boundary-preserving mapping exists.
 - **Layer 6:** formalize the Filter's decision and routing behavior, including the conditions under which flow is directed toward Product or Compost.
 
-The eventual mathematical target is a behavior-preserving equivalence relation—potentially expressed through a suitable form of bisimulation or structure-preserving map. Only after that relation is fixed can the architecture's number of equivalence classes be counted. A proof that there are thirteen such classes would be a genuine minimality result. A proof that there are fewer would be equally valuable: it would show where the blueprint can be simplified without losing specified behavior.
+The eventual mathematical target is a behavior-preserving equivalence relation—potentially expressed through a suitable form of bisimulation or structure-preserving map. The transition rules should first encode the asymmetric partition: generative Layers 1–5, mirrored Layers 7–11, boundary Layers 0 and 12, and the intervening Filter at Layer 6. Only after that relation is fixed can the architecture's number of equivalence classes be counted. A proof that there are thirteen such classes would be a genuine minimality result. A proof that there are fewer would be equally valuable: it would show where the blueprint can be simplified without losing specified behavior.
 
 The experiment should permit either outcome.
 
