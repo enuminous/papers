@@ -1,0 +1,151 @@
+# Thirteen Layers, One Honest Proof: What ORION-003 Actually Established
+
+**By Matthew Chenoweth Wright**  
+**10 December 2026**  
+**ORION-003 — Layer Distinguishability**  
+**Status: descriptor-level formal result; operational claims remain open**
+
+A thirteen-layer model has now passed a small but consequential test in Lean: the thirteen layer descriptions encoded for the ORION-003 experiment are pairwise distinct. The proof is executable, reproducible in the project's GitHub Actions workflow, and deliberately narrower than the architecture's larger claims.
+
+That qualification is the story.
+
+The result does not establish that the Tri-Sphere blueprint is a physical description of nature. It does not show that every layer has an independently measurable function. It does not prove that thirteen is the smallest possible architecture. What it establishes is that a particular source-grounded register of thirteen layer signatures contains no duplicate entries—and that two unequal signatures must differ in at least one of the three fields used to describe them.
+
+The distinction between those claims is easy to lose in the excitement of a successful formal check. ORION-003 was designed to keep it visible.
+
+## The question behind the experiment
+
+The Universal 13-Layer Tri-Sphere Blueprint describes a system organized as thirteen numbered layers, from a compressed center to an outer asymptotic boundary. Its vocabulary combines geometric forms, media, and material or process roles. Some layers are described through familiar geometric objects; others are described by their place in a proposed cycle of formation, filtering, product, byproduct, compost, and return.
+
+The immediate question was not whether the entire blueprint was true. It was more modest and more useful:
+
+**Can the thirteen documented layer descriptions be represented as distinct structural signatures, and what would still be required to show that no two layers can be merged?**
+
+That question separates three levels of evidence.
+
+1. **Descriptor separation:** the written source assigns different geometric, medium, or functional descriptors.
+2. **Operational separation:** the layers have different formally specified behavior—different transitions, interfaces, or observable consequences.
+3. **Minimality:** no model with fewer than thirteen structural types can preserve all the behavior that matters.
+
+ORION-003 addresses the first level. The second and third remain open research obligations.
+
+## A register, not a revelation
+
+The source blueprint's thirteen layers can be summarized as follows. The descriptions below preserve its terminology; they should be read as the blueprint's proposed architecture, not as independently established physical entities.
+
+| Layer | Designation | Structural description | Stated role |
+|---:|---|---|---|
+| 0 | CRP / Center | Compressed point and shell; empty mirror | Center reference; emits toward the Filter and receives no mass |
+| 1 | Duality | Vesica-piscis / linked dual poles | Raw organics; unshaped possibility |
+| 2 | 3:1:3 hourglass | Two lobes and narrow waist | Compacted organics; grown form |
+| 3 | Tetrahedron | Tetrahedral form | Recycled byproducts |
+| 4 | Octahedron / conical diamond | Octahedral or diamond form | Recycled partial products; an early toroidal field |
+| 5 | Icosahedron | Icosahedral form | Blueprint; node-first face |
+| 6 | 64-node tetrahedron / Filter | Equatorial self-mirror layer | Avatar and intent; choice point between Product and Compost |
+| 7 | Dodecahedron | Dodecahedral form | Product; dual of Layer 5 |
+| 8 | Cube | Cubic form | Partial products |
+| 9 | Merkaba | Integrated duality | Useful byproducts |
+| 10 | 15:5:1 hourglass | Return-side hourglass | Compost |
+| 11 | Toroidal field | Toroidal recycling field | Raw-organics return / recycling center |
+| 12 | Asymptotic shell | Expanded outer shell | Boundary; flow cannot cross |
+
+The blueprint itself is a running document. Its geometric, material, and process descriptions do not all have the same degree of mathematical precision. ORION-003 therefore does not silently convert the vocabulary into established physics. It records the distinctions as stated and marks the gap between a distinct description and a distinct operation.
+
+This matters especially for the paired geometries. The icosahedron and dodecahedron are dual polyhedra; so are the octahedron and cube. A dual relationship is a meaningful structural relationship, not an identity. But showing that two named solids differ is not yet the same as showing that two layers in a dynamical system cannot be represented by one state or one operation.
+
+The same caution applies to the two hourglasses. The blueprint gives Layer 2 a 3:1:3 designation and a compacted-organics role, while Layer 10 is designated 15:5:1 and assigned compost. Those are different descriptors. To establish different dynamics, the model would need a defined profile function and explicit material-state transition rules.
+
+## What Lean checked
+
+The formal artifact is the file formal/ORION003.lean in the [Orion-Game repository](https://github.com/enuminous/Orion-Game/blob/research/orion-003-layer-distinguishability/formal/ORION003.lean).
+
+It represents each layer using a three-field signature:
+
+- **Geometry**
+- **Medium**
+- **Function**
+
+The file encodes thirteen such signatures. Lean checks that the list has length thirteen and that it contains no duplicate signatures. It also checks a general separation theorem: if two records of this structure are unequal, at least one of their three fields must be unequal.
+
+That last theorem is elementary, but it is not cosmetic. It makes explicit what the representation means by a difference. A pair of records cannot be unequal while all three recorded fields are equal.
+
+The formal result is conditional on the table we entered. Lean verifies consequences of the definitions and data; it does not independently inspect the blueprint, decide whether a geometry corresponds to a physical object, or certify that the chosen fields capture everything that makes a layer what it is.
+
+In other words, the proof checks the map we supplied. It does not certify the territory.
+
+## The first run failed—and that was useful
+
+The initial continuous-integration run did not pass. Lean installed successfully and reached the theorem that was supposed to show how unequal signatures separate. It then reported an unsolved goal.
+
+The error was in the proof, not in the machine or the Lean installation. The first tactic-based argument did not derive the required three-way disjunction from the record inequality. The code had attempted to let simplification do a job that needed an explicit case split.
+
+That failure was retained as part of the development history rather than described away. The theorem was rewritten with explicit cases: first test whether the geometries are equal; if so, test whether the media are equal; if both are equal, the inequality of the records forces the functions to differ.
+
+The corrected version was committed as 57bf38f4420e6a6c1d2ee0669eb1195ee67c959. The [Lean verification workflow](https://github.com/enuminous/Orion-Game/actions/runs/48688008646) then completed successfully under Lean 4.36.0. The repository's separate deterministic checks also completed successfully for the pull request.
+
+The chronology is modest but important: an attempted proof failed, the failure was read, the proof was repaired, and the revised source passed the automated check. That is a more useful record than reporting only the final green indicator.
+
+## What has—and has not—been discovered
+
+The result is best stated in three verdicts.
+
+- **PASS — descriptor-level separation.** The thirteen signatures encoded in ORION-003 are pairwise distinct. The formal file checks the count and the absence of duplicate signatures.
+- **UNRESOLVED — operational non-mergeability.** The current proof does not show that every pair of layers has behavior that cannot be preserved by a merge. The transition relations and observation rules have not yet been specified.
+- **NOT CLAIMED — thirteen-layer minimality.** No lower-bound theorem has been established. Distinct labels do not prove that thirteen independent structural types are necessary.
+
+This is not a retreat from the experiment. It is the experiment's actual boundary.
+
+A formal proof can make a claim precise and make its derivation reproducible. It cannot make an under-specified claim true by formalizing it. If the function field is simply assigned a different label for every layer, a duplicate check will confirm that the labels differ. The interesting scientific question is whether those differences correspond to independently testable behavior.
+
+## The next experiment: try to merge the layers
+
+The next stage should not add more labels. It should challenge the architecture.
+
+For each pair of layers, the research needs a common language for states, inputs, outputs, transitions, and observations. Then it can ask whether a proposed merge preserves every required behavior. If it does, the pair may be redundant under the chosen equivalence relation. If it does not, the experiment should produce a counterexample: a state or transition that the merged model cannot reproduce.
+
+Several pairs deserve early attention:
+
+- **Layers 5 and 7:** define the vertex/face roles explicitly and test whether the icosahedron–dodecahedron duality preserves the operations assigned to each.
+- **Layers 4 and 8:** do the same for the octahedron–cube pair.
+- **Layers 2 and 10:** specify the hourglass profiles and the transformations that distinguish growth/compaction from composting.
+- **Layers 1 and 9:** define the duality and integration operators, then find a state on which their actions differ.
+- **Layers 0 and 12:** define center emission/reflection and outer-boundary no-crossing behavior, then test whether a boundary-preserving mapping exists.
+- **Layer 6:** formalize the Filter's decision and routing behavior, including the conditions under which flow is directed toward Product or Compost.
+
+The eventual mathematical target is a behavior-preserving equivalence relation—potentially expressed through a suitable form of bisimulation or structure-preserving map. Only after that relation is fixed can the architecture's number of equivalence classes be counted. A proof that there are thirteen such classes would be a genuine minimality result. A proof that there are fewer would be equally valuable: it would show where the blueprint can be simplified without losing specified behavior.
+
+The experiment should permit either outcome.
+
+## Why a small proof matters
+
+There is a temptation to treat formal verification as a stamp of authority. ORION-003 suggests a more disciplined use. Formalization is valuable because it forces a project to say exactly what it has encoded, what follows from that encoding, and what remains outside the proof.
+
+The first run's failure was part of that discipline. The successful rerun is a real result, but a bounded one. It establishes that the descriptor table is internally distinct under its declared representation. It does not turn the Tri-Sphere blueprint into a validated physical theory.
+
+For a project built around a thirteen-layer architecture, that may sound like a small discovery. It is also the necessary first step toward a serious one. Before asking whether thirteen layers are irreducible, the model has to make clear what counts as a layer, what counts as the same behavior, and what evidence would force two descriptions together.
+
+The next result should not be a more persuasive description of thirteen layers. It should be a test that gives the architecture a fair chance to have fewer.
+
+---
+
+## Reproducibility and artifacts
+
+- **Experiment:** ORION-003 — Layer Distinguishability
+- **Repository:** [enuminous/Orion-Game](https://github.com/enuminous/Orion-Game)
+- **Formal source:** [formal/ORION003.lean](https://github.com/enuminous/Orion-Game/blob/research/orion-003-layer-distinguishability/formal/ORION003.lean)
+- **Research matrix:** [ORION-003-LAYER-DISTINGUISHABILITY.md](https://github.com/enuminous/Orion-Game/blob/research/orion-003-layer-distinguishability/research/ORION-003-LAYER-DISTINGUISHABILITY.md)
+- **Successful Lean workflow:** [GitHub Actions run 48688008646](https://github.com/enuminous/Orion-Game/actions/runs/48688008646)
+- **Pull request:** [ORION-003: layer distinguishability matrix and Lean signatures](https://github.com/enuminous/Orion-Game/pull/1)
+
+**Reproduction command:**
+
+    lean formal/ORION003.lean
+
+**Interpretation:** a successful run confirms the encoded descriptor-level theorems under the checked Lean toolchain. It does not establish empirical validity, physical interpretation, operational non-mergeability, or minimality.
+
+## Acknowledgment and provenance
+
+The layer terminology and source register are drawn from *The Universal 13-Layer Tri-Sphere Blueprint*, identified in the ORION-003 research record as a running document from the Beth / TGS:ATE / ORION build group, updated 18 November 2026. This paper reports a formalization and verification step over that source material; it does not claim authorship of the underlying blueprint.
+
+**Author:** Matthew Chenoweth Wright  
+**Technical record:** ORION-003, enuminous/Orion-Game
