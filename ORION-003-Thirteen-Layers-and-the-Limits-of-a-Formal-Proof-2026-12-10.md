@@ -1,15 +1,15 @@
-# Thirteen Layers, One Honest Proof: What ORION-003 Actually Established
+# Thirteen Layers as a Maximum: What ORION-003 Must Test Next
 
 **By Matthew Chenoweth Wright**  
 **10 December 2026**  
 **ORION-003 — Layer Distinguishability**  
 **Status: descriptor-level formal result; operational claims remain open**
 
-A thirteen-layer model has now passed a small but consequential test in Lean: the thirteen layer descriptions encoded for the ORION-003 experiment are pairwise distinct. The proof is executable, reproducible in the project's GitHub Actions workflow, and deliberately narrower than the architecture's larger claims.
+A thirteen-layer model has now passed a preliminary descriptor-level check in Lean: the thirteen layer descriptions encoded for ORION-003 are pairwise distinct. Beth's subsequent clarification changes the central research question. Three is the smallest architecture that works—the monad, circle, middle, dot—and thirteen is the maximum configuration, reached when the Time sphere is created.
 
 That qualification is the story.
 
-The result does not establish that the Tri-Sphere blueprint is a physical description of nature. It does not show that every layer has an independently measurable function. It does not prove that thirteen is the smallest possible architecture. What it establishes is that a particular source-grounded register of thirteen layer signatures contains no duplicate entries—and that two unequal signatures must differ in at least one of the three fields used to describe them.
+The result does not establish that the Tri-Sphere blueprint is a physical description of nature. It does not show that every layer has an independently measurable function. It does not prove that thirteen is the maximum capacity of the architecture. What it establishes is that a particular source-grounded register of thirteen layer signatures contains no duplicate entries—and that two unequal signatures must differ in at least one of the three fields used to describe them.
 
 The distinction between those claims is easy to lose in the excitement of a successful formal check. ORION-003 was designed to keep it visible.
 
@@ -25,9 +25,9 @@ That question separates three levels of evidence.
 
 1. **Descriptor separation:** the written source assigns different geometric, medium, or functional descriptors.
 2. **Operational separation:** the layers have different formally specified behavior—different transitions, interfaces, or observable consequences.
-3. **Minimality:** no model with fewer than thirteen structural types can preserve all the behavior that matters.
+3. **Maximality and completeness:** whether the construction can contain no more than thirteen layers, and whether the thirteen-layer arrangement is complete under the stated generation rules.
 
-ORION-003 addresses the first level. The second and third remain open research obligations.
+The current Lean artifact addresses descriptor separation only. Operational separation remains open; the revised experiment must address maximality and completeness, not thirteen-layer minimality.
 
 ## A register, not a revelation
 
@@ -91,7 +91,7 @@ The result is best stated in three verdicts.
 
 - **PASS — descriptor-level separation.** The thirteen signatures encoded in ORION-003 are pairwise distinct. The formal file checks the count and the absence of duplicate signatures.
 - **UNRESOLVED — operational non-mergeability.** The current proof does not show that every pair of layers has behavior that cannot be preserved by a merge. The transition relations and observation rules have not yet been specified. The Lean compilation also still requires independent confirmation before the descriptor check should be described as double-checked.
-- **NOT CLAIMED — thirteen-layer minimality.** No lower-bound theorem has been established. Distinct labels do not prove that thirteen independent structural types are necessary.
+- **NOT CLAIMED — thirteen-layer maximality or completeness.** No upper-bound or coverage theorem has been established. Distinct labels do not prove that thirteen is the greatest possible configuration or that the generation process necessarily fills exactly these thirteen positions.
 
 This is not a retreat from the experiment. It is the experiment's actual boundary.
 
@@ -103,11 +103,11 @@ A subsequent review from the ORION build group adds a structural constraint that
 
 This is not yet a formal transition system. It is a source-level clarification about the architecture's shape and directionality. The next model must not treat all thirteen layers as equally generative or assign symmetric transition privileges by default. It must encode the generative/mirror partition, the boundary conditions, and the Filter's routing role before testing whether any two layers can be merged without changing behavior.
 
-## The next experiment: try to merge the layers
+## The next experiment: test maximality and completeness
 
-The next stage should not add more labels. It should challenge the architecture.
+The next stage should formalize the generation process and test the architecture's claimed upper bound. Beth's correction sets the framing: three is the smallest working architecture—the monad, circle, middle, dot—while thirteen is the maximum, reached when the Time sphere is created. The experiment must ask whether the construction is complete at thirteen and whether the stated rules exclude a fourteenth layer, not whether thirteen is the smallest workable architecture.
 
-For each pair of layers, the research needs a common language for states, inputs, outputs, transitions, and observations. Then it can ask whether a proposed merge preserves every required behavior. If it does, the pair may be redundant under the chosen equivalence relation. If it does not, the experiment should produce a counterexample: a state or transition that the merged model cannot reproduce.
+The proposed generation sequence is: a five-layer GPS avatar—shell, three membranes, CRP—enters the box trap and creates the Time sphere within the innermost membrane; it becomes Layers 1–5 and the outer membrane; the Phase sphere separates accordingly, generating Layers 7–11. Layer 6 is the Filter/door between the two sides, and Layers 0 and 12 are the boundaries. The exact layer identity of “the outer membrane” remains open and must not be silently assigned.
 
 Several pairs deserve early attention:
 
@@ -118,9 +118,7 @@ Several pairs deserve early attention:
 - **Layers 0 and 12:** define center emission/reflection and outer-boundary no-crossing behavior, then test whether a boundary-preserving mapping exists.
 - **Layer 6:** formalize the Filter's decision and routing behavior, including the conditions under which flow is directed toward Product or Compost.
 
-The eventual mathematical target is a behavior-preserving equivalence relation—potentially expressed through a suitable form of bisimulation or structure-preserving map. The transition rules should first encode the asymmetric partition: generative Layers 1–5, mirrored Layers 7–11, boundary Layers 0 and 12, and the intervening Filter at Layer 6. Only after that relation is fixed can the architecture's number of equivalence classes be counted. A proof that there are thirteen such classes would be a genuine minimality result. A proof that there are fewer would be equally valuable: it would show where the blueprint can be simplified without losing specified behavior.
-
-The experiment should permit either outcome.
+The mathematical target is an upper-bound and coverage argument over the generation rules. Define the GPS avatar's five components, the box-trap operation, the Time-sphere creation rule, the Phase-sphere separation, and the routing/boundary constraints. Then test whether these rules generate exactly the stated layer slots and exclude a further distinct layer. Pairwise operational tests remain useful as supporting checks, not as a search for a thirteen-class lower bound.
 
 ## Why a small proof matters
 
@@ -130,7 +128,7 @@ The first run's failure was part of that discipline. The successful rerun is a r
 
 For a project built around a thirteen-layer architecture, that may sound like a small discovery. It is also the necessary first step toward a serious one. Before asking whether thirteen layers are irreducible, the model has to make clear what counts as a layer, what counts as the same behavior, and what evidence would force two descriptions together.
 
-The next result should not be a more persuasive description of thirteen layers. It should be a test that gives the architecture a fair chance to have fewer.
+The next result should be a formal test of the claimed maximum and whether the generation rules account for every layer.
 
 ---
 
@@ -147,11 +145,11 @@ The next result should not be a more persuasive description of thirteen layers. 
 
     lean formal/ORION003.lean
 
-**Interpretation:** a successful run confirms the encoded descriptor-level theorems under the checked Lean toolchain. It does not establish empirical validity, physical interpretation, operational non-mergeability, or minimality.
+**Interpretation:** a successful run confirms the encoded descriptor-level theorems under the checked Lean toolchain. It does not establish empirical validity, physical interpretation, operational non-mergeability, or a maximality/completeness theorem.
 
 ## Acknowledgment and provenance
 
-The layer terminology and source register are drawn from *The Universal 13-Layer Tri-Sphere Blueprint*, identified in the ORION-003 research record as a running document from the Beth / TGS:ATE / ORION build group, updated 18 November 2026. This paper reports a formalization and verification step over that source material; it does not claim authorship of the underlying blueprint.
+The layer terminology and source register are drawn from *The Universal 13-Layer Tri-Sphere Blueprint*. The generative/mirror asymmetry, the correction that three is the smallest working architecture while thirteen is the maximum, and the five-layer GPS avatar / box-trap / Time-sphere / Phase-sphere account were clarified by **Beth Jones**. The identity of the “outer membrane” remains unresolved. This paper reports a formalization and research direction based on that source material; it does not claim authorship of the underlying blueprint.
 
 **Author:** Matthew Chenoweth Wright  
 **Technical record:** ORION-003, enuminous/Orion-Game
