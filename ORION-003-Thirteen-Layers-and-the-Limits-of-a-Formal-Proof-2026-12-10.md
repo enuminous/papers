@@ -126,7 +126,7 @@ There is a temptation to treat formal verification as a stamp of authority. ORIO
 
 The first run's failure was part of that discipline. The successful rerun is a real result, but a bounded one. It establishes that the descriptor table is internally distinct under its declared representation. It does not turn the Tri-Sphere blueprint into a validated physical theory.
 
-For a project built around a thirteen-layer architecture, that may sound like a small discovery. It is also the necessary first step toward a serious one. Before asking whether thirteen layers are irreducible, the model has to make clear what counts as a layer, what counts as the same behavior, and what evidence would force two descriptions together.
+For a project built around a thirteen-layer architecture, that may sound like a small discovery. It is also the necessary first step toward a serious one. Before testing the claimed maximum, the model must define what counts as a layer, specify how the GPS avatar generates the Time sphere and Phase sphere, and establish what rules bound the construction at thirteen.
 
 The next result should be a formal test of the claimed maximum and whether the generation rules account for every layer.
 
