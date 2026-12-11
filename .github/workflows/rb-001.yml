@@ -1,0 +1,35 @@
+name: RB-001 validation
+
+on:
+  pull_request:
+    paths:
+      - "research/rb-001/**"
+      - ".github/workflows/rb-001.yml"
+  push:
+    branches:
+      - "research/rb-001-dual-projection"
+    paths:
+      - "research/rb-001/**"
+      - ".github/workflows/rb-001.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  rb001:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run unit tests
+        run: python -m unittest discover -s research/rb-001 -p 'test_*.py' -v
+      - name: Run frozen-seed benchmark
+        run: python research/rb-001/rb001.py --seed 20261211 --n-train 20000 --n-test 10000 > rb001-results.json
+      - name: Upload result artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: rb001-results
+          path: rb001-results.json
+          if-no-files-found: error
