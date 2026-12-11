@@ -104,3 +104,8 @@ A decipherment requires semantic prediction on unseen text. Structural compressi
 - Zandbergen–Landini IVTFF data: https://www.voynich.nu/data/
 - Yale Beinecke MS 408: https://collections.library.yale.edu/catalog/2002046
 - Averyanov, *Voynich Studies — Data & code*: https://voynich.site/data-and-code?lang=en
+
+
+## Parser correction note (v0.1.1)
+
+The initial smoke run exposed that page-header metadata and standalone labels were included by the preliminary extractor. The parser is now restricted to IVTFF prose-line loci (`@P`, `+P`, `=P`), and a regression test covers page headers and standalone `@L` labels. The first baseline artifact is superseded; rerun the workflow before using corpus totals.
