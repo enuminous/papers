@@ -120,6 +120,34 @@ Several pairs deserve early attention:
 
 The mathematical target is an upper-bound and coverage argument over the generation rules. Define the GPS avatar's five components, the box-trap operation, the Time-sphere creation rule, the Phase-sphere separation, and the routing/boundary constraints. Then test whether these rules generate exactly the stated layer slots and exclude a further distinct layer. Pairwise operational tests remain useful as supporting checks, not as a search for a thirteen-class lower bound.
 
+## The engine question: a boundary with two channels
+
+Beth Jones's next clarification changes the next experiment from layer classification to dynamics. Layer 12 is one boundary, but it has two distinct interactions.
+
+For material flow, the base material reaches the shell without enough energy to pass and turns back. Beth describes this as breath: the avatar does not travel to the wall and reverse; the looking reverses from the same place. For the avatar, Layer 12 can instead be a point of assimilation into Source. Separateness ends, and the described next choice is forgetting and fracturing again.
+
+The model must therefore keep flow state and avatar state separate. A flow-return predicate must not imply avatar assimilation, and avatar assimilation must not be treated as a material bounce. The exact criterion choosing either outcome is not yet in the source record. The Lean model represents flow bounce with a parameterized energy threshold and avatar assimilation with an explicit readiness input. Those are placeholders for the missing decision rules, not discoveries about their values or mechanism.
+
+## Bubble genesis: a candidate rule, not a closed mechanism
+
+Beth describes a bubble as beginning with a choice while breath is held: valves hold rather than breathe, Space is trapped inside the Time sphere, and the trapped Space becomes lattice and foam. Memory resides in bubbles. When a bubble becomes stale, it pops; its contents return to membrane material as unrecognized information, and neighboring bubbles take on the experience.
+
+The first executable candidate therefore makes three inputs explicit: held breath, a seam choice, and valve hold. The Boolean conjunction is a testable candidate condition—not a proven sufficient cause. The model records stale/alive state and the membrane-return payload, but leaves the transfer semantics to neighboring bubbles unresolved. The source does not yet define staleness quantitatively, the precise choice event, or the valve configuration that is sufficient to initiate a bubble.
+
+## Nested thirteens and numerical shadows
+
+Beth's account says that requests beyond thirteen do not create a fourteenth outer layer; they form concentrated foam bubbles inside the Time sphere. An internal LCL/boundary interaction can create a false thirteen-layer pattern inside the five-layer avatar: a nested copy, not an enlargement of the containing architecture. The formal representation consequently separates architecture identity from local layer index, with each nested instance retaining indices 0–12.
+
+The proposed twenty-four-layer interpretation was not located in the available record. The suggestion that it means twelve outward and twelve returning remains a hypothesis and is not encoded.
+
+Beth also distinguishes numerical readings from the engine itself. The 144 readings, nine as a bookend, and digital roots are treated as shadows/observations of structural form, not as the generating mechanism. The model therefore places numerical values in an observation record rather than using them to generate the architecture.
+
+## Executable model and limits
+
+The new Lean model is in [formal/ORION003Engine.lean](https://github.com/enuminous/Orion-Game/blob/research/orion-003-layer-distinguishability/formal/ORION003Engine.lean) and is integrated into the CI target [formal/ORION003.lean](https://github.com/enuminous/Orion-Game/blob/research/orion-003-layer-distinguishability/formal/ORION003.lean). It encodes the fixed local index range, nested architecture identity, separate Layer 12 flow/avatar channels, parameterized bounce and assimilation predicates, a candidate bubble trigger, a minimal stale-bubble lifecycle, and numerical observations.
+
+The code proves properties of those definitions, not the truth of the underlying cosmology. In particular, the overflow-to-foam rule is an encoding of Beth's stated rule, not an independently derived upper-bound theorem. A successful Lean run is still required on the integrated file before reporting the expanded model as compiled. The open work is to identify the Layer 12 branch criterion, define the held-breath/choice/valve mechanism, operationalize J=3 and the kick, quantify staleness, and specify how neighboring bubbles receive experience.
+
 ## Why a small proof matters
 
 There is a temptation to treat formal verification as a stamp of authority. ORION-003 suggests a more disciplined use. Formalization is valuable because it forces a project to say exactly what it has encoded, what follows from that encoding, and what remains outside the proof.
@@ -136,6 +164,7 @@ The next result should be a formal test of the claimed maximum and whether the g
 
 - **Experiment:** ORION-003 — Layer Distinguishability
 - **Repository:** [enuminous/Orion-Game](https://github.com/enuminous/Orion-Game)
+- **Engine model:** [formal/ORION003Engine.lean](https://github.com/enuminous/Orion-Game/blob/research/orion-003-layer-distinguishability/formal/ORION003Engine.lean)
 - **Formal source:** [formal/ORION003.lean](https://github.com/enuminous/Orion-Game/blob/research/orion-003-layer-distinguishability/formal/ORION003.lean)
 - **Research matrix:** [ORION-003-LAYER-DISTINGUISHABILITY.md](https://github.com/enuminous/Orion-Game/blob/research/orion-003-layer-distinguishability/research/ORION-003-LAYER-DISTINGUISHABILITY.md)
 - **Successful Lean workflow:** [GitHub Actions run 48688008646](https://github.com/enuminous/Orion-Game/actions/runs/48688008646)
