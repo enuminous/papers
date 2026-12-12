@@ -56,7 +56,18 @@ The four-anchor condition intentionally demonstrates ambiguity: two different ma
 
 **Verdict: PASS — finite recovery criterion; UNRESOLVED — general recovery.** The experiment demonstrates the distinction between retention, reconstruction, and epistemic resolution in a six-element bijection model. It does not show that arbitrary lost information can be recovered. Recovery is possible only because independent anchors retain enough information.
 
-## 4. Formal interpretation
+## 4. 131/313 dual-view compatibility test
+
+The proposed strict interpretation treats each digit as the cardinality of a disjoint block in a partition of one latent finite set.
+
+- 131 implies 1 + 3 + 1 = 5 elements.
+- 313 implies 3 + 1 + 3 = 7 elements.
+
+**Verdict: FAIL — same-set disjoint-partition hypothesis.** The two encodings cannot both be disjoint partitions of the same finite set because their cardinalities differ.
+
+**Verdict: UNRESOLVED — overlapping/role-projection hypothesis.** If the digits denote overlapping roles, perspectives, or projection multiplicities rather than disjoint object counts, the arithmetic contradiction no longer decides the question. That version needs explicit maps from a defined latent structure to each view, plus an independently testable invariant. This pilot does not invent those maps or claim a common latent structure has been found.
+
+## 5. Formal interpretation
 
 This pilot operationalizes three states:
 
@@ -66,7 +77,7 @@ This pilot operationalizes three states:
 
 The conservative rule is: never select one mapping when multiple candidates remain. In particular, a system that guesses between the two four-anchor candidates fails the protocol even if its guess happens to match the planted mapping.
 
-## 5. Limitations and next tests
+## 6. Limitations and next tests
 
 1. The RB-002 pilot is a constructed lookup task with a deliberately perfect intact arm. It tests implementation logic, not a substantive cognitive hypothesis.
 2. The 500-trial chance-level outcomes are stochastic finite-sample results; the exact values should not be treated as a universal baseline.
@@ -74,7 +85,7 @@ The conservative rule is: never select one mapping when multiple candidates rema
 4. The next meaningful test is a blinded held-out benchmark in which the recovery system is not told how many anchors are sufficient, and in which distractor anchors, noisy anchors, and contradictory anchors are introduced.
 5. No claim is made about the truth of the Tri-Sphere cosmology or about physical memory transfer between bubbles.
 
-## 6. Reproduction
+## 7. Reproduction
 
 Run:
 
