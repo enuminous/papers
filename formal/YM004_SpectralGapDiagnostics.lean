@@ -3,14 +3,15 @@ import Mathlib
 /-!
 YM-004 diagnostic models.
 
-These theorems are elementary mathematical countermodels. They are NOT a
-Yang–Mills construction and do not model the Yang–Mills Hamiltonian. Their
-purpose is to formalize two logical obstructions to common shortcuts:
+These elementary theorems are mathematical countermodels. They are NOT a
+Yang–Mills construction and do not model the Yang–Mills Hamiltonian. They
+formalize two logical obstructions:
 
 * positive gaps at every finite cutoff do not imply a positive limiting gap;
 * a selected observable channel can miss low-energy spectrum elsewhere.
 
-No axiom or sorry is used.
+No axiom or sorry is used. This file has not yet been compiled in the
+pinned Lean/Mathlib toolchain; compilation is a separate pending check.
 -/
 
 namespace YM004
@@ -34,8 +35,8 @@ theorem cutoffGap_has_no_uniform_positive_lower_bound
   have hmul : 1 < δ * (N : ℝ) := (div_lt_iff₀ hδ).mp hN
   nlinarith
 
-/-- The toy limiting spectral set: zero together with a sequence
-of positive energies accumulating at zero. -/
+/-- The toy limiting spectral set: zero together with positive energies
+accumulating at zero. -/
 def toySpectrum : Set ℝ :=
   {0} ∪ Set.range (fun n : ℕ => (1 : ℝ) / (n + 1))
 
@@ -50,9 +51,7 @@ theorem toySpectrum_has_positive_values_arbitrarily_near_zero
     exact ⟨N, rfl⟩
   · exact cutoffGap_pos N
 
-/-- A selected visible channel can have a unit threshold even while the
-full toy spectrum has no positive gap. This is set-theoretic, not a
-claim about a Yang–Mills observable. -/
+/-- A selected visible channel has a unit threshold. -/
 def visibleChannel : Set ℝ := {1}
 
 theorem visible_channel_has_unit_threshold :
@@ -60,9 +59,13 @@ theorem visible_channel_has_unit_threshold :
   intro E hE
   simpa [visibleChannel] using hE
 
-theorem visible_channel_does_not_certify_full_gap
+/-- A unit-threshold visible channel can coexist with arbitrarily small
+positive energies in the full toy spectrum. -/
+theorem visible_channel_gap_does_not_imply_global_gap
     (δ : ℝ) (hδ : 0 < δ) :
-    ∃ E : ℝ, E ∈ toySpectrum ∧ 0 < E ∧ E < δ := by
-  exact toySpectrum_has_positive_values_arbitrarily_near_zero δ hδ
+    (∀ E : ℝ, E ∈ visibleChannel → E = 1) ∧
+    (∃ E : ℝ, E ∈ toySpectrum ∧ 0 < E ∧ E < δ) := by
+  exact ⟨visible_channel_has_unit_threshold,
+    toySpectrum_has_positive_values_arbitrarily_near_zero δ hδ⟩
 
 end YM004
