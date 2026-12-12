@@ -429,3 +429,9 @@ The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates 
 ### Version 7 audit — sharpened open obstruction
 
 - **[YM-004 Version 7 Audit: Nontriviality and Flow-Defect Obstruction](YM-004-Version-7-Audit-Nontriviality-and-Flow-Defect-Obstruction-2026-12-12.md)** — Updates the earlier version-6 analysis against the authors' 385-page version 7. Corrects the distinction between a conditional spectral gap and a nontrivial continuum theory; isolates the missing uniform post-flow suppression of lattice-scale spectral weight near SU(2) defects, the high-energy/physical-energy ratio, and the gauge-orbit section/Jacobian problem. No proof claimed.
+
+
+### Finite-volume SU(2) defect analysis
+
+- **[Finite-Volume SU(2) Defect Analysis: Hessian Sign Audit and Linearized Flow](YM-004-Finite-Volume-SU2-Defect-Hessian-Sign-Audit-2026-12-12.md)** — Derives the second-variation sign from the version-7 paper's own Taylor expansion, computes the one-link SU(2) defect direction exactly, and reports a periodic 4³ finite-volume Hessian inertia. It corrects the local linearized stability interpretation but does not prove nonlinear flow or continuum probability suppression.
+- **[Reproducible Python Hessian diagnostic](formal/YM004_SU2_CentralDefectHessian.py)** — NumPy script constructing the periodic 3D lattice curl matrix and Hessian.
