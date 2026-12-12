@@ -420,6 +420,10 @@ The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates 
 - **[Reconstructing the Yang–Mills Existence and Mass Gap Argument](Yang-Mills-Existence-Mass-Gap-Critical-Reconstruction-Research-Programme-2026-12-12.md)** — Critical reconstruction of the January 2025 manuscript and its seven formal-proof pages; identifies the circular spectral step, distinguishes existence from the mass-gap obligation, audits Wilson loops/lattice/instantons, and sets out YM-01–YM-06 proof obligations. **Research programme; not a proof of the mass gap.**
 
 
+## Yang–Mills YM-006 — coarse-field mass generation
+
+- **[YM-006 — Coarse-Field Mass Generation: A Conditional Theorem and a Gaussian Obstruction](YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md)** — Exact Gaussian counterexample: uniform fine-fibre coercivity does not imply a coarse spectral gap. Formulates the additional gauge-invariant coarse mass-generation estimate and separates it from the source paper’s split inequality. **Gaussian obstruction proved; Yang–Mills mass-generation estimate remains unproved.**
+
 ## Yang–Mills YM-004 — spectral gap research
 
 - **[YM-004: From Uniform Lattice Mixing to a Continuum Spectral Gap](YM-004-Conditional-Continuum-Spectral-Gap-Bridge-2026-12-12.md)** — Conditional route from a uniform fixed-physical-scale mixing estimate to a continuum spectral gap; identifies the still-unproved four-dimensional cube condition and alternative spanning-observable inputs. Does not claim a solution.
