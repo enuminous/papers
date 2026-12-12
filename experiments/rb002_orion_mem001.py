@@ -101,12 +101,37 @@ def orion_mem001():
     }
 
 
+def dual_view_131_313():
+    # Strict-partition interpretation: each digit gives the size of a
+    # disjoint block in a partition of the same latent set.
+    sizes_131 = (1, 3, 1)
+    sizes_313 = (3, 1, 3)
+    total_131 = sum(sizes_131)
+    total_313 = sum(sizes_313)
+    return {
+        "partition_sizes": {"131": list(sizes_131), "313": list(sizes_313)},
+        "implied_cardinalities": {"131": total_131, "313": total_313},
+        "same_finite_latent_set_under_disjoint_partition": total_131 == total_313,
+        "strict_partition_verdict": "FAIL" if total_131 != total_313 else "PASS",
+        "overlapping_or_role_projection_verdict": "UNRESOLVED",
+        "interpretation": (
+            "If digits are cardinalities of disjoint blocks, 131 requires five "
+            "elements and 313 requires seven, so they cannot partition the same "
+            "finite latent set. If digits instead encode overlapping roles, "
+            "perspectives, or projections, the contradiction does not apply, "
+            "but an explicit projection rule and independent observables are "
+            "needed; no such rule is established by this test."
+        ),
+    }
+
+
 def main():
     result = {
-        "experiment": "RB-002 + ORION-MEM-001 synthetic pilot",
+        "experiment": "RB-002 + ORION-MEM-001 + 131/313 synthetic pilot",
         "status": "COMPUTATIONAL PILOT; NOT HUMAN-SUBJECT OR EMPIRICAL VALIDATION",
         "rb002": rb002(),
         "orion_mem001": orion_mem001(),
+        "dual_view_131_313": dual_view_131_313(),
     }
     payload = json.dumps(result, indent=2, sort_keys=True) + "\n"
     print(payload, end="")
