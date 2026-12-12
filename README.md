@@ -435,3 +435,9 @@ The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates 
 
 - **[Finite-Volume SU(2) Defect Analysis: Hessian Sign Audit and Linearized Flow](YM-004-Finite-Volume-SU2-Defect-Hessian-Sign-Audit-2026-12-12.md)** — Derives the second-variation sign from the version-7 paper's own Taylor expansion, computes the one-link SU(2) defect direction exactly, and reports a periodic 4³ finite-volume Hessian inertia. It corrects the local linearized stability interpretation but does not prove nonlinear flow or continuum probability suppression.
 - **[Reproducible Python Hessian diagnostic](formal/YM004_SU2_CentralDefectHessian.py)** — NumPy script constructing the periodic 3D lattice curl matrix and Hessian.
+
+
+### SU(2) defect-flow finite-volume result
+
+- **[Finite-Volume SU(2) Defect Analysis: Hessian Sign Audit and Linearized Flow](YM-004-Finite-Volume-SU2-Defect-Hessian-Sign-Audit-2026-12-12.md)** — Finds that Proposition 231's printed second-variation sign conflicts with its own Taylor expansion. The exact one-link SU(2) variation is positive, not negative, for the defined plaquette sum. A periodic 4³ Hessian diagnostic finds a saddle with three positive directions per Lie-algebra component.
+- **[Reproducible NumPy diagnostic](formal/YM004_SU2_CentralDefectHessian.py)** — Builds the finite-volume curl matrix and Hessian.
