@@ -112,6 +112,8 @@ Research papers, proposals, theorem discussions and experimental plans. Browse t
 
 ## Documents
 
+- **[The Ignorance Extraction Engine — Recursive Research Programme](Ignorance-Extraction-Engine-Research-Series-Charter-2026-12-12.md)** — eight research fronts, five initial investigations, recursive operating loop, evidence controls and staged execution plan.
+
 - **[NN-003: The Neutron–Neuron Bridge as a Cross-Scale Resilience Hypothesis](NN-003-Neutron-Neuron-Bridge-Cross-Scale-Resilience-2026-12-12.md)** — 12 December 2026. Integrates the TGS:ATE structural-gatekeeper interpretation, ORION's abstract Lean specification, and the NN-003 normalized perturbation-response protocol. **Hypothesis / protocol proposal; NN-003 UNTESTED.** No shared nuclear–neural mechanism, empirical result, Lean build, or CI verification is claimed. Framework origin attributed to A. Beth Jones / TGS:ATE; formalization and protocol synthesis by Matthew Chenoweth Wright.
 
 
