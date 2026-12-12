@@ -417,6 +417,8 @@ The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates 
 
 ## Yang–Mills existence and mass gap
 
+- **[Integrated Research Series — Yang–Mills Existence and the Mass Gap](Yang-Mills-Existence-Mass-Gap-Integrated-Research-Series-2026-12-12.md)** — 12 December 2026. Consolidates the initial proof reconstruction, conditional one-cube spectral route, version-7 multiscale audit, SU(2) central-defect sign/Hessian work, Beth/TGS:ATE monadic interpretation, and exact Gaussian coarse-gap obstruction. Separates source theorems, independent calculations, numerical diagnostics and open proof obligations. **Research synthesis; no mass-gap proof claimed.**
+
 - **[Reconstructing the Yang–Mills Existence and Mass Gap Argument](Yang-Mills-Existence-Mass-Gap-Critical-Reconstruction-Research-Programme-2026-12-12.md)** — Critical reconstruction of the January 2025 manuscript and its seven formal-proof pages; identifies the circular spectral step, distinguishes existence from the mass-gap obligation, audits Wilson loops/lattice/instantons, and sets out YM-01–YM-06 proof obligations. **Research programme; not a proof of the mass gap.**
 
 
