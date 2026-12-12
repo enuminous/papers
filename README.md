@@ -424,3 +424,8 @@ The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates 
 
 - **[YM-004: From Uniform Lattice Mixing to a Continuum Spectral Gap](YM-004-Conditional-Continuum-Spectral-Gap-Bridge-2026-12-12.md)** — Conditional route from a uniform fixed-physical-scale mixing estimate to a continuum spectral gap; identifies the still-unproved four-dimensional cube condition and alternative spanning-observable inputs. Does not claim a solution.
 - **[Lean diagnostic models](formal/YM004_SpectralGapDiagnostics.lean)** — Elementary countermodels showing that positive finite-cutoff gaps need not have a positive uniform limit, and a selected spectral channel need not detect the full spectrum. Source contains no sorry or added axioms; compilation remains unverified.
+
+
+### Version 7 audit — sharpened open obstruction
+
+- **[YM-004 Version 7 Audit: Nontriviality and Flow-Defect Obstruction](YM-004-Version-7-Audit-Nontriviality-and-Flow-Defect-Obstruction-2026-12-12.md)** — Updates the earlier version-6 analysis against the authors' 385-page version 7. Corrects the distinction between a conditional spectral gap and a nontrivial continuum theory; isolates the missing uniform post-flow suppression of lattice-scale spectral weight near SU(2) defects, the high-energy/physical-energy ratio, and the gauge-orbit section/Jacobian problem. No proof claimed.
