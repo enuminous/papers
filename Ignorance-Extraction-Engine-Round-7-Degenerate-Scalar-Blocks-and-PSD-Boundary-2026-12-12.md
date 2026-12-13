@@ -2,7 +2,7 @@
 
 **Date:** 12 December 2026  
 **Programme:** Ignorance Extraction Engine  
-**Status:** Mathematical derivation completed; this round's boundary theorem is not yet Lean-formalized. Round 6 Lean build step completed, but its overall workflow remains in progress pending axiom-audit tests.
+**Status:** Mathematical derivation completed and branch-complete theorem added to the Lean source. Round 7 Lean CI is running; theorem compilation and axiom-audit status are pending. Round 6 CI completed successfully.
 
 ## 1. Question
 
@@ -57,7 +57,7 @@ At (a=0), the ordinary Schur-complement expression is undefined. The PSD conditi
 
 For block-matrix generalizations, this distinction is important: positive-definite fine blocks permit the usual inverse-based Schur complement; singular positive-semidefinite fine blocks require range/kernel compatibility conditions. The scalar boundary calculation illustrates that obstruction but does not prove the general matrix theorem.
 
-## 4. Evidence and verification status
+## 4. Lean formalization added\n\nThe theorem `YMCoarse001.scalar_block_form_psd_iff` has been added to [`formal/efmw-local-repair/YMCoarse001.lean`](formal/efmw-local-repair/YMCoarse001.lean). It states the branch-complete equivalence and handles the singular branch explicitly. Source commit: `33e98748b986efa21ccf6b3c352b73736bd01a28`. The corresponding [Lean verification run](https://github.com/enuminous/papers/actions/runs/49044327121) was in progress at the time of this update.\n\n## 5. Evidence and verification status
 
 | Item | Status |
 |---|---|
@@ -70,10 +70,10 @@ For block-matrix generalizations, this distinction is important: positive-defini
 
 The Lean action step is recorded as completed, but the workflow's axiom-audit test step was still running when checked. No overall CI PASS is claimed.
 
-## 5. What this does and does not establish
+## 6. What this does and does not establish
 
 This is an elementary exact theorem about real symmetric 2×2 quadratic forms. It closes the singular scalar boundary omitted by the positive-(a) formulation. It does not establish a nontrivial estimate for a Yang–Mills operator, a uniform coarse-scale lower bound, a continuum spectral gap, or a mass gap.
 
-## 6. Next proof obligation
+## 7. Next proof obligation
 
 Formalize the branch-complete criterion in Lean, including the (a=0) case, then generalize to finite-dimensional symmetric block operators with explicit kernel/range compatibility. Only after that should the result be connected to any Yang–Mills coarse-field estimate.
