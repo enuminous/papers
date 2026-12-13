@@ -76,8 +76,12 @@ theorem scalar_block_form_psd_iff
           have hbad := h (-(c + 1) / b) 1
           rw [hazero] at hbad
           have hbne : b ≠ 0 := hb
-          field_simp [hbne] at hbad
-          nlinarith
+          have hval :
+              (2 * b * (-1 - c) + c * b) / b = -2 - c := by
+            field_simp [hbne]
+            <;> ring
+          rw [hval] at hbad
+          linarith
         rw [hazero, hb]
         simp
     exact ⟨ha, hc, hdet⟩
