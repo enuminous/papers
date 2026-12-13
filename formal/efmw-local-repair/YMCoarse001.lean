@@ -102,4 +102,20 @@ theorem scalar_block_form_psd_iff
       rw [hazero, hb]
       nlinarith [sq_nonneg y]
 
+
+/-- An affine function with zero-or-positive values on all real inputs
+cannot have a nonzero slope. This is the scalar core of the nullspace
+compatibility argument for a positive-semidefinite block matrix. -/
+theorem affine_nonneg_all_reals_forces_slope_zero
+    (k d : ℝ)
+    (h : ∀ t : ℝ, 0 ≤ 2 * t * k + d) :
+    k = 0 := by
+  by_contra hk
+  have hbad := h (-(d + 1) / (2 * k))
+  have heq : 2 * (-(d + 1) / (2 * k)) * k + d = -1 := by
+    field_simp [hk]
+    <;> ring
+  rw [heq] at hbad
+  linarith
+
 end YMCoarse001
