@@ -4,6 +4,10 @@
 
 > **Research corrigendum · November 30, 2026:** [Five-family EFMW error-propagation correction](https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md). Historical full-vector gluing and literal source/action equivalence are superseded; Millennium-problem verification claims are withdrawn; different historical EFMW equations are not established as equivalent; EXP-001 reporting follows the frozen reconciliation. Original papers are preserved for provenance. Dependent unconditional claims require distinct valid evidence; no exhaustive portfolio correction is asserted.
 
+## Media analysis — December 12, 2026
+
+- [Peddling AI Fear: How CNN Is Dropping The Ball](Peddling-AI-Fear-How-CNN-Is-Dropping-The-Ball-2026-12-12.md) — argues that coverage of the Tumbler Ridge tragedy must distinguish historical model versions, corporate escalation decisions, later safeguards, and independently verified current performance. Separates court allegations from OpenAI's response; notes the limits of the CNN Newsource article examined.
+
 ## Ignorance Extraction Engine — December 13, 2026
 
 - [Round 13 universal cross-vanishing and adjoint-zero criterion](Ignorance-Extraction-Engine-Round-13-Universal-Cross-Vanishing-Adjoint-Zero-2026-12-13.md) — makes the adjoint characterization and point-separation assumptions explicit; abstract result, not yet instantiated in Mathlib's inner-product operator API.
