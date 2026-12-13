@@ -25,6 +25,7 @@ theorem scalar_schur_coefficient
     (a b c : ℝ) (ha : a ≠ 0) :
     c - b ^ 2 / a = (a * c - b ^ 2) / a := by
   field_simp [ha]
+  <;> ring
 
 /-- For a positive fine coefficient, positivity of the 2-by-2
 quadratic form is equivalent to positivity of its scalar Schur complement. -/
