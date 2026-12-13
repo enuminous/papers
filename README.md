@@ -4,6 +4,13 @@
 
 > **Research corrigendum · November 30, 2026:** [Five-family EFMW error-propagation correction](https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md). Historical full-vector gluing and literal source/action equivalence are superseded; Millennium-problem verification claims are withdrawn; different historical EFMW equations are not established as equivalent; EXP-001 reporting follows the frozen reconciliation. Original papers are preserved for provenance. Dependent unconditional claims require distinct valid evidence; no exhaustive portfolio correction is asserted.
 
+## Ignorance Extraction Engine — December 12, 2026
+
+- [Programme charter](Ignorance-Extraction-Engine-Research-Series-Charter-2026-12-12.md) — eight-front recursive research programme and evidence-control rules.
+- [Round 0 portfolio integrity audit](Ignorance-Extraction-Engine-Round-0-Portfolio-Integrity-Audit-2026-12-12.md) — initial claim triage and status reconciliation.
+- [Round 1 execution and reproduction report](Ignorance-Extraction-Engine-Round-1-Execution-and-Reproduction-2026-12-12.md) — bounded YM Hessian and ORION-MMP-003 reproductions.
+- [Round 2 corpus integrity and coarse-scale audit](Ignorance-Extraction-Engine-Round-2-Corpus-Integrity-and-Coarse-Scale-Audit-2026-12-12.md) — independent MRPE-Q001 record checks and Schur-complement obstruction.
+
 <!-- ENUMINOUS-UNIFIED-NAV:START -->
 ## Repository navigation
 
