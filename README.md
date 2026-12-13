@@ -4,6 +4,12 @@
 
 > **Research corrigendum · November 30, 2026:** [Five-family EFMW error-propagation correction](https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md). Historical full-vector gluing and literal source/action equivalence are superseded; Millennium-problem verification claims are withdrawn; different historical EFMW equations are not established as equivalent; EXP-001 reporting follows the frozen reconciliation. Original papers are preserved for provenance. Dependent unconditional claims require distinct valid evidence; no exhaustive portfolio correction is asserted.
 
+## Ignorance Extraction Engine — December 13, 2026
+
+- [Round 11 vector-indexed null-direction compatibility](Ignorance-Extraction-Engine-Round-11-Vector-Indexed-Null-Direction-Compatibility-2026-12-13.md) — generalizes the scalar null-direction implication over arbitrary index types; still not a matrix/operator theorem, CI pending.
+- [Round 10 lifting the scalar slope argument to block compatibility](Ignorance-Extraction-Engine-Round-10-Lifting-Scalar-Slope-to-Block-Compatibility-2026-12-13.md) — formalizes the scalar quadratic-slice implication; CI pending.
+- [Round 9 nullspace compatibility and exact-rational tests](Ignorance-Extraction-Engine-Round-9-Nullspace-Compatibility-Exact-Rational-Tests-2026-12-13.md) — 180 compatible exact-rational cases and 10 adversarial nullspace-coupling cases; matrix-level formalization remained open at that stage.
+
 ## Ignorance Extraction Engine — December 12, 2026
 
 - [Programme charter](Ignorance-Extraction-Engine-Research-Series-Charter-2026-12-12.md) — eight-front recursive research programme and evidence-control rules.
