@@ -3,10 +3,10 @@ import Mathlib
 /-!
 YM-COARSE-001 scalar Schur-complement formalization.
 
-This module proves the one-dimensional quadratic completion identity
-and the exact positivity criterion for the associated 2-by-2 symmetric
-quadratic form. It is not the full matrix Schur-complement theorem and
-not a Yang–Mills estimate.
+This module proves the one-dimensional quadratic completion identity,
+the positive-fine-block criterion, and the branch-complete PSD criterion
+for a real symmetric 2-by-2 quadratic form. It is not the full matrix
+Schur-complement theorem and not a Yang–Mills estimate.
 -/
 
 namespace YMCoarse001
@@ -45,5 +45,55 @@ theorem scalar_block_form_nonneg_iff
     exact add_nonneg
       (mul_nonneg (le_of_lt ha) (sq_nonneg _))
       (mul_nonneg hs (sq_nonneg _))
+
+/-- Branch-complete PSD criterion for a real symmetric 2-by-2 quadratic form.
+No division by the fine-block coefficient is used in the statement. -/
+theorem scalar_block_form_psd_iff
+    (a b c : ℝ) :
+    (∀ x y : ℝ, 0 ≤ a * x ^ 2 + 2 * b * x * y + c * y ^ 2) ↔
+      0 ≤ a ∧ 0 ≤ c ∧ 0 ≤ a * c - b ^ 2 := by
+  constructor
+  · intro h
+    have ha : 0 ≤ a := by
+      have := h 1 0
+      nlinarith
+    have hc : 0 ≤ c := by
+      have := h 0 1
+      nlinarith
+    have hdet : 0 ≤ a * c - b ^ 2 := by
+      by_cases hapos : 0 < a
+      · have hs := (scalar_block_form_nonneg_iff a b c hapos).mp h
+        have hmul := mul_nonneg (le_of_lt hapos) hs
+        have hmul' : 0 ≤ a * (c - b ^ 2 / a) := hmul
+        have hmul'' : 0 ≤ a * c - b ^ 2 := by
+          have hne : a ≠ 0 := ne_of_gt hapos
+          field_simp [hne] at hmul'
+          nlinarith
+        exact hmul''
+      · have hazero : a = 0 := le_antisymm (not_lt.mp hapos) ha
+        have hb : b = 0 := by
+          by_contra hb
+          have hbad := h (-(c + 1) / b) 1
+          rw [hazero] at hbad
+          have hbne : b ≠ 0 := hb
+          field_simp [hbne] at hbad
+          nlinarith
+        rw [hazero, hb]
+        simp
+    exact ⟨ha, hc, hdet⟩
+  · rintro ⟨ha, hc, hdet⟩ x y
+    by_cases hapos : 0 < a
+    · have hschur : 0 ≤ c - b ^ 2 / a := by
+        have hratio : 0 ≤ (a * c - b ^ 2) / a :=
+          div_nonneg hdet (le_of_lt hapos)
+        rw [scalar_schur_coefficient a b c (ne_of_gt hapos)]
+        exact hratio
+      exact (scalar_block_form_nonneg_iff a b c hapos).mpr hschur x y
+    · have hazero : a = 0 := le_antisymm (not_lt.mp hapos) ha
+      have hb : b = 0 := by
+        have : 0 ≤ -(b ^ 2) := by simpa [hazero] using hdet
+        nlinarith
+      rw [hazero, hb]
+      nlinarith [sq_nonneg y]
 
 end YMCoarse001
