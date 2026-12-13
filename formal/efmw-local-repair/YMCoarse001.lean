@@ -153,4 +153,22 @@ theorem block_quadratic_slice_forces_cross_zero
   intro t
   exact hpsd u v t
 
+
+/-- For a fixed fine direction with zero fine quadratic coefficient,
+positivity of every coarse-direction slice forces the cross coefficient
+to vanish for every coarse direction. This packages the universal-v
+conclusion needed before introducing an adjoint. -/
+theorem block_quadratic_slice_forces_all_cross_zero
+    {U V : Type*}
+    (qA : U → ℝ)
+    (cross : U → V → ℝ)
+    (qC : V → ℝ)
+    (hpsd : ∀ (u : U) (v : V) (t : ℝ),
+      0 ≤ t ^ 2 * qA u + 2 * t * cross u v + qC v)
+    (u : U)
+    (hu : qA u = 0) :
+    ∀ v : V, cross u v = 0 := by
+  intro v
+  exact block_quadratic_slice_forces_cross_zero qA cross qC hpsd u v hu
+
 end YMCoarse001
