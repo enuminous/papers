@@ -20,6 +20,17 @@
 - [Round 3 coarse-scale and SAM readiness report](Ignorance-Extraction-Engine-Round-3-Coarse-Scale-and-SAM-Readiness-2026-12-12.md) — 1,000 adversarial block-matrix checks and confirmatory-benchmark readiness audit.
 - [Reproducible Schur-complement stress test](formal/YM_COARSE_001_SchurComplement_StressTest.py) — deterministic finite-dimensional test script.
 
+## Ignorance Extraction Engine — December 12, 2026
+
+- [Programme charter](Ignorance-Extraction-Engine-Research-Series-Charter-2026-12-12.md) — eight-front recursive research programme and evidence-control rules.
+- [Round 0 portfolio integrity audit](Ignorance-Extraction-Engine-Round-0-Portfolio-Integrity-Audit-2026-12-12.md) — initial claim triage and status reconciliation.
+- [Round 1 execution and reproduction report](Ignorance-Extraction-Engine-Round-1-Execution-and-Reproduction-2026-12-12.md) — bounded YM Hessian and ORION-MMP-003 reproductions.
+- [Round 2 corpus integrity and coarse-scale audit](Ignorance-Extraction-Engine-Round-2-Corpus-Integrity-and-Coarse-Scale-Audit-2026-12-12.md) — independent MRPE-Q001 record checks and Schur-complement obstruction.
+- [Round 3 coarse-scale and SAM readiness report](Ignorance-Extraction-Engine-Round-3-Coarse-Scale-and-SAM-Readiness-2026-12-12.md) — 1,000 adversarial block-matrix checks and confirmatory-benchmark readiness audit.
+- [Round 4 exact MRPE replay and status reconciliation](Ignorance-Extraction-Engine-Round-4-Exact-MRPE-Replay-and-Status-Reconciliation-2026-12-12.md) — committed Node source replay PASS; 33,073 comparisons.
+- [Reproducible Schur-complement stress test](formal/YM_COARSE_001_SchurComplement_StressTest.py) — deterministic finite-dimensional test script.
+- [MRPE-Q001 replay workflow](.github/workflows/mrpe-q001-replay.yml) — repeatable CI replay against frozen results.
+
 <!-- ENUMINOUS-UNIFIED-NAV:START -->
 ## Repository navigation
 
