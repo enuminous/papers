@@ -1,0 +1,27 @@
+name: MRPE-Q001 exact replay
+on:
+  push:
+    paths:
+      - "research/mrpe-q001/run.mjs"
+      - "research/mrpe-q001/verify.mjs"
+      - "research/mrpe-q001/results.json"
+      - ".github/workflows/mrpe-q001-replay.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out frozen source
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run committed experiment source
+        working-directory: research/mrpe-q001
+        run: node run.mjs > replay.json
+      - name: Compare replay to frozen results
+        working-directory: research/mrpe-q001
+        run: node verify.mjs results.json replay.json
