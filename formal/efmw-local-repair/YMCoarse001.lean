@@ -144,7 +144,8 @@ theorem block_quadratic_slice_forces_cross_zero
     (qA : U → ℝ)
     (cross : U → V → ℝ)
     (qC : V → ℝ)
-    (hpsd : ∀ u v t : _, 0 ≤ t ^ 2 * qA u + 2 * t * cross u v + qC v)
+    (hpsd : ∀ (u : U) (v : V) (t : ℝ),
+      0 ≤ t ^ 2 * qA u + 2 * t * cross u v + qC v)
     (u : U) (v : V)
     (hu : qA u = 0) :
     cross u v = 0 := by
