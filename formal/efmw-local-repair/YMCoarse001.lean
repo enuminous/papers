@@ -332,11 +332,12 @@ theorem finite_block_psd_iff_fine_and_residual_psd
       simpa using hz
     · intro y
       have hy := h (fun i => - finiteMatrixShift X y i) y
-      have hzero : (fun i => - finiteMatrixShift X y i i) = fun _ => 0 := by
+      have hzero : (fun i => - finiteMatrixShift X y i + finiteMatrixShift X y i) = fun _ => 0 := by
         funext i
         ring
       rw [hcompletion] at hy
-      rw [hzero] at hy
+      have hcancel : (fun i => - finiteMatrixShift X y i + finiteMatrixShift X y i) = fun _ => 0 := hzero
+      simpa [hcancel, finiteMatrixQuadratic] using hy
       simp [finiteMatrixQuadratic] at hy
       simpa using hy
   · rintro ⟨hA, hR⟩ x y
