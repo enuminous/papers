@@ -282,4 +282,65 @@ theorem finite_matrix_block_psd_forces_transpose_kernel_zero
   simp [finiteMatrixCross] at h
   exact h
 
+
+/-! ## Factorized finite-dimensional generalized Schur criterion -/
+
+/-- A finite-coordinate linear shift, represented by a rectangular matrix X. -/
+def finiteMatrixShift {n m : ℕ}
+    (X : Fin n → Fin m → ℝ) (y : Fin m → ℝ) : Fin n → ℝ :=
+  fun i => ∑ j, X i j * y j
+
+/-- The residual quadratic form on the coarse coordinates. -/
+def finiteResidualQuadratic {m : ℕ}
+    (R : Fin m → Fin m → ℝ) (y : Fin m → ℝ) : ℝ :=
+  ∑ i, y i * (∑ j, R i j * y j)
+
+/-- If the block quadratic form admits an exact completed-square
+factorization with a finite-matrix shift X and residual R, then its
+nonnegativity is equivalent to nonnegativity of the fine and residual
+quadratic forms separately.
+
+This is the factorized finite-dimensional generalized Schur criterion.
+The separate algebraic obligation is to establish the displayed
+completion identity from Aᵀ=A and AX=B (or another valid factorization).
+No pseudoinverse is assumed here. -/
+theorem finite_block_psd_iff_fine_and_residual_psd
+    {n m : ℕ}
+    (A : Fin n → Fin n → ℝ)
+    (B : Fin n → Fin m → ℝ)
+    (C : Fin m → Fin m → ℝ)
+    (X : Fin n → Fin m → ℝ)
+    (R : Fin m → Fin m → ℝ)
+    (hcompletion : ∀ (x : Fin n → ℝ) (y : Fin m → ℝ),
+      finiteMatrixQuadratic A x +
+        2 * finiteMatrixCross B x y +
+        finiteMatrixCoarseQuadratic C y =
+      finiteMatrixQuadratic A (fun i => x i + finiteMatrixShift X y i) +
+        finiteResidualQuadratic R y) :
+    (∀ (x : Fin n → ℝ) (y : Fin m → ℝ),
+      0 ≤ finiteMatrixQuadratic A x +
+        2 * finiteMatrixCross B x y +
+        finiteMatrixCoarseQuadratic C y) ↔
+    (∀ z : Fin n → ℝ, 0 ≤ finiteMatrixQuadratic A z) ∧
+    (∀ y : Fin m, 0 ≤ finiteResidualQuadratic R y) := by
+  constructor
+  · intro h
+    constructor
+    · intro z
+      have hz := h z (fun _ => 0)
+      simp [finiteMatrixCross, finiteMatrixCoarseQuadratic] at hz
+      simpa using hz
+    · intro y
+      have hy := h (fun i => - finiteMatrixShift X y i) y
+      have hzero : (fun i => - finiteMatrixShift X y i i) = fun _ => 0 := by
+        funext i
+        ring
+      rw [hcompletion] at hy
+      rw [hzero] at hy
+      simp [finiteMatrixQuadratic] at hy
+      simpa using hy
+  · rintro ⟨hA, hR⟩ x y
+    rw [hcompletion]
+    exact add_nonneg (hA (fun i => x i + finiteMatrixShift X y i)) (hR y)
+
 end YMCoarse001
