@@ -1,3 +1,7 @@
+## MATHEMATICA MAGNA — WEAVER NEXUS 369 ∞ (13 December 2026)
+
+- [WEAVER NEXUS 369 ∞ — MATHEMATICA MAGNA](WEAVER-NEXUS-369-MATHEMATICA-MAGNA-2026-12-13.md) — consolidated programme overview spanning INTELLECTUS MAGNA, MATHOS PRIME, LUDUS MATHEMATICUS, MATHEMATICA SACRA, SPECTRALIS, GOLAY × LATTICIS × MONSTER, INFINITAS × CURVAE, MASSA × COERCITAS × INTERACTIO, DYNAMICA × PHYSIS, and proof/provenance infrastructure. Preserves source-reported counts as inherited checkpoints and candidate results as unratified; no Millennium Prize solution is claimed.
+
 # eNuminous papers
 
 > **Funding disclosure correction · December 1, 2026:** [An Application Is Not an Award — A Mea Culpa](An-Application-Is-Not-an-Award-A-Mea-Culpa-2026-12-01.md). Pending requests are not confirmed funding. Public statement of the submission-control failure, evidence boundaries and proposed corrective requirements.
