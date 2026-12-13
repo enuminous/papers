@@ -132,4 +132,24 @@ theorem block_psd_forces_cross_zero
   intro t
   simpa [ha] using h t
 
+
+/-- Vector-indexed lift of the scalar null-direction argument.
+The functions represent the fine quadratic coefficient, cross coefficient,
+and coarse quadratic coefficient of a block form on arbitrary index types.
+This theorem is still an abstract quadratic-slice result: it does not
+instantiate these functions with matrices or prove an operator kernel
+inclusion. -/
+theorem block_quadratic_slice_forces_cross_zero
+    {U V : Type*}
+    (qA : U → ℝ)
+    (cross : U → V → ℝ)
+    (qC : V → ℝ)
+    (hpsd : ∀ u v t : _, 0 ≤ t ^ 2 * qA u + 2 * t * cross u v + qC v)
+    (u : U) (v : V)
+    (hu : qA u = 0) :
+    cross u v = 0 := by
+  apply block_psd_forces_cross_zero (qA u) (cross u v) (qC v) hu
+  intro t
+  exact hpsd u v t
+
 end YMCoarse001
