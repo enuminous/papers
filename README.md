@@ -4,6 +4,10 @@
 
 > **Research corrigendum · November 30, 2026:** [Five-family EFMW error-propagation correction](https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md). Historical full-vector gluing and literal source/action equivalence are superseded; Millennium-problem verification claims are withdrawn; different historical EFMW equations are not established as equivalent; EXP-001 reporting follows the frozen reconciliation. Original papers are preserved for provenance. Dependent unconditional claims require distinct valid evidence; no exhaustive portfolio correction is asserted.
 
+## Monolithic overview — December 12, 2026
+
+- [What Is Monolithic Pursuing?](What-Is-Monolithic-Pursuing-Popular-Science-Master-Index-2026-12-12.md) — popular-science guide and curated master index spanning EFMW, fundamental physics, Yang–Mills, rotation and cosmology, mathematics and formal verification, AI and cognition, the Monolithic Zoo, interactive laboratories, and publications. Explicitly separates established results, active research, hypotheses, and unresolved problems.
+
 ## Media analysis — December 12, 2026
 
 - [Peddling AI Fear: How CNN Is Dropping The Ball](Peddling-AI-Fear-How-CNN-Is-Dropping-The-Ball-2026-12-12.md) — argues that coverage of the Tumbler Ridge tragedy must distinguish historical model versions, corporate escalation decisions, later safeguards, and independently verified current performance. Separates court allegations from OpenAI's response; notes the limits of the CNN Newsource article examined.
