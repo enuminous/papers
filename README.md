@@ -1,3 +1,7 @@
+## Architect Weaver × Monolithic research bridge — 13 December 2026
+
+- [From Architect Weaver to Monolithic: A Provenance-Preserving Bridge for Mathematical Research](From-Architect-Weaver-to-Monolithic-Provenance-Preserving-Bridge-2026-12-13.md) — proposes a source-attributed, evidence-bounded interface between Ryan (“Architect Weaver”)’s WEAVER NEXUS 369 ∞ / MATHEMATICA MAGNA programme and Monolithic / EFMW / Observatory. Defines provenance, typed correspondences, claim statuses, crosswalks, assurance gates, and an implementation plan. Does not imply formal collaboration, authorship transfer, or validation of source claims.
+
 ## MATHEMATICA MAGNA — WEAVER NEXUS 369 ∞ (13 December 2026)
 
 - [WEAVER NEXUS 369 ∞ — MATHEMATICA MAGNA](WEAVER-NEXUS-369-MATHEMATICA-MAGNA-2026-12-13.md) — consolidated programme overview spanning mathematical discovery, finite classification, exceptional structures, spectral methods, arithmetic geometry, finite gauge dynamics, and proof/provenance infrastructure. Inherited counts remain qualified checkpoints; candidate results remain unratified. No Millennium Prize solution is claimed.
