@@ -6,6 +6,9 @@
 
 ## Ignorance Extraction Engine — December 13, 2026
 
+- [Round 12 universal coarse-direction null compatibility](Ignorance-Extraction-Engine-Round-12-Universal-Coarse-Direction-Null-Compatibility-2026-12-13.md) — packages pointwise null-direction vanishing as a universal statement over all coarse directions; abstract coefficient theorem, CI pending.
+## Ignorance Extraction Engine — December 13, 2026
+
 - [Round 11 vector-indexed null-direction compatibility](Ignorance-Extraction-Engine-Round-11-Vector-Indexed-Null-Direction-Compatibility-2026-12-13.md) — generalizes the scalar null-direction implication over arbitrary index types; still not a matrix/operator theorem, CI pending.
 - [Round 10 lifting the scalar slope argument to block compatibility](Ignorance-Extraction-Engine-Round-10-Lifting-Scalar-Slope-to-Block-Compatibility-2026-12-13.md) — formalizes the scalar quadratic-slice implication; CI pending.
 - [Round 9 nullspace compatibility and exact-rational tests](Ignorance-Extraction-Engine-Round-9-Nullspace-Compatibility-Exact-Rational-Tests-2026-12-13.md) — 180 compatible exact-rational cases and 10 adversarial nullspace-coupling cases; matrix-level formalization remained open at that stage.
