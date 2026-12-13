@@ -73,11 +73,13 @@ theorem scalar_block_form_psd_iff
       · have hazero : a = 0 := le_antisymm (not_lt.mp hapos) ha
         have hb : b = 0 := by
           by_contra hb
+          have hbne : b ≠ 0 := hb
           have hbad := h (-(c + 1) / b) 1
           rw [hazero] at hbad
-          have hbne : b ≠ 0 := hb
           have hval :
-              (2 * b * (-1 - c) + c * b) / b = -2 - c := by
+              0 * (-(c + 1) / b) ^ 2 +
+                2 * b * (-(c + 1) / b) * 1 + c * 1 ^ 2 =
+                -c - 2 := by
             field_simp [hbne]
             <;> ring
           rw [hval] at hbad
