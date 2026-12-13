@@ -202,7 +202,7 @@ theorem universal_cross_vanishing_forces_adjoint_zero
     adjointValue u = 0 := by
   apply hSeparates
   intro v
-  rw [hAdjoint]
+  rw [hAdjoint u v]
   exact hCross v
 
 end YMCoarse001
