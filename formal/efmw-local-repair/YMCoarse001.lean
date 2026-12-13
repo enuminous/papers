@@ -219,7 +219,7 @@ finite coordinate spaces. -/
 def finiteMatrixCross {n m : ℕ}
     (B : Fin n → Fin m → ℝ)
     (x : Fin n → ℝ) (y : Fin m → ℝ) : ℝ :=
-  ∑ i, x i * (∑ j, B i j * y j)
+  ∑ j, y j * (∑ i, x i * B i j)
 
 /-- The coarse quadratic form of a real matrix on a finite coordinate space. -/
 def finiteMatrixCoarseQuadratic {m : ℕ}
@@ -257,5 +257,29 @@ theorem finite_matrix_block_psd_forces_kernel_cross_zero
     (cross := finiteMatrixCross B)
     (qC := finiteMatrixCoarseQuadratic C)
     hpsd x y hqA
+
+
+/-- The finite-dimensional block-positivity theorem in explicit transpose
+kernel form. The conclusion says every coordinate of Bᵀ*x vanishes.
+This is the concrete nullspace-compatibility statement, with the transpose
+action defined by its finite coordinate sums. -/
+theorem finite_matrix_block_psd_forces_transpose_kernel_zero
+    {n m : ℕ}
+    (A : Fin n → Fin n → ℝ)
+    (B : Fin n → Fin m → ℝ)
+    (C : Fin m → Fin m → ℝ)
+    (hpsd : ∀ (x : Fin n → ℝ) (y : Fin m → ℝ) (t : ℝ),
+      0 ≤ t ^ 2 * finiteMatrixQuadratic A x +
+        2 * t * finiteMatrixCross B x y +
+        finiteMatrixCoarseQuadratic C y)
+    (x : Fin n → ℝ)
+    (hx : ∀ i, (∑ j, A i j * x j) = 0) :
+    ∀ j, (∑ i, x i * B i j) = 0 := by
+  have hcross := finite_matrix_block_psd_forces_kernel_cross_zero
+    A B C hpsd x hx
+  intro j
+  have h := hcross (fun k => if k = j then 1 else 0)
+  simp [finiteMatrixCross] at h
+  exact h
 
 end YMCoarse001
