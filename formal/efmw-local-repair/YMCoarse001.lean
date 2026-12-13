@@ -171,4 +171,38 @@ theorem block_quadratic_slice_forces_all_cross_zero
   intro v
   exact block_quadratic_slice_forces_cross_zero qA cross qC hpsd u v hu
 
+
+/-- If a candidate adjoint vector is characterized by its pairing against
+every coarse direction, universal vanishing of that pairing identifies the
+candidate with zero. The pairing and adjoint characterization are explicit
+parameters: this is the adjoint-uniqueness bridge, not yet an instantiation
+with Mathlib's InnerProductSpace or LinearMap.adjoint. -/
+theorem universally_zero_pairing_identifies_zero
+    {V : Type*}
+    (pairing : ℝ → V → ℝ)
+    (z : ℝ)
+    (hz : ∀ v : V, pairing z v = 0)
+    (hseparates : ∀ z : ℝ, (∀ v : V, pairing z v = 0) → z = 0) :
+    z = 0 :=
+  hseparates z hz
+
+/-- Abstract adjoint consequence: if the adjoint pairing is defined by
+pairing (adjointValue u) v = cross u v, then vanishing of the cross term
+for every coarse direction forces the adjoint value to vanish, provided
+the pairing separates points. -/
+theorem universal_cross_vanishing_forces_adjoint_zero
+    {U V : Type*}
+    (cross : U → V → ℝ)
+    (pairing : ℝ → V → ℝ)
+    (adjointValue : U → ℝ)
+    (hAdjoint : ∀ u v, pairing (adjointValue u) v = cross u v)
+    (hSeparates : ∀ z : ℝ, (∀ v : V, pairing z v = 0) → z = 0)
+    (u : U)
+    (hCross : ∀ v : V, cross u v = 0) :
+    adjointValue u = 0 := by
+  apply hSeparates
+  intro v
+  rw [hAdjoint]
+  exact hCross v
+
 end YMCoarse001
