@@ -2,7 +2,7 @@
 
 **Date:** 13 December 2026  
 **Programme:** Ignorance Extraction Engine  
-**Status:** Analytic theorem and proof outline recorded. Exact-rational finite-example checks pass (six compatible cases plus one adversarial nullspace-coupling case). Lean formalization and independent review remain pending. This round is a finite-dimensional linear-algebra result, not a Yang–Mills estimate.
+**Status:** Analytic theorem and proof outline recorded. Exact-rational finite-example checks pass (six compatible cases plus one adversarial nullspace-coupling case). The scalar affine-slope lemma underlying nullspace compatibility is now formalized in Lean; its CI run is pending. Full matrix range/kernel equivalence, pseudoinverse completion, and independent review remain pending. This round is a finite-dimensional linear-algebra result, not a Yang–Mills estimate.
 
 ## 1. Question
 
@@ -89,7 +89,8 @@ A tempting but invalid procedure is to apply the positive-definite Schur complem
 
 | Obligation | Status |
 |---|---|
-| Kernel compatibility from PSD of the full block | Analytic derivation recorded |
+| Scalar affine-slope implication used in the kernel argument | Lean source added: `YMCoarse001.affine_nonneg_all_reals_forces_slope_zero`; CI pending |
+| Kernel compatibility from PSD of the full block | Analytic derivation recorded; matrix-level Lean theorem pending |
 | Equivalence of kernel and range compatibility in finite dimensions | Standard finite-dimensional linear algebra; formal proof pending |
 | Generalized Schur criterion using Moore–Penrose pseudoinverse | Proof architecture recorded; formalization pending |
 | Lean theorem with explicit pseudoinverse hypotheses | NOT YET FORMALIZED |
@@ -98,7 +99,7 @@ A tempting but invalid procedure is to apply the positive-definite Schur complem
 
 ## 7. Next implementation steps
 
-1. Formalize the kernel-compatibility lemma first, without introducing pseudoinverses.
+1. Lift the verified scalar affine-slope lemma into a matrix-level kernel-compatibility theorem, without introducing pseudoinverses.
 2. Formalize the orthogonal range/kernel equivalence for symmetric finite-dimensional operators.
 3. Introduce the Moore–Penrose pseudoinverse and prove the completion identity under range compatibility.
 4. Extend the exact-rational suite with randomized small dimensions and compare principal-minor PSD checks against the compatibility-plus-residual criterion.
