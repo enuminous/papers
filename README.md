@@ -18,6 +18,7 @@
 - [Round 1 execution and reproduction report](Ignorance-Extraction-Engine-Round-1-Execution-and-Reproduction-2026-12-12.md) — bounded YM Hessian and ORION-MMP-003 reproductions.
 - [Round 2 corpus integrity and coarse-scale audit](Ignorance-Extraction-Engine-Round-2-Corpus-Integrity-and-Coarse-Scale-Audit-2026-12-12.md) — independent MRPE-Q001 record checks and Schur-complement obstruction.
 - [Round 3 coarse-scale and SAM readiness report](Ignorance-Extraction-Engine-Round-3-Coarse-Scale-and-SAM-Readiness-2026-12-12.md) — 1,000 adversarial block-matrix checks and confirmatory-benchmark readiness audit.
+- [Round 5 first Lean Schur formalization](Ignorance-Extraction-Engine-Round-5-First-Lean-Schur-Formalization-2026-12-12.md) — scalar identity formalized in the pinned Mathlib project; CI compilation pending at publication.
 - [Reproducible Schur-complement stress test](formal/YM_COARSE_001_SchurComplement_StressTest.py) — deterministic finite-dimensional test script.
 
 ## Ignorance Extraction Engine — December 12, 2026
