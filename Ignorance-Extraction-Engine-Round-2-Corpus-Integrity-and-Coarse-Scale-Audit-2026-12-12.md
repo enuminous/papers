@@ -15,7 +15,7 @@ This is an independent audit of the stored result records, **not** a fresh execu
 
 ### Frozen inputs inspected
 
-- `research/mrpe-q001/results.json` — SHA-256-style Git blob identifier: `1d343296f595ac25a5ce52352d5774433bfa971b`
+- `research/mrpe-q001/results.json` — Git blob SHA: `1d343296f595ac25a5ce52352d5774433bfa971b`
 - `research/mrpe-q001/run.mjs` — blob: `56aaa02d320c792c311d62e10a652594c2aa8513`
 - `research/mrpe-q001/verify.mjs` — blob: `7f19d6efaaa44da963d9562cca10b355d8d16e10`
 - `research/mrpe-q001/PROTOCOL.md` — blob: `5e42765dcae5ee5631224ba78323249655972f26`
