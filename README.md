@@ -6,6 +6,9 @@
 
 ## Ignorance Extraction Engine — December 13, 2026
 
+- [Round 13 universal cross-vanishing and adjoint-zero criterion](Ignorance-Extraction-Engine-Round-13-Universal-Cross-Vanishing-Adjoint-Zero-2026-12-13.md) — makes the adjoint characterization and point-separation assumptions explicit; abstract result, not yet instantiated in Mathlib's inner-product operator API.
+## Ignorance Extraction Engine — December 13, 2026
+
 - [Round 12 universal coarse-direction null compatibility](Ignorance-Extraction-Engine-Round-12-Universal-Coarse-Direction-Null-Compatibility-2026-12-13.md) — packages pointwise null-direction vanishing as a universal statement over all coarse directions; abstract coefficient theorem, CI pending.
 ## Ignorance Extraction Engine — December 13, 2026
 
