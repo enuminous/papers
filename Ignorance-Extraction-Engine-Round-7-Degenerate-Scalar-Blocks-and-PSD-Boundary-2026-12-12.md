@@ -2,7 +2,7 @@
 
 **Date:** 12 December 2026  
 **Programme:** Ignorance Extraction Engine  
-**Status:** Mathematical derivation completed and branch-complete theorem added to the Lean source. First Round 7 build failed in the singular-branch contradiction proof (run [49044327121](https://github.com/enuminous/papers/actions/runs/49044327121)); the failure was traced to an incomplete simplification of a rational expression, not a counterexample to the theorem. The proof was repaired by explicitly proving the denominator-cancellation identity. Corrected source commit `523a00ec3c72e6a19b294d2f02f6006fb89f603d` is under CI in [run 49044443103](https://github.com/enuminous/papers/actions/runs/49044443103); final build and axiom-audit status are pending. Round 6 CI completed successfully.
+**Status:** Mathematical derivation completed and branch-complete theorem added to the Lean source. The final repair commit `ee929f1e19a2a1f978866a23cc0e005a6e1063fe` passed [Lean verification run 49044632950](https://github.com/enuminous/papers/actions/runs/49044632950): Lean build, project axiom audit, axiom-audit test, and dependency-pin recording all completed successfully. The earlier failures and repair history are retained below for provenance. Round 6 CI also completed successfully.
 
 ## 1. Question
 
@@ -68,7 +68,7 @@ For block-matrix generalizations, this distinction is important: positive-defini
 | Yang–Mills coarse spectral lower bound | UNRESOLVED |
 | Yang–Mills existence or mass gap | Not established by this work |
 
-The Lean action step is recorded as completed, but the workflow's axiom-audit test step was still running when checked. No overall CI PASS is claimed.
+**Overall CI: PASS** for commit `ee929f1e19a2a1f978866a23cc0e005a6e1063fe`, run [49044632950](https://github.com/enuminous/papers/actions/runs/49044632950). All workflow steps, including the axiom audit and its rejection controls, completed successfully.
 
 ## 6. What this does and does not establish
 
