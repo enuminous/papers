@@ -1,3 +1,7 @@
+## Mathematical beauty — 13 December 2026
+
+- [On Mathematical Beauty: Recursion, the Phi-23 Unfolding, and the Search for an Underlying Elegance](./On-Mathematical-Beauty-Phi-23-Unfolding-2026-12-13.md) — philosophical and mathematical essay on aesthetic intuition, exact Fibonacci identities for powers of the golden ratio, recursive structure, and the distinction between mathematical results and broader interpretations.
+
 ## Architect Weaver × Monolithic research bridge — 13 December 2026
 
 - [From Architect Weaver to Monolithic: A Provenance-Preserving Bridge for Mathematical Research](From-Architect-Weaver-to-Monolithic-Provenance-Preserving-Bridge-2026-12-13.md) — proposes a source-attributed, evidence-bounded interface between Ryan (“Architect Weaver”)’s WEAVER NEXUS 369 ∞ / MATHEMATICA MAGNA programme and Monolithic / EFMW / Observatory. Defines provenance, typed correspondences, claim statuses, crosswalks, assurance gates, and an implementation plan. Does not imply formal collaboration, authorship transfer, or validation of source claims.
