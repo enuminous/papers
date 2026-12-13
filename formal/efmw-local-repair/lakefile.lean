@@ -8,4 +8,4 @@ require mathlib from git
 
 @[default_target]
 lean_lib EFMWLocalRepair where
-  roots := #[`EFMWLocalRepair, `Core]
+  roots := #[`EFMWLocalRepair, `Core, `YMCoarse001]
