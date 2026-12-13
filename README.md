@@ -1,5 +1,9 @@
 ## MATHEMATICA MAGNA — WEAVER NEXUS 369 ∞ (13 December 2026)
 
+- [WEAVER NEXUS 369 ∞ — MATHEMATICA MAGNA](WEAVER-NEXUS-369-MATHEMATICA-MAGNA-2026-12-13.md) — consolidated programme overview spanning mathematical discovery, finite classification, exceptional structures, spectral methods, arithmetic geometry, finite gauge dynamics, and proof/provenance infrastructure. Inherited counts remain qualified checkpoints; candidate results remain unratified. No Millennium Prize solution is claimed.
+
+## MATHEMATICA MAGNA — WEAVER NEXUS 369 ∞ (13 December 2026)
+
 - [WEAVER NEXUS 369 ∞ — MATHEMATICA MAGNA](WEAVER-NEXUS-369-MATHEMATICA-MAGNA-2026-12-13.md) — consolidated programme overview spanning INTELLECTUS MAGNA, MATHOS PRIME, LUDUS MATHEMATICUS, MATHEMATICA SACRA, SPECTRALIS, GOLAY × LATTICIS × MONSTER, INFINITAS × CURVAE, MASSA × COERCITAS × INTERACTIO, DYNAMICA × PHYSIS, and proof/provenance infrastructure. Preserves source-reported counts as inherited checkpoints and candidate results as unratified; no Millennium Prize solution is claimed.
 
 # eNuminous papers
