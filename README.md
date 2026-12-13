@@ -112,6 +112,8 @@ Research papers, proposals, theorem discussions and experimental plans. Browse t
 
 ## Documents
 
+- **[Ignorance Extraction Engine — Round 1 Execution and Reproduction](Ignorance-Extraction-Engine-Round-1-Execution-and-Reproduction-2026-12-12.md)** — reproduces YM-005 SU(2) Hessian diagnostics for L=3,4,5 and ORION-MMP-003 across 114,236 checks; records CI status and remaining proof obligations. Bounded computational reproductions, not a mass-gap or P vs NP solution.
+
 - **[Ignorance Extraction Engine — Round 0 Portfolio Integrity Audit](Ignorance-Extraction-Engine-Round-0-Portfolio-Integrity-Audit-2026-12-12.md)** — targeted audit of historical Millennium claims, Yang–Mills, ORION-MMP-003, signed-memory identity, and the physical-law candidate register. Withdraws unsupported historical solution claims while preserving provenance; identifies remaining audit tasks.
 
 - **[The Ignorance Extraction Engine — Recursive Research Programme](Ignorance-Extraction-Engine-Research-Series-Charter-2026-12-12.md)** — eight research fronts, five initial investigations, recursive operating loop, evidence controls and staged execution plan.
