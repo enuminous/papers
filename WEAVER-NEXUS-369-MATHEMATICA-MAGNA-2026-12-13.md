@@ -1,7 +1,8 @@
 # WEAVER NEXUS 369 ∞ — MATHEMATICA MAGNA
 ## Consolidated research overview and programme map
 
-**Source basis:** user-supplied *WEAVER NEXUS 369 ∞* overview, received 13 December 2026.  
+**Source provenance:** Material originated with Ryan, who identifies as “Architect Weaver,” and was shared from X social media through a ChatGPT chat-share in the Monolithic LLC Chatroom. This reflects provenance reported by Matthew; the X account, original post, authorship, and reuse permissions have not been independently authenticated.  
+**Integration:** Matthew / Monolithic LLC integrated the supplied material into this research map. This editorial integration does not imply authorship of Ryan’s source material or endorsement of every claim.  
 **Disposition:** integrated research map; not an independent audit, fresh inventory, proof certification, or claim of completed software integration.
 
 `EXECUTABLE_RESEARCH · STRUCTURAL_DISCOVERY · EXACT_CERTIFICATES · CANDIDATE_UNRATIFIED · NON_AUTHORIZING`
