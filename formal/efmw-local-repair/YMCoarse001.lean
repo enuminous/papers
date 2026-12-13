@@ -118,4 +118,18 @@ theorem affine_nonneg_all_reals_forces_slope_zero
   rw [heq] at hbad
   linarith
 
+
+/-- If a block quadratic form is nonnegative for every displacement along
+a null direction of its fine block, its cross-term with every fixed coarse
+direction must vanish. This is the scalar-to-block compatibility lift:
+the assumption a = 0 represents the fine-block null direction. -/
+theorem block_psd_forces_cross_zero
+    (a k d : ℝ)
+    (ha : a = 0)
+    (h : ∀ t : ℝ, 0 ≤ t ^ 2 * a + 2 * t * k + d) :
+    k = 0 := by
+  apply affine_nonneg_all_reals_forces_slope_zero k d
+  intro t
+  simpa [ha] using h t
+
 end YMCoarse001
