@@ -2,7 +2,7 @@
 
 **Date:** 13 December 2026  
 **Programme:** Ignorance Extraction Engine  
-**Status:** Analytic theorem and proof outline recorded; Lean formalization and independent computational checks not yet complete. This round is a finite-dimensional linear-algebra result, not a Yang–Mills estimate.
+**Status:** Analytic theorem and proof outline recorded. Exact-rational finite-example checks pass (six compatible cases plus one adversarial nullspace-coupling case). Lean formalization and independent review remain pending. This round is a finite-dimensional linear-algebra result, not a Yang–Mills estimate.
 
 ## 1. Question
 
@@ -93,7 +93,7 @@ A tempting but invalid procedure is to apply the positive-definite Schur complem
 | Equivalence of kernel and range compatibility in finite dimensions | Standard finite-dimensional linear algebra; formal proof pending |
 | Generalized Schur criterion using Moore–Penrose pseudoinverse | Proof architecture recorded; formalization pending |
 | Lean theorem with explicit pseudoinverse hypotheses | NOT YET FORMALIZED |
-| Independent numerical tests including singular and rank-deficient blocks | NOT YET RUN |
+| Exact-rational finite-example checks including rank 0, 1, and 2 fine blocks | PASS: six compatible cases; adversarial residual-only case correctly rejected by range compatibility. Script: [`experiments/iee_round8_singular_block_checks.py`](experiments/iee_round8_singular_block_checks.py) |
 | Application to a Yang–Mills coarse operator | UNRESOLVED; no operator estimate established |
 
 ## 7. Next implementation steps
@@ -101,7 +101,7 @@ A tempting but invalid procedure is to apply the positive-definite Schur complem
 1. Formalize the kernel-compatibility lemma first, without introducing pseudoinverses.
 2. Formalize the orthogonal range/kernel equivalence for symmetric finite-dimensional operators.
 3. Introduce the Moore–Penrose pseudoinverse and prove the completion identity under range compatibility.
-4. Test exact rational matrices with zero, partial, and full rank fine blocks; include adversarial cases where the residual is PSD but range compatibility fails.
+4. Extend the exact-rational suite with randomized small dimensions and compare principal-minor PSD checks against the compatibility-plus-residual criterion.
 5. Only then connect the theorem to a concrete coarse operator, with all domain, symmetry, and positivity hypotheses stated.
 
 ## 8. Scope
