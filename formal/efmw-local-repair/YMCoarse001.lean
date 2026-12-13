@@ -205,4 +205,57 @@ theorem universal_cross_vanishing_forces_adjoint_zero
   rw [hAdjoint u v]
   exact hCross v
 
+
+/-! ## Finite-dimensional matrix nullspace compatibility -/
+
+/-- The quadratic form of a real matrix on a finite coordinate space,
+written explicitly as a finite sum. -/
+def finiteMatrixQuadratic {n : ℕ}
+    (A : Fin n → Fin n → ℝ) (x : Fin n → ℝ) : ℝ :=
+  ∑ i, x i * (∑ j, A i j * x j)
+
+/-- The cross term induced by a rectangular real matrix between two
+finite coordinate spaces. -/
+def finiteMatrixCross {n m : ℕ}
+    (B : Fin n → Fin m → ℝ)
+    (x : Fin n → ℝ) (y : Fin m → ℝ) : ℝ :=
+  ∑ i, x i * (∑ j, B i j * y j)
+
+/-- The coarse quadratic form of a real matrix on a finite coordinate space. -/
+def finiteMatrixCoarseQuadratic {m : ℕ}
+    (C : Fin m → Fin m → ℝ) (y : Fin m → ℝ) : ℝ :=
+  ∑ i, y i * (∑ j, C i j * y j)
+
+/-- First concrete finite-dimensional matrix theorem in the IEE Schur
+programme.
+
+Let A, B, C be real finite matrices. If the block quadratic form
+associated with [[A,B],[Bᵀ,C]] is nonnegative for every pair of coordinate
+vectors, then every vector in the coordinate kernel of A has zero B-cross
+pairing with every coarse vector.
+
+The kernel condition is stated row-by-row as A*x = 0. The conclusion is
+the coordinate form of Bᵀ*x = 0. This theorem does not yet assert the
+generalized Schur-complement equivalence or use a library PSD structure. -/
+theorem finite_matrix_block_psd_forces_kernel_cross_zero
+    {n m : ℕ}
+    (A : Fin n → Fin n → ℝ)
+    (B : Fin n → Fin m → ℝ)
+    (C : Fin m → Fin m → ℝ)
+    (hpsd : ∀ (x : Fin n → ℝ) (y : Fin m → ℝ) (t : ℝ),
+      0 ≤ t ^ 2 * finiteMatrixQuadratic A x +
+        2 * t * finiteMatrixCross B x y +
+        finiteMatrixCoarseQuadratic C y)
+    (x : Fin n → ℝ)
+    (hx : ∀ i, (∑ j, A i j * x j) = 0) :
+    ∀ y : Fin m, finiteMatrixCross B x y = 0 := by
+  have hqA : finiteMatrixQuadratic A x = 0 := by
+    simp [finiteMatrixQuadratic, hx]
+  intro y
+  apply block_quadratic_slice_forces_cross_zero
+    (qA := finiteMatrixQuadratic A)
+    (cross := finiteMatrixCross B)
+    (qC := finiteMatrixCoarseQuadratic C)
+    hpsd x y hqA
+
 end YMCoarse001
