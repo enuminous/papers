@@ -32,4 +32,6 @@ The benchmark demonstrates that a strict eligibility gate can protect against th
 4. Compare real retrieval libraries and measure latency, memory, storage, and compute.
 5. Add privacy, access-control, deletion propagation, and rollback tests.
 6. Evaluate human usefulness only under a preregistered consent/privacy-reviewed study.
-\n\nThe 13-check expanded validation run was executed against the full local benchmark implementation. The repository also contains a compact five-test smoke suite for the published runner; these are distinct test counts and should not be conflated.\n
+
+
+The 13-check expanded validation run was executed against the full local benchmark implementation. The repository also contains a compact five-test smoke suite for the published runner; these are distinct test counts and should not be conflated.
