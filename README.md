@@ -1,3 +1,7 @@
+## Causal information geometry — 13 December 2026
+
+- [Causal Information and the Emergence of Spacetime: Reconstruction, Limits, and a Falsifiable Research Programme](CIG-001-Causal-Information-Emergent-Spacetime-2026-12-13.md) — separates established causal-order/volume reconstruction from the unproven dynamical-emergence hypothesis; specifies blind causal-set reconstruction, adversarial controls, evidence status, and CIG-002 obligations. No numerical run or new physical discovery is claimed.
+
 ## Mathematical beauty — 13 December 2026
 
 - [On Mathematical Beauty: Recursion, the Phi-23 Unfolding, and the Search for an Underlying Elegance](./On-Mathematical-Beauty-Phi-23-Unfolding-2026-12-13.md) — philosophical and mathematical essay on aesthetic intuition, exact Fibonacci identities for powers of the golden ratio, recursive structure, and the distinction between mathematical results and broader interpretations.
