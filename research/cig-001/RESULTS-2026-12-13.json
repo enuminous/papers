@@ -1,0 +1,48 @@
+{
+  "experiment": "CIG-001 coordinate-assisted synthetic pilot",
+  "status": "COMPLETED_SYNTHETIC_PILOT_NOT_BLIND_RECONSTRUCTION",
+  "seed": 20261213,
+  "model": {
+    "dimension": 2,
+    "metric": "ds^2=exp(2 sigma(x))(-dt^2+dx^2)",
+    "sigma": "0.2 cos(x)",
+    "spatial_chart_length": 6.283185307179586,
+    "time_extent": 2
+  },
+  "tests": {
+    "causal_order_conformal_invariance": {
+      "pass": true,
+      "agreement_fraction": 1,
+      "pairs": 5000
+    },
+    "analytic_volume_scale_recovery": {
+      "pass": true,
+      "sigma_rmse": 2.3867055211060558e-17,
+      "grid_points": 10001
+    },
+    "monte_carlo_volume_density_recovery": {
+      "pass": true,
+      "events": 200000,
+      "bins": 32,
+      "sigma_rmse_up_to_global_offset": 0.006023853467792719,
+      "correlation": 0.9991337197126713,
+      "note": "Coordinate-binned event density; not blind causal-order-only reconstruction."
+    },
+    "curvature_formula_finite_difference_check": {
+      "pass": true,
+      "rmse": 4.525007802245464e-9,
+      "correlation": 1
+    },
+    "causal_relation_relabeling_invariance": {
+      "pass": true
+    }
+  },
+  "limitations": [
+    "Synthetic 1+1D conformal model only.",
+    "No blind causal-set embedding or manifold-likeness test.",
+    "No quantum entanglement observables.",
+    "No dynamical law or Einstein-equation derivation.",
+    "Monte Carlo density estimate uses coordinate bins and is not a blind causal-set reconstruction."
+  ],
+  "interpretation": "Mathematical identities and a coordinate-assisted sampling estimator pass. This does not demonstrate that information generates spacetime or gravity."
+}
