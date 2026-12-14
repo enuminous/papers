@@ -1,3 +1,9 @@
+## Causal information geometry — CIG-001
+
+- [CIG-001 paper](CIG-001-Causal-Information-Emergent-Spacetime-2026-12-13.md) — reconstruction theory, limitations, and falsifiable research programme.
+- [Reproducible synthetic pilot](research/cig-001/run_cig001.py) · [Initial machine-readable results](research/cig-001/RESULTS-2026-12-13.json) · [Scheduled GitHub Actions workflow](.github/workflows/cig-001.yml).
+- **Status:** coordinate-assisted 1+1D synthetic pilot passes five checks. Blind causal-set reconstruction, quantum-information extension, and dynamical emergence remain NOT RUN.
+
 ## Causal information geometry — 13 December 2026
 
 - [Causal Information and the Emergence of Spacetime: Reconstruction, Limits, and a Falsifiable Research Programme](CIG-001-Causal-Information-Emergent-Spacetime-2026-12-13.md) — separates established causal-order/volume reconstruction from the unproven dynamical-emergence hypothesis; specifies blind causal-set reconstruction, adversarial controls, evidence status, and CIG-002 obligations. No numerical run or new physical discovery is claimed.
