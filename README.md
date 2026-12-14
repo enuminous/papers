@@ -1,3 +1,8 @@
+## ORION-LCL-004 — Cryptographic provenance and resilience — 14 December 2026
+
+- [Protocol](research/orion-lcl-004/PROTOCOL.md) · [Validation report](research/orion-lcl-004/VALIDATION-REPORT.md) · [Ed25519 benchmark runner](research/orion-lcl-004/run_orion_lcl004.py) · [Regression tests](research/orion-lcl-004/test_orion_lcl004.py) · [Machine-readable results](research/orion-lcl-004/ORION-LCL-004-RESULTS-2026-12-14.json).
+- **Status:** 40 signed records; tamper detection, key rotation/revocation, correction, pinned rollback guard, and local replica recovery demonstrated. Synthetic local filesystem test only; not production distributed security.
+
 ## ORION distributed memory — 14 December 2026
 
 - [ORION-LCL-002 protocol](research/orion-lcl-002/PROTOCOL.md) · [Reproducible runner](research/orion-lcl-002/run_orion_lcl002.py) · [Synthetic results](research/orion-lcl-002/ORION-LCL-002-RESULTS-2026-12-14.json) — four-arm deterministic fixture (240 tasks): internal-only, keyword archive, contextual retrieval, and provenance-aware distributed retrieval. Synthetic design check only; no human-subject or deployed-model performance claim.
