@@ -54,6 +54,10 @@ def run():
         detected=not valid(r,read(a)[0]); mirror_valid=sum(valid(r,x) for x in read(b))
         (a/"topic-000.json").write_bytes((b/"topic-000.json").read_bytes())
         restored=valid(r,read(a)[0])
+        b_records=read(b)
+        export=canon(b_records); imported=json.loads(export)
+        roundtrip=canon(imported)==export
+        hash_match=sorted(digest(canon(x)) for x in b_records)==sorted(digest(canon(x)) for x in imported)
         a.rename(root/"store-A-offline"); recovered=sum(valid(r,x) for x in read(b))
         correction=envelope(r,"issuer-v1","topic-001",2,"corrected-value",supersedes="topic-001@1")
         write(a if a.exists() else root/"store-A-restored",[correction])
@@ -66,8 +70,6 @@ def run():
         tomb=envelope(r,"issuer-v2","topic-002",2,"","REVOKED",supersedes="topic-002@1")
         revoked_not_selected=select(r,[tomb]) is None
         (b).rename(root/"store-B-offline")
-        export=canon(read(root/"store-A-restored"))
-        imported=json.loads(export); roundtrip=canon(imported)==export
         result={
           "fixture":{"records":40,"stores":"two separate local filesystem directories","signature":"Ed25519","hash":"SHA-256"},
           "baseline_signatures":{"valid":baseline,"of":40},
@@ -77,7 +79,7 @@ def run():
           "key_lifecycle":{"rotation_accepted":rotation,"new_key_valid":new_valid,"old_key_rejected_after_revocation":old_rejected,"new_key_survives":new_survives},
           "record_revocation":{"revoked_record_not_selected":revoked_not_selected},
           "outage":{"records_recovered_from_store_B":recovered,"of":40,"total_outage_readable_records":len(read(root/"no-stores"))},
-          "export_import":{"canonical_roundtrip":roundtrip,"hashes_match":sorted(digest(canon(x)) for x in imported)==sorted(digest(canon(x)) for x in imported),"records":len(imported)},
+          "export_import":{"canonical_roundtrip":roundtrip,"hashes_match":hash_match,"records":len(imported)},
           "limitations":["Stores are separate directories on one host, not independent machines or administrators.","Keyring and revocation state are in-process; no HSM or transparency log.","Rollback protection requires an externally pinned minimum version.","No network partition, concurrent writer, distributed consensus, production load, privacy or human-subject test.","A signature proves possession of a key and message integrity, not truth or authority."]
         }
         return result
