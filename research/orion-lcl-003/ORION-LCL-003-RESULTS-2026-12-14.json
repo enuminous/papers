@@ -1,0 +1,21 @@
+{
+  "experiment":"ORION-LCL-003",
+  "date":"2026-12-14",
+  "design":{"topics":48,"records":192,"queries":48,"systems":["BM25-style lexical retrieval","metadata contextual ranking","provenance-gated lexical retrieval"],"synthetic_only":true},
+  "results":{
+    "baseline":{
+      "keyword":{"accuracy_pct":100.0,"coverage_pct":100.0,"unsupported_pct":0.0},
+      "contextual":{"accuracy_pct":100.0,"coverage_pct":100.0,"unsupported_pct":0.0},
+      "provenance":{"accuracy_pct":100.0,"coverage_pct":100.0,"unsupported_pct":0.0}
+    },
+    "keyword_stuffing":{"keyword_correct":0,"provenance_correct":48,"of":48},
+    "revocation":{"revoked_records_selected":0,"no_verified_answer":48},
+    "correction":{"corrected_selected":48,"of":48},
+    "forgery_and_authority_escalation":{"forged_rejected":48,"of":48},
+    "contradictions":{"unresolved_preserved":48,"unresolved_promoted":0},
+    "replica_integrity":{"corruptions_injected":12,"mismatches_detected":12,"correct_after_mirror_recovery":48,"primary_outage_recovered":48,"total_outage_answers":0},
+    "export_import":{"canonical_roundtrip":true,"record_hashes_preserved":192,"of":192}
+  },
+  "automated_tests":{"passed":13,"failed":0},
+  "limitations":["Templated synthetic corpus and queries.","Metadata gate is not signed identity or cryptographic author authentication.","Mirror is an in-memory second copy, not independently administered storage.","Contextual ranker is deterministic metadata ranking, not an LLM reranker.","No production latency, scale, privacy, human workload, long-term retention, or deployed-model evaluation."]
+}
