@@ -1,3 +1,7 @@
+## ORION pre-alpha — 14 December 2026
+
+- [ORION: A World Taking Shape — Inside the Game's Pre-Alpha](ORION-A-World-Taking-Shape-Pre-Alpha-2026-12-14.md) — overview of the introductory sandbox, separate local platform preview, shared engine, implemented systems, testing, authorship and current limitations. Explicitly distinguishes pre-alpha software from a production MMO or completed ORION world.
+
 ## The Third Mind — 14 December 2026
 
 - [The Third Mind: Relational Intelligence, Human–AI Co-Adaptation, and the Measurement Problem](The-Third-Mind-Relational-Intelligence-Human-AI-Co-Adaptation-2026-12-14.md) — develops human–AI interaction as a candidate unit of analysis; distinguishes biological neuroplasticity, AI context adaptation, and coupled cognitive dynamics; proposes falsifiable hypotheses, controlled experiments, EFMW/ORION/SAM integration, and governance requirements. The 2025 visualization is treated as a conceptual artifact, not physiological evidence.
