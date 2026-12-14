@@ -1,0 +1,58 @@
+{
+  "quorum": {
+    "three_of_four": true,
+    "two_of_four_rejected": true
+  },
+  "single_authority_forgery_rejected": true,
+  "log": {
+    "chain_valid": true,
+    "tamper_rejected": true,
+    "pinned_head_detects_truncation": true
+  },
+  "partition": {
+    "left_2_of_4_rejected": true,
+    "right_2_of_4_rejected": true
+  },
+  "equivocation": {
+    "both_quorums": true,
+    "overlap": [
+      "B",
+      "C"
+    ],
+    "detected": true
+  },
+  "concurrent_writes": {
+    "both_candidates_preserved": true,
+    "automatic_winner": null,
+    "adjudication_required": true
+  },
+  "key_compromise": {
+    "quorum_revocation": true,
+    "old_key_rejected": true
+  },
+  "deletion": {
+    "deleted": 3,
+    "replicas": 3,
+    "tombstones": true
+  },
+  "rollback": {
+    "external_checkpoint_detects_rollback": true,
+    "without_checkpoint_detectable": false
+  },
+  "split_brain": {
+    "both_candidates_preserved": true,
+    "silent_overwrite": false,
+    "adjudication_required": true
+  },
+  "final_log": {
+    "entries": 3,
+    "valid": true
+  },
+  "limitations": [
+    "All authorities and replicas simulated in one process on one machine.",
+    "Quorum arithmetic only; no Raft/PBFT or real network partitions.",
+    "Rollback detection requires an independently held checkpoint.",
+    "Deletion does not test backup erasure, caches, legal retention, or third-party providers.",
+    "Signatures authenticate key possession, not truth or legitimate authority."
+  ]
+}
