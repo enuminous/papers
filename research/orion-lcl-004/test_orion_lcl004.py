@@ -15,5 +15,5 @@ class TestLCL004(unittest.TestCase):
  def test_record_revocation(self): self.assertTrue(self.r["record_revocation"]["revoked_record_not_selected"])
  def test_replica_recovery(self): self.assertEqual(self.r["outage"]["records_recovered_from_store_B"],40)
  def test_total_outage(self): self.assertEqual(self.r["outage"]["total_outage_readable_records"],0)
- def test_export(self): self.assertTrue(self.r["export_import"]["canonical_roundtrip"])
+ def test_export(self): self.assertTrue(self.r["export_import"]["canonical_roundtrip"] and self.r["export_import"]["hashes_match"])
 if __name__=="__main__": unittest.main(verbosity=2)
