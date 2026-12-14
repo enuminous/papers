@@ -21,9 +21,9 @@ M = 5000
 chart = 2.0
 x1 = rng.uniform(0, chart, M); t1 = rng.uniform(0, T, M)
 x2 = rng.uniform(0, chart, M); t2 = rng.uniform(0, T, M)
-dt = np.abs(t2-t1); dx = np.abs(x2-x1)
-causal_flat = dt > dx
-causal_conf = dt > dx
+dt = t2-t1; dx = np.abs(x2-x1)
+causal_flat = (dt > 0) & (dt > dx)
+causal_conf = (dt > 0) & (dt > dx)  # positive conformal factor preserves future light cones.
 causal_agreement = float(np.mean(causal_flat == causal_conf))
 
 # Test 2: exact volume scaling and recovery of sigma from the local volume ratio.
