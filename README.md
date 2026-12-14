@@ -560,3 +560,8 @@ The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates 
 - **[Runner](research/orion-lcl-003/run_orion_lcl003.py)** and **[regression tests](research/orion-lcl-003/test_orion_lcl003.py)** — Standard-library Python implementation and automated tests.
 - **[Results JSON](research/orion-lcl-003/ORION-LCL-003-RESULTS-2026-12-14.json)** — Machine-readable benchmark results.
 
+
+
+## ORION–EFMW research specification — 14 December 2026
+
+- [ORION–EFMW-001: Eight-Point Witness Boundary, Collapse/Breath Regimes, and Information-Preserving Release](research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md) — version 0.1.0; source-attributed to A. Beth Jones / TGS:ATE; separates the geometric hypothesis from the EFMW/SAM epistemic design principle. Proposal only: no geometric construction, Lean proof, or empirical validation claimed.
