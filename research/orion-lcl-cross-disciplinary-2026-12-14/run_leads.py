@@ -108,5 +108,5 @@ def run_all() -> dict[str, Any]:
 
 if __name__ == "__main__":
     p=argparse.ArgumentParser(); p.add_argument("--output",default="ORION-LCL-LEADS-RESULTS.json")
-    args=p.parse_args(); result=run_all(); Path(args.output).write_text(json.dumps(result,indent=2)+"\\n")
+    args=p.parse_args(); result=run_all(); Path(args.output).write_text(json.dumps(result,indent=2)+"\n")
     print(json.dumps(result,indent=2))
