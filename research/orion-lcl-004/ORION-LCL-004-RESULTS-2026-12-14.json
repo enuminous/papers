@@ -1,0 +1,53 @@
+{
+  "fixture": {
+    "records": 40,
+    "stores": "two separate local filesystem directories",
+    "signature": "Ed25519",
+    "hash": "SHA-256"
+  },
+  "baseline_signatures": {
+    "valid": 40,
+    "of": 40
+  },
+  "tamper": {
+    "detected": true,
+    "mirror_valid": 40,
+    "restored": true
+  },
+  "correction": {
+    "new_version_selected": true
+  },
+  "rollback": {
+    "rejected_with_pinned_minimum_version": true
+  },
+  "key_lifecycle": {
+    "rotation_accepted": true,
+    "new_key_valid": true,
+    "old_key_rejected_after_revocation": true,
+    "new_key_survives": true
+  },
+  "record_revocation": {
+    "revoked_record_not_selected": true
+  },
+  "outage": {
+    "records_recovered_from_store_B": 40,
+    "of": 40,
+    "total_outage_readable_records": 0
+  },
+  "export_import": {
+    "canonical_roundtrip": true,
+    "hashes_match": true,
+    "records": 40
+  },
+  "test_suite": {
+    "passed": 14,
+    "failed": 0
+  },
+  "limitations": [
+    "Two local directories on one host, not independent machines.",
+    "In-process keyring and revocation state; no HSM or transparency log.",
+    "Rollback defense requires an externally pinned minimum version.",
+    "No network partition, concurrent writer, distributed consensus, production load, privacy or human-subject test.",
+    "A signature proves possession of a key and message integrity, not truth or authority."
+  ]
+}
