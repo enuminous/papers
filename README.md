@@ -1,3 +1,7 @@
+## The Third Mind — 14 December 2026
+
+- [The Third Mind: Relational Intelligence, Human–AI Co-Adaptation, and the Measurement Problem](The-Third-Mind-Relational-Intelligence-Human-AI-Co-Adaptation-2026-12-14.md) — develops human–AI interaction as a candidate unit of analysis; distinguishes biological neuroplasticity, AI context adaptation, and coupled cognitive dynamics; proposes falsifiable hypotheses, controlled experiments, EFMW/ORION/SAM integration, and governance requirements. The 2025 visualization is treated as a conceptual artifact, not physiological evidence.
+
 ## ORION-LCL-004 — Cryptographic provenance and resilience — 14 December 2026
 
 - [Protocol](research/orion-lcl-004/PROTOCOL.md) · [Validation report](research/orion-lcl-004/VALIDATION-REPORT.md) · [Ed25519 benchmark runner](research/orion-lcl-004/run_orion_lcl004.py) · [Regression tests](research/orion-lcl-004/test_orion_lcl004.py) · [Machine-readable results](research/orion-lcl-004/ORION-LCL-004-RESULTS-2026-12-14.json).
