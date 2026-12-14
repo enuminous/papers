@@ -1,3 +1,7 @@
+## ORION and distributed knowledge — 14 December 2026
+
+- [The Record Outlives the Carrier: Distributed Memory, Individual Autonomy, and the Maintenance Cost of Knowing](The-Record-Outlives-the-Carrier-Distributed-Memory-ORION-2026-12-14.md) — develops the ORION proposition that collective knowledge can outlast individual carriers through provenance-preserving external memory; distinguishes biological, cognitive, and informational continuity; proposes falsifiable tests and governance requirements. Conceptual essay; ORION-LCL-002 NOT RUN, no claim of biological immortality or consciousness preservation.
+
 ## Causal information geometry — CIG-001
 
 - [CIG-001 paper](CIG-001-Causal-Information-Emergent-Spacetime-2026-12-13.md) — reconstruction theory, limitations, and falsifiable research programme.
