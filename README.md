@@ -538,3 +538,12 @@ The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates 
 
 - **[Finite-Volume SU(2) Defect Analysis: Hessian Sign Audit and Linearized Flow](YM-004-Finite-Volume-SU2-Defect-Hessian-Sign-Audit-2026-12-12.md)** — Finds that Proposition 231's printed second-variation sign conflicts with its own Taylor expansion. The exact one-link SU(2) variation is positive, not negative, for the defined plaquette sum. A periodic 4³ Hessian diagnostic finds a saddle with three positive directions per Lie-algebra component.
 - **[Reproducible NumPy diagnostic](formal/YM004_SU2_CentralDefectHessian.py)** — Builds the finite-volume curl matrix and Hessian.
+
+
+### ORION-LCL-003 — Retrieval, provenance, and resilience
+
+- **[Protocol](research/orion-lcl-003/PROTOCOL.md)** — Frozen synthetic fixture, retrieval policies, and execution instructions.
+- **[Validation report](research/orion-lcl-003/VALIDATION-REPORT.md)** — Results, failure cases, interpretation limits, and next validation requirements.
+- **[Runner](research/orion-lcl-003/run_orion_lcl003.py)** and **[regression tests](research/orion-lcl-003/test_orion_lcl003.py)** — Standard-library Python implementation and automated tests.
+- **[Results JSON](research/orion-lcl-003/ORION-LCL-003-RESULTS-2026-12-14.json)** — Machine-readable benchmark results.
+
