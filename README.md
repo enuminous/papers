@@ -1,3 +1,7 @@
+## ORION distributed memory — 14 December 2026
+
+- [ORION-LCL-002 protocol](research/orion-lcl-002/PROTOCOL.md) · [Reproducible runner](research/orion-lcl-002/run_orion_lcl002.py) · [Synthetic results](research/orion-lcl-002/ORION-LCL-002-RESULTS-2026-12-14.json) — four-arm deterministic fixture (240 tasks): internal-only, keyword archive, contextual retrieval, and provenance-aware distributed retrieval. Synthetic design check only; no human-subject or deployed-model performance claim.
+
 ## ORION and distributed knowledge — 14 December 2026
 
 - [The Record Outlives the Carrier: Distributed Memory, Individual Autonomy, and the Maintenance Cost of Knowing](The-Record-Outlives-the-Carrier-Distributed-Memory-ORION-2026-12-14.md) — develops the ORION proposition that collective knowledge can outlast individual carriers through provenance-preserving external memory; distinguishes biological, cognitive, and informational continuity; proposes falsifiable tests and governance requirements. Conceptual essay; ORION-LCL-002 NOT RUN, no claim of biological immortality or consciousness preservation.
