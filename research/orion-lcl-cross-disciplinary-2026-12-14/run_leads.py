@@ -45,8 +45,8 @@ def landauer_accounting(bits_erased: float, temperature_K: float, measured_energ
     return result
 
 
-def phase_field_kz(quench_times=(20, 40, 80), seed=20261214, n=32, steps_per_quench=120,
-                   dt=0.025, noise=0.22) -> dict[str, Any]:
+def phase_field_kz(quench_times=(2, 4, 8), seed=20261214, n=32, steps_per_quench=120,
+                   dt=0.02, noise=0.5) -> dict[str, Any]:
     """2D complex Ginzburg-Landau toy quench; count plaquette winding defects.
 
     This is a qualitative numerical analogue. It is not a liquid-crystal model,
