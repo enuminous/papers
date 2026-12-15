@@ -194,6 +194,8 @@ Its principal risk is that exact mathematical identifiability could be mistaken 
 
 ## 9. Source and provenance
 
+**Origin attribution:** The submitted paper was created by REE, whose X account is [@REE49350088](https://x.com/REE49350088). Monolithic LLC / EFMW's role here is the subsequent Zoo desk audit and publication of this audit record; this does not imply authorship of REE's underlying paper or endorsement by REE.
+
 Primary submitted source: `OBSERVATORY_STATIONARY_SCALAR_PAIR_B-TIER.txt`, revision 1, dated 15 December 2026. Its provenance section identifies the C1 model source, prior Unity source-screen and Phase 5 report, U1–U3 requirements, and Continuum Bridge evidence framework. The submission describes itself as a proposed AI-assisted mathematical contribution, claims no upstream endorsement, and records no independent reviewer.
 
 Relevant source records:
