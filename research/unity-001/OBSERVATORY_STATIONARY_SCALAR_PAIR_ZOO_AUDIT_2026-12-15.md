@@ -208,3 +208,14 @@ Relevant source records:
 **Audit authorship:** Monolithic LLC / EFMW research-assistance record.  
 **Review status:** AI-assisted desk audit; independent reviewer unassigned.  
 **No source-corpus redistribution is implied.**
+
+
+## Revision 2 intake note — 15 December 2026
+
+The repository now contains the submitted **revision 2** source at [OBSERVATORY_STATIONARY_SCALAR_PAIR_B-TIER-REVISION-2-2026-12-15.md](OBSERVATORY_STATIONARY_SCALAR_PAIR_B-TIER-REVISION-2-2026-12-15.md). This is an intake and status addendum, not a second Zoo audit. The review matrix and judgments above apply to revision 1 only.
+
+Revision 2 adds BX12–BX16 in sections 16–20. Its principal new claims are: (i) interacting-branch sign and mediator bounds; (ii) exclusion of the explicitly stated parameter region in equation (15), addressing the obstruction alternative of WX01 only in that region; (iii) a seven-scalar-reading local inverse result near a full-rank reference; (iv) a generic fourteen-radius separation/injective-derivative result on the stated local family; and (v) a nonuniform sensitivity bound showing that full rank does not imply uniform stable recovery of the coupling in the small-signal family.
+
+**Review status:** all BX12–BX16 are assertions/derivations in the submitted paper and remain independently unchecked. No new Lean formalization, proof build, CI execution, numerical shooting, empirical data, or external referee review is supplied. The paper itself states that it has not constructed an isolated interacting solution outside the excluded region. WX02 and WX03 remain open; WX03 still depends on an isolated profile. The revision's seven- and fourteen-reading results concern calibrated local metric-value maps, not the original eight-acceleration experiment. The original revision-1 audit dispositions are not carried forward as validation of the new sections.
+
+**Disposition of this intake:** preserve revision 1 and its historical audit; index revision 2 as a distinct research amendment; advance BX12–BX16 to independent mathematical review without upgrading the physical status. Physical status remains **UNRESOLVED**.
