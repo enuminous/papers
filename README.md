@@ -573,3 +573,8 @@ The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates 
 ## ORION–EFMW research specification — 14 December 2026
 
 - [ORION–EFMW-001: Eight-Point Witness Boundary, Collapse/Breath Regimes, and Information-Preserving Release](research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md) — version 0.1.0; source-attributed to A. Beth Jones / TGS:ATE; separates the geometric hypothesis from the EFMW/SAM epistemic design principle. Proposal only: no geometric construction, Lean proof, or empirical validation claimed.
+
+
+## UNITY-001 — stationary scalar pair (revision 2)
+
+- **[OBSERVATORY_STATIONARY_SCALAR_PAIR — Revision 2](research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_B-TIER-REVISION-2-2026-12-15.md)** — 15 December 2026. Research amendment to the C1 stationary-stress analysis. Adds BX12–BX16: interacting-branch pressure/mediator bounds, a parameter-exclusion region for WX01, seven-value local metric recovery, a generic fourteen-radius separation result, and a nonuniform noise-sensitivity bound. The original Zoo desk audit applies to revision 1 only; revision 2 sections 15–20 have not received independent mathematical review. **B-Tier derivations; physical status UNRESOLVED; WX02 and WX03 remain open, and positive isolated-solution existence outside the excluded region is not established.**
