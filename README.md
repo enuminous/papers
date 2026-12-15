@@ -1,3 +1,7 @@
+## External submission audit — 15 December 2026
+
+- [OBSERVATORY_STATIONARY_SCALAR_PAIR Zoo audit](research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_ZOO_AUDIT_2026-12-15.md) — Monolithic Zoo desk review of a paper created by REE ([X: @REE49350088](https://x.com/REE49350088)). The audit is Monolithic's work; the underlying paper is externally authored. Disposition: AMBER; physical status UNRESOLVED. No Lean execution, independent referee report, or empirical validation is claimed.
+
 ## ORION pre-alpha — 14 December 2026
 
 - [ORION: A World Taking Shape — Inside the Game's Pre-Alpha](ORION-A-World-Taking-Shape-Pre-Alpha-2026-12-14.md) — overview of the introductory sandbox, separate local platform preview, shared engine, implemented systems, testing, authorship and current limitations. Explicitly distinguishes pre-alpha software from a production MMO or completed ORION world.
