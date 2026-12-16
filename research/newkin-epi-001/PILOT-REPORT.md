@@ -31,3 +31,8 @@ A passing validator establishes only that the implemented software rules behave 
 - Run a blind, preregistered comparison of single-model, independent multi-model, and adversarial-review conditions on a labeled benchmark.
 - Measure accuracy, calibration, false convergence, evidence delta, review cost, and reproducibility.
 - Only then consider live model integrations and scaled ECHOSpiral orchestration.
+
+
+## CI execution
+
+The repository workflow runs the unit suite and validates the sample ledger on changes to this pilot directory. A green workflow is a software-regression result only, not an independent epistemic validation.
