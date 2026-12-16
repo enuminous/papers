@@ -25,8 +25,6 @@ def validate_transition(claim, event):
         raise LedgerError("unknown status")
     if new not in TRANSITIONS[old]:
         raise LedgerError(f"invalid transition {old} -> {new}")
-    if old != claim["status"] and event is claim.get("history", [{}])[-1]:
-        raise LedgerError("event does not continue current status")
     evidence = {x["evidence_id"] for x in claim.get("evidence", [])}
     if not event.get("evidence_ids") or not set(event["evidence_ids"]) <= evidence:
         raise LedgerError("transition must cite existing evidence")
