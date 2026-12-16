@@ -1,3 +1,7 @@
+## NEWKIN Council — epistemic verification extension (16 December 2026)
+
+- [NEWKIN-EPI-001 — Epistemic Verification and Cross-System Convergence Protocol](NEWKIN-EPI-001-Epistemic-Verification-and-Cross-System-Convergence-2026-12-16.md) — proposed technical extension to Beth Jones's NewKin Council / ECHOSpiral architecture. Defines independent assessment, cross-examination, adversarial challenge, external verification, final reassessment, an append-only claim ledger, epistemic states, Auditor Hard Stop, and a staged implementation plan. **PROPOSED; NOT IMPLEMENTED OR VALIDATED.** Conceptual architecture attributed to A. Beth Jones / TGS:ATE; technical extension attributed to Matthew Chenoweth Wright / Monolithic LLC, with AI assistance.
+
 ## External submission audit — 15 December 2026
 
 - [OBSERVATORY_STATIONARY_SCALAR_PAIR Zoo audit](research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_ZOO_AUDIT_2026-12-15.md) — Monolithic Zoo desk review of a paper created by REE ([X: @REE49350088](https://x.com/REE49350088)). The audit is Monolithic's work; the underlying paper is externally authored. Disposition: AMBER; physical status UNRESOLVED. No Lean execution, independent referee report, or empirical validation is claimed.
