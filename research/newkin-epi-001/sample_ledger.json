@@ -1,0 +1,78 @@
+{
+  "schema_version": "0.1.0",
+  "claims": [
+    {
+      "claim_id": "NKEPI-PILOT-001",
+      "claim": "The sample validator rejects a VERIFIED transition when no verification artifact is supplied.",
+      "claim_type": "software",
+      "scope": "This statement concerns the deterministic validator in this repository and its unit tests only.",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "evidence_id": "EV-TEST-001",
+          "description": "Unit test demonstrates rejection of VERIFIED promotion without verification artifact.",
+          "source_kind": "test",
+          "locator": "tests/test_validate_ledger.py::test_verified_requires_artifact"
+        },
+        {
+          "evidence_id": "EV-SOURCE-001",
+          "description": "Validator implementation checks for a verification artifact on VERIFIED transitions.",
+          "source_kind": "source",
+          "locator": "validate_ledger.py"
+        }
+      ],
+      "assessments": [
+        {
+          "reviewer_id": "REVIEWER-LOCAL-TEST",
+          "role": "automated test suite",
+          "provider": "Python unittest",
+          "version": "stdlib",
+          "saw_other_assessments": false,
+          "source_overlap": [
+            "repository source"
+          ],
+          "disposition": "SUPPORTED",
+          "reason": "Deterministic regression test exercises the gate."
+        }
+      ],
+      "history": [
+        {
+          "event_id": "EVT-001",
+          "from_status": "ASSERTED",
+          "to_status": "SUPPORTED",
+          "reason": "Implementation and regression test added.",
+          "evidence_ids": [
+            "EV-SOURCE-001",
+            "EV-TEST-001"
+          ],
+          "verification_artifact_ids": [],
+          "timestamp": "2026-12-16",
+          "actor": "pilot author"
+        },
+        {
+          "event_id": "EVT-002",
+          "from_status": "SUPPORTED",
+          "to_status": "VERIFIED",
+          "reason": "Repository unit test passes for the validator behavior in the declared scope.",
+          "evidence_ids": [
+            "EV-TEST-001"
+          ],
+          "verification_artifact_ids": [
+            "VA-TEST-001"
+          ],
+          "timestamp": "2026-12-16",
+          "actor": "pilot author"
+        }
+      ],
+      "verification_artifacts": [
+        {
+          "artifact_id": "VA-TEST-001",
+          "method": "python -m unittest discover -s tests -v",
+          "outcome": "PASS",
+          "scope": "Validator behavior under included deterministic tests; not external replication.",
+          "locator": "PILOT-REPORT.md"
+        }
+      ]
+    }
+  ]
+}
