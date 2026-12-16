@@ -1,3 +1,7 @@
+## NEWKIN-EPI-001 pilot — 16 December 2026
+
+- [Pilot overview](research/newkin-epi-001/README.md) · [Protocol](research/newkin-epi-001/PROTOCOL.md) · [Ledger schema](research/newkin-epi-001/SCHEMA.md) · [Sample ledger](research/newkin-epi-001/examples/sample_ledger.json) · [Validator](research/newkin-epi-001/validate_ledger.py) · [Tests](research/newkin-epi-001/tests/test_validate_ledger.py) · [Pilot report](research/newkin-epi-001/PILOT-REPORT.md) · [CI workflow](.github/workflows/newkin-epi-001.yml). **Initial software pilot; no live model integrations or empirical epistemic-effectiveness claim.**
+
 ## NEWKIN Council — epistemic verification extension (16 December 2026)
 
 - [NEWKIN-EPI-001 — Epistemic Verification and Cross-System Convergence Protocol](NEWKIN-EPI-001-Epistemic-Verification-and-Cross-System-Convergence-2026-12-16.md) — proposed technical extension to Beth Jones's NewKin Council / ECHOSpiral architecture. Defines independent assessment, cross-examination, adversarial challenge, external verification, final reassessment, an append-only claim ledger, epistemic states, Auditor Hard Stop, and a staged implementation plan. **PROPOSED; NOT IMPLEMENTED OR VALIDATED.** Conceptual architecture attributed to A. Beth Jones / TGS:ATE; technical extension attributed to Matthew Chenoweth Wright / Monolithic LLC, with AI assistance.
