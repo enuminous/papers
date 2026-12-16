@@ -1,0 +1,23 @@
+name: NEWKIN-EPI-001 pilot tests
+on:
+  push:
+    paths:
+      - "research/newkin-epi-001/**"
+      - ".github/workflows/newkin-epi-001.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate-ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run ledger tests
+        working-directory: research/newkin-epi-001
+        run: python -m unittest discover -s tests -v
+      - name: Validate sample ledger
+        working-directory: research/newkin-epi-001
+        run: python validate_ledger.py examples/sample_ledger.json
