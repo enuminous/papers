@@ -1,0 +1,35 @@
+name: VOYNICH-001 corpus baseline
+
+on:
+  pull_request:
+    paths:
+      - "research/voynich-001/**"
+      - ".github/workflows/voynich-001.yml"
+  push:
+    branches:
+      - "research/voynich-001-falsification"
+    paths:
+      - "research/voynich-001/**"
+      - ".github/workflows/voynich-001.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Unit tests
+        run: python -m unittest discover -s research/voynich-001 -p 'test_*.py' -v
+      - name: Fetch and characterize public corpus
+        run: python research/voynich-001/voynich001.py --output VOYNICH-001-baseline.json
+      - name: Upload baseline
+        uses: actions/upload-artifact@v4
+        with:
+          name: voynich-001-baseline
+          path: VOYNICH-001-baseline.json
+          if-no-files-found: error
