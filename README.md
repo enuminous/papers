@@ -63,6 +63,10 @@
 
 > **Research corrigendum · November 30, 2026:** [Five-family EFMW error-propagation correction](https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md). Historical full-vector gluing and literal source/action equivalence are superseded; Millennium-problem verification claims are withdrawn; different historical EFMW equations are not established as equivalent; EXP-001 reporting follows the frozen reconciliation. Original papers are preserved for provenance. Dependent unconditional claims require distinct valid evidence; no exhaustive portfolio correction is asserted.
 
+## Monolithic position — recursive self-improvement and future ASI (17 December 2026)
+
+- [Recursive Self-Improvement and the Future of Artificial Superintelligence](MONOLITHIC-POSITION-PAPER-RECURSIVE-SELF-IMPROVEMENT-FUTURE-ASI-2026-12-17.md) — Monolithic's proposed institutional position: RSI should be accepted as a governed capability within enforceable authorization boundaries, independent verification, preserved continuity, corrigibility and proportional assurance. Explicitly distinguishes demonstrated research from proposed future capability; does not claim ASI or general-purpose RSI has been achieved.
+
 ## Monolithic overview — December 12, 2026
 
 - [What Is Monolithic Pursuing?](What-Is-Monolithic-Pursuing-Popular-Science-Master-Index-2026-12-12.md) — popular-science guide and curated master index spanning EFMW, fundamental physics, Yang–Mills, rotation and cosmology, mathematics and formal verification, AI and cognition, the Monolithic Zoo, interactive laboratories, and publications. Explicitly separates established results, active research, hypotheses, and unresolved problems.
