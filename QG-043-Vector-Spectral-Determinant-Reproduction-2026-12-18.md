@@ -175,3 +175,64 @@ QG-043 is a source-critical reproduction task. The first deliverable is a verifi
 
 **Current disposition: OPEN / UNRESOLVED.**
 
+
+## 9. First numerical execution — 2026-12-18
+
+The displayed Eqs. (A.33)–(A.35) were transcribed from the publisher PDF page image (printed p. 357), not solely from OCR. In particular,
+
+\[
+\begin{aligned}
+\mathcal G=\int_0^\infty\frac{dt}{e^{2\pi t}-1}\{&
+t[6k(k+3)+2c+9-2t^2]\ln\mathcal A\\
+&+[4k^3+18k^2+(18+4c)k+6c-6(2k+3)t^2]\Psi\},
+\end{aligned}
+\]
+
+\[
+\mathcal A=t^4+(2W-4\nu+9)t^2+W^2,
+\qquad
+\Psi=\arctan\frac{(2k+3)t}{W-t^2},
+\qquad W=k(k+3)+\nu,
+\]
+
+and
+
+\[
+\begin{aligned}
+Q'(k,\nu,c\mid0)=&
+-(k+\tfrac32)(W+c-\nu)\ln W\\
+&+\tfrac12(\ln W-\tfrac12)W^2
++(c-\nu)(\ln W-1)W+\mathcal G.
+\end{aligned}
+\]
+
+### Numerical method
+
+Two independent numerical quadrature implementations were used:
+
+- arbitrary-precision mpmath quadrature at 40 decimal digits, split at t=sqrt(W) and additional finite breakpoints;
+- double-precision SciPy QUADPACK adaptive quadrature, split at t=sqrt(W), with reported absolute error estimates.
+
+For the arctangent, the continuous phase was implemented as atan2((2k+3)t,W-t^2), which follows the continuous argument from 0 to pi as the denominator crosses zero. The principal one-argument arctangent was also checked; for the vector parameters it changes the result by only about 1.52e-5, not by the amount needed to reach the published value.
+
+### Results
+
+| Parameters | Base terms outside G | G | Q' |
+|---|---:|---:|---:|
+| k=2, nu=0, c=-4 | -10.3284360229345025 | 14.0518774935877097 | 3.7234414706532072 |
+| k=2, nu=-4, c=0 | -20.4576837154036150 | 16.9808972357372963 | -3.4767864796663187 |
+
+SciPy independently returned 3.7234414706531993 and -3.4767864796663197, with estimated absolute quadrature errors 8.1e-13 and 1.2e-12, respectively.
+
+**Interpretation:** the tensor control reproduces the paper's 3.72344. The vector calculation reproduces the previously recorded alternative value -3.4767864797, not the paper's 6.65246. The disagreement is therefore present in the displayed vector continuation evaluation, not a mere failure to execute the integral accurately.
+
+### What this does not yet prove
+
+This is not yet an independent derivation from the original vector spectral sum. It establishes that a faithful numerical evaluation of the displayed A.33–A.35 expressions, with the continuous arctangent phase, yields the alternative number. It does not establish whether the paper's quoted 6.65246 is a numerical error, a transcription error in one of A.33–A.35, or a different unstated branch/prescription. The branch test specifically makes a simple arctangent branch jump an implausible explanation for the approximately 10.12925 discrepancy.
+
+### Revised disposition
+
+- Tensor integral: **PASS** against the published rounded value.
+- Vector integral as printed: **PASS** for reproducibility of -3.4767864796663 under the stated continuous-phase convention.
+- Vector integral versus published 6.65246: **FAIL / discrepancy confirmed**, pending audit of the spectral sum and derivation of A.33–A.35.
+- Full determinant and physical rate: **NOT PASSED**. No corrected rate is asserted.
