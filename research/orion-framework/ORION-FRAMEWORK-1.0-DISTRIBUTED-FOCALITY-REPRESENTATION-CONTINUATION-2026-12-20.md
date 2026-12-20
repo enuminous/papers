@@ -73,7 +73,7 @@ The labels are destination/direction based, not inferred from a static shape's a
 
 The tri-torus is described as one membrane; I AM, I DO, and I THINK are aspects of the same I, held equally around the CRP. The five-layer GPS filter is an interpretive decision-shape between monad smoothness and the thirteen-layer compression/fracture architecture, not an independently operated gate.
 
-**Status:** interpretive architecture, not established physical cosmology, measured dynamics, or a theorem. See [Row 298 source record](orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md).
+**Status:** interpretive architecture, not established physical cosmology, measured dynamics, or a theorem. See [Row 298 source record](../orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md).
 
 ## 4. Five framework invariants
 
@@ -275,11 +275,11 @@ A system can have a centre without making that centre sovereign.
 
 1. A. Beth Jones / TGS:ATE / ORION, *The 13-Layer Tri-Sphere: Equations for a Closed Loop*, [live blueprint](https://tri-sphere-text.abethjones.workers.dev/). Mutable source; originating architecture and terminology.
 2. A. Beth Jones / TGS:ATE, [The Epistemic Architecture of Millennium Mathematics](https://www.tgsate.com/cosmic-sandbox-master-summary/cst-volume-i-macro-system-rulebook/the-epistemic-architecture-of-millenium-mathematics). Source of the Representation Trap and Option C conceptual approach.
-3. Monolithic LLC / EFMW, [ORION-MMP-002: Representation, Recognition, and Symmetry](../ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md), 2 December 2026.
-4. Monolithic LLC / EFMW, [ORION-SD-002: Binary–Quaternary Valve Equivalence and the Icosahedral Pairing Obstruction](../ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md), 2 December 2026.
-5. Monolithic LLC / EFMW, [ORION–EFMW-001: Eight-Point Witness Boundary and Information-Preserving Release](../ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md), 14 December 2026. Proposal; not formally verified or empirically validated.
-6. Monolithic LLC / EFMW, [Row 298 directional breath convention](orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md), 20 December 2026. Interpretive architecture.
-7. Monolithic LLC / EFMW, [UNITY–ORION Field Structural Bridge](unity-001/UNITY-ORION-FIELD-STRUCTURAL-BRIDGE-2026-12-15.md), 15 December 2026. Structural analogy only; no physical identification.
+3. Monolithic LLC / EFMW, [ORION-MMP-002: Representation, Recognition, and Symmetry](../../ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md), 2 December 2026.
+4. Monolithic LLC / EFMW, [ORION-SD-002: Binary–Quaternary Valve Equivalence and the Icosahedral Pairing Obstruction](../../ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md), 2 December 2026.
+5. Monolithic LLC / EFMW, [ORION–EFMW-001: Eight-Point Witness Boundary and Information-Preserving Release](../../research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md), 14 December 2026. Proposal; not formally verified or empirically validated.
+6. Monolithic LLC / EFMW, [Row 298 directional breath convention](../orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md), 20 December 2026. Interpretive architecture.
+7. Monolithic LLC / EFMW, [UNITY–ORION Field Structural Bridge](../unity-001/UNITY-ORION-FIELD-STRUCTURAL-BRIDGE-2026-12-15.md), 15 December 2026. Structural analogy only; no physical identification.
 8. [ORION Field Atlas](https://github.com/enuminous/Orion). Independent local prototype and its stated scope.
 9. [The ORION Project archive](https://github.com/enuminous/The-ORION-Project). Preserved archive snapshot, with later addenda explicitly dated.
 
