@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-MMP-002, Theorem 2: the fixed-axis/five-cycle obstruction.
+Abstract unique-fixed-point obstruction (a preliminary lemma toward MMP-002, Theorem 2).
 
 The theorem below isolates the exact group-action core. It assumes the
 fivefold rotation has exactly one fixed axis; the concrete icosahedral
@@ -11,7 +11,7 @@ remain a separate geometric encoding obligation.
 
 namespace ORION
 
-theorem no_equivariant_fixed_point_free_involution
+theorem no_equivariant_fixed_point_free_map_of_unique_fixed_point
     (r m : Fin 6 → Fin 6)
     (hr0 : r 0 = 0)
     (hr_fixed : ∀ a : Fin 6, r a = a → a = 0)
