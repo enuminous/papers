@@ -322,7 +322,7 @@ theorem finite_block_psd_iff_fine_and_residual_psd
         2 * finiteMatrixCross B x y +
         finiteMatrixCoarseQuadratic C y) ↔
     (∀ z : Fin n → ℝ, 0 ≤ finiteMatrixQuadratic A z) ∧
-    (∀ y : Fin m, 0 ≤ finiteResidualQuadratic R y) := by
+    (∀ y : Fin m → ℝ, 0 ≤ finiteResidualQuadratic R y) := by
   constructor
   · intro h
     constructor
