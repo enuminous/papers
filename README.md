@@ -1,3 +1,8 @@
+## Toy 289-B — Homological persistence under assimilation (20 December 2026)
+
+- [Toy 289-B paper](TOY-289-B-Homological-Persistence-Under-Assimilation-2026-12-20.md) — formalizes the string–knot–bead–bubble architecture as a substrate cycle plus local state labels; proves conditional homology persistence under boundary-equivalent assimilation; distinguishes total from individual-loop persistence, topology from energy and stability, and records the quadratic toy energy lower bound. Conceptual architecture attributed to A. Beth Jones / TGS:ATE; mathematical formalization by Matthew Chenoweth Wright. **Toy mathematical model; physical interpretation unresolved; no Yang–Mills or mass-gap claim.**
+- [Executable bookkeeping companion](research/toy-289-b/toy289b_bookkeeping.py) — specification-level Python checks for state relabelling, total winding bookkeeping, opposite-winding cancellation, and the stated energy bound. Not a geometric or physical simulation; CI not claimed.
+
 ## Yang–Mills YM-GAP-001 — uniform physical spectral-gap criterion (19 December 2026)
 
 - [YM-GAP-001 research paper](YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md) — states the full-sector transfer-operator target in physical units, its continuum/reconstruction hypotheses, the coarse-field obstruction, and acceptance criteria. **The required four-dimensional Wilson-measure estimate is NOT PROVED; no Clay solution is claimed.**
