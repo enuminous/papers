@@ -1,0 +1,21 @@
+name: ORION Lean formalization
+
+on:
+  push:
+    paths:
+      - "formalization/orion-lean/**"
+      - ".github/workflows/orion-lean.yml"
+  pull_request:
+    paths:
+      - "formalization/orion-lean/**"
+      - ".github/workflows/orion-lean.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: true
+          test: false
