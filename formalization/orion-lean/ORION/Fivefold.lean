@@ -3,10 +3,10 @@ import Mathlib
 /-!
 Abstract unique-fixed-point obstruction (a preliminary lemma toward MMP-002, Theorem 2).
 
-The theorem below isolates the exact group-action core. It assumes the
-fivefold rotation has exactly one fixed axis; the concrete icosahedral
-permutation representation and proof that its fixed-point set is {0}
-remain a separate geometric encoding obligation.
+The theorem below isolates a general fixed-point argument. Its only
+symmetry-specific premise is that the distinguished map r has exactly one
+fixed point, 0. No order-five relation, five-cycle, or icosahedral action
+is encoded here; those remain separate formalization obligations.
 -/
 
 namespace ORION
