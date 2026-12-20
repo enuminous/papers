@@ -18,6 +18,8 @@ jobs:
         working-directory: formalization/orion-lean
     steps:
       - uses: actions/checkout@v4
+      - name: Resolve pinned Lake dependencies
+        run: lake update
       - uses: leanprover/lean-action@v1
         with:
           lake-package-directory: formalization/orion-lean
