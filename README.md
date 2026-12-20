@@ -614,5 +614,9 @@ The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates 
 - **[UNITY–ORION Field Structural Bridge](research/unity-001/UNITY-ORION-FIELD-STRUCTURAL-BRIDGE-2026-12-15.md)** — 15 December 2026. Relates the UNITY-001 rotating scalar-pair programme and WX01 exploratory run to ORION/TGS:ATE's geometric and informational architecture. Frames the relationship as structural analogy and proposed formal interfaces only; no identification of the C1 scalars with the ORION Field or physical validation is claimed.
 
 
+## ORION Framework 1.0 — closure specification (20 December 2026)
+
+- [ORION Framework 1.0: Distributed Focality, Representation, and Information-Preserving Continuation](research/orion-framework/ORION-FRAMEWORK-1.0-DISTRIBUTED-FOCALITY-REPRESENTATION-CONTINUATION-2026-12-20.md) — canonical framework specification. Consolidates source-attributed architecture, five design invariants, bounded MMP-002 analytical results, SD-002 finite computational results, Row 298 convention, evidence/status ledger, implementation contract, and open research frontier. **Framework closed as a defined specification; physical and geometric hypotheses remain open.**
+
 ## ORION / TriSphere — Row 298 interpretive clarification (20 December 2026)
 - [Directional breath convention](research/orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md) — shell-ward movement is inhale; CRP-ward return is exhale. Records the tri-torus / same-I / GPS interpretation as attributed interpretive architecture, not a physical law or theorem. Toy 289-B's conditional QED remains independent of this interpretation.
