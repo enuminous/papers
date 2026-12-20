@@ -429,3 +429,10 @@ The string–knot–bead–bubble architecture, assimilation question, and Time�
 
 ---
 **End of paper.**
+
+
+## 14. Row 298 interpretive clarification — directional breath convention
+
+A later source clarification by A. Beth Jones / TGS:ATE names the flow by destination: shell-ward movement from the CRP toward Layer 12 is **inhale**, and CRP-ward return through the lattice toward Layer 0 is **exhale**. The tri-torus is described as one membrane structure, not three separate tori assigned individually to I AM, I DO, and I THINK; those are interpreted as aspects of the same I, held equally around the CRP. The five-layer GPS filter is an interpretive decision-shape between monad smoothness and the thirteen-layer compression/fracture architecture.
+
+These statements are recorded as **Interpretive architecture**, not as consequences of Proposition 1, not as additional mathematical assumptions in its proof, and not as established physical cosmology. Shape-state labels remain distinct from directional movement labels. The Row 298 correction changes no theorem, energy estimate, physical claim, or Yang–Mills status in this paper. See the repository's [Row 298 record](research/orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md).
