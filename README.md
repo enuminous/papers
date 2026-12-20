@@ -612,3 +612,7 @@ The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates 
 - **[WX01 Exploratory Numerical Run](research/unity-001/WX01-EXPLORATORY-NUMERICAL-RUN-2026-12-15.md)** — 15 December 2026. First-pass outward integration of the revision-2 radial equations for selected regular-center seeds. Tested trajectories encountered (f\to0) and mediator growth before reaching an asymptotic tail. **INCONCLUSIVE; no D3 solution found, no stronger obstruction proved, and WX01 remains open.**
 
 - **[UNITY–ORION Field Structural Bridge](research/unity-001/UNITY-ORION-FIELD-STRUCTURAL-BRIDGE-2026-12-15.md)** — 15 December 2026. Relates the UNITY-001 rotating scalar-pair programme and WX01 exploratory run to ORION/TGS:ATE's geometric and informational architecture. Frames the relationship as structural analogy and proposed formal interfaces only; no identification of the C1 scalars with the ORION Field or physical validation is claimed.
+
+
+## ORION / TriSphere — Row 298 interpretive clarification (20 December 2026)
+- [Directional breath convention](research/orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md) — shell-ward movement is inhale; CRP-ward return is exhale. Records the tri-torus / same-I / GPS interpretation as attributed interpretive architecture, not a physical law or theorem. Toy 289-B's conditional QED remains independent of this interpretation.
