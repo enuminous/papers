@@ -1,3 +1,9 @@
+## Yang–Mills YM-GAP-001 — uniform physical spectral-gap criterion (19 December 2026)
+
+- [YM-GAP-001 research paper](YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md) — states the full-sector transfer-operator target in physical units, its continuum/reconstruction hypotheses, the coarse-field obstruction, and acceptance criteria. **The required four-dimensional Wilson-measure estimate is NOT PROVED; no Clay solution is claimed.**
+- [Execution and evidence protocol](research/ym-gap-001/PROTOCOL.md) · [Exact diagnostics](research/ym-gap-001/diagnostics.py) · [Tests](research/ym-gap-001/tests/test_diagnostics.py) · [Lean diagnostic model](formal/YMGAP001_UniformGapDiagnostics.lean).
+- **Execution:** 4/4 Python tests PASS; exact Gaussian Schur complement is zero despite unit fine-fibre precision; positive cutoff gaps are shown not to imply a uniform positive lower bound. These are elementary logical diagnostics only. Lean compilation NOT RUN; Yang–Mills estimate NOT PROVED; continuum reconstruction NOT PROVED.
+
 ## NEWKIN-EPI-001 pilot — 16 December 2026
 
 - [Pilot overview](research/newkin-epi-001/README.md) · [Protocol](research/newkin-epi-001/PROTOCOL.md) · [Ledger schema](research/newkin-epi-001/SCHEMA.md) · [Sample ledger](research/newkin-epi-001/examples/sample_ledger.json) · [Validator](research/newkin-epi-001/validate_ledger.py) · [Tests](research/newkin-epi-001/tests/test_validate_ledger.py) · [Pilot report](research/newkin-epi-001/PILOT-REPORT.md) · [CI workflow](.github/workflows/newkin-epi-001.yml). **Initial software pilot; no live model integrations or empirical epistemic-effectiveness claim.**
