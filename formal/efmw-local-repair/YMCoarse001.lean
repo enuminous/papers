@@ -248,7 +248,7 @@ theorem finite_matrix_block_psd_forces_kernel_cross_zero
         finiteMatrixCoarseQuadratic C y)
     (x : Fin n → ℝ)
     (hx : ∀ i, (∑ j, A i j * x j) = 0) :
-    ∀ y : Fin m, finiteMatrixCross B x y = 0 := by
+    ∀ y : Fin m → ℝ, finiteMatrixCross B x y = 0 := by
   have hqA : finiteMatrixQuadratic A x = 0 := by
     simp [finiteMatrixQuadratic, hx]
   intro y
@@ -338,8 +338,6 @@ theorem finite_block_psd_iff_fine_and_residual_psd
       rw [hcompletion] at hy
       have hcancel : (fun i => - finiteMatrixShift X y i + finiteMatrixShift X y i) = fun _ => 0 := hzero
       simpa [hcancel, finiteMatrixQuadratic] using hy
-      simp [finiteMatrixQuadratic] at hy
-      simpa using hy
   · rintro ⟨hA, hR⟩ x y
     rw [hcompletion]
     exact add_nonneg (hA (fun i => x i + finiteMatrixShift X y i)) (hR y)
