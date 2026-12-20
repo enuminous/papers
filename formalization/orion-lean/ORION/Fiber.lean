@@ -20,7 +20,8 @@ theorem fiber_factorization
     calc
       f x = g ⟨R x, ⟨x, rfl⟩⟩ := (hg x).symm
       _ = g ⟨R x', ⟨x', rfl⟩⟩ := by
-        congr 1
+        apply congrArg g
+        apply Subtype.ext
         exact h
       _ = f x' := hg x'
   · intro h
