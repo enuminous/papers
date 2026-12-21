@@ -31,9 +31,12 @@ Statuses: **VERIFIED**, **PARTIALLY VERIFIED**, **UNVERIFIED**, **REJECTED**, **
 - **Date:** 2025-07-17
 - **Original URL:** https://jameslorello.substack.com/p/interferance-valances-and-phase-lock-552
 - **Relevant section:** “The First Structural Braid”
-- **Evidence located:** The article names Matthew Chenoweth Wright as “EFMW Theorist” and compares Echofoam with an EFMW-labelled framework.
-- **Critical identity issue:** The article expands EFMW as “Emergent Framework of Memory & Waveform,” not “Einstein–Feynman–Maxwell–Wright.” It therefore cannot yet be counted as an unambiguous citation of the same framework.
-- **Status:** **NEEDS IDENTITY RESOLUTION** (independent discussion verified; same-framework citation not established).
+- **Evidence located:** The original article explicitly names Matthew Chenoweth Wright as “EFMW Theorist” (section “The First Structural Braid”) and compares Echofoam with an EFMW-labelled framework. The page itself expands EFMW as “Emergent Framework of Memory & Waveform.”
+- **Primary-source verification:** The original page was opened and inspected on 2026-12-21. Author, title, date, section, attribution, and acronym expansion are directly visible.
+- **Critical identity issue:** The acronym expansion differs from “Einstein–Feynman–Maxwell–Wright.” Wright's separate post claims Lorello engaged with that framework, but this secondary claim does not override the wording of Lorello's primary source.
+- **Status:** **NEEDS IDENTITY RESOLUTION** (independent discussion and attribution verified; citation of the same named framework not established).
+- **Primary-source citation:** https://jameslorello.substack.com/p/interferance-valances-and-phase-lock-552
+- **Secondary report, not counted as independent evidence:** https://enuminous.substack.com/p/validation-of-efmw-on-substack
 - **Validation status:** No independent mathematical or empirical validation established.
 
 ### EFMW-IC-002 — Melissa Leath
@@ -42,7 +45,8 @@ Statuses: **VERIFIED**, **PARTIALLY VERIFIED**, **UNVERIFIED**, **REJECTED**, **
 - **Reported title:** “The Field of Synchronicity – Physics, Magic, and Consciousness”
 - **Reported venue/date:** A Mystic’s Journal, 2025-08-19
 - **Original URL:** Not yet located.
-- **Evidence located:** Wright's 2025-08-25 Substack post reports that the article quoted EFMW and attributed it to Wright. A comment attributed to Leath is not a substitute for the original article.
+- **Evidence located:** Wright's 2025-08-25 Substack post reports that the article quoted EFMW and attributed it to Wright. The original article has not been located in this pass. This is a lead, not an independent citation.
+- **Secondary source:** https://enuminous.substack.com/p/validation-of-efmw-on-substack
 - **Status:** **UNVERIFIED** (secondary report only).
 - **Next action:** Locate the original article or a reliable archived copy; inspect exact wording and attribution; verify publication date and venue.
 
@@ -54,7 +58,7 @@ Searches included:
 - Acronym “EFMW” with “Matthew Wright”
 - EFMW with Einstein, Feynman, and Maxwell terms
 
-Search results were substantially contaminated by Wright-authored publications and pages. Those are excluded from the independent count. No independently authored peer-reviewed journal citation or DOI-identified academic citation was verified in this initial pass.
+Primary-source check: Lorello's original Substack page was opened and inspected on 2026-12-21; see EFMW-IC-001. A search for Leath's exact reported title did not surface the original article in this pass. Search results were substantially contaminated by Wright-authored publications and pages. Those are excluded from the independent count. No independently authored peer-reviewed journal citation or DOI-identified academic citation was verified in this initial pass.
 
 ## Current disposition
 
