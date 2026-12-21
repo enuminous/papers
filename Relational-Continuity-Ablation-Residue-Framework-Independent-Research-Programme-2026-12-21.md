@@ -157,7 +157,7 @@ These are related questions, but they need not have one universal answer or one 
 
 The label *relational continuity* should not be mistaken for a claim of terminological or conceptual priority. Several established areas address neighboring problems:
 
-- Relational databases and schema-mapping theory study when transformations preserve information and when mappings are lossless. See Ndefo, “A Framework for Testing Information Preservation in Schema Transformations” (2018), [ACM proceedings paper](https://doi.org/10.1145/1122445.1122456).
+- Relational databases and schema-mapping theory study when transformations preserve information and when mappings are lossless. A directly relevant peer-reviewed treatment is Nonyelum Ogechukwu Stephanie Ndefo and Enrico Franconi, “On Preserving Information in Schema Transformations: A Constructive Perspective,” *Proceedings of the 2nd IEEE International Conference on Artificial Intelligence and Knowledge Engineering (AIKE 2019)*, pp. 57–64 (2019), [doi:10.1109/AIKE.2019.00019](https://doi.org/10.1109/AIKE.2019.00019). The related Ndefo poster, “A Framework for Testing Information Preservation in Schema Transformations,” is listed in the [womENcourage 2019 poster programme](https://womencourage.acm.org/2019/posters/) and available as a [conference poster PDF](https://womencourage.acm.org/2019/wp-content/uploads/2019/07/womENcourage_2019_paper_121.pdf). The poster PDF itself contains a Woodstock ’18 / ACM DOI string; it is not the AIKE paper's DOI and is not used as a bibliographic identifier.
 - Model transformation research studies preservation of behavior under transformations, including formal verification of transformation-level properties. See Dyck, Giese, and Lambers (2019), [Software and Systems Modeling](https://doi.org/10.1007/s10270-018-00706-9).
 - Work on identity persistence, structural invariance, and information-preserving morphisms addresses the persistence of identity under change. For example, see Coelati Rama, “Identity as Information-Preserving Morphism,” [PhilArchive manuscript](https://philarchive.org/archive/COEIAI).
 - Recent work on organization and structural identity explicitly studies preservation of identity-defining relations under transformation and perturbation. See Silva (2026), [Entropy](https://doi.org/10.3390/e28080876).
@@ -219,10 +219,11 @@ That rule is a research discipline, not yet a law of nature.
 
 ## References
 
-1. Ndefo, N. (2018). “A Framework for Testing Information Preservation in Schema Transformations.” ACM womENcourage 2018. https://doi.org/10.1145/1122445.1122456
-2. Dyck, J., Giese, H., & Lambers, L. (2019). “Automatic verification of behavior preservation at the transformation level for relational model transformation.” *Software and Systems Modeling*, 18, 2937–2972. https://doi.org/10.1007/s10270-018-00706-9
-3. Coelati Rama, S. “Identity as Information-Preserving Morphism.” PhilArchive manuscript. https://philarchive.org/archive/COEIAI
-4. Silva, R. J. (2026). “Beyond Entropy: Organization as the Preservation of Structural Identity.” *Entropy*, 28(8), 876. https://doi.org/10.3390/e28080876
+1. Ndefo, N. O. S., & Franconi, E. (2019). “On Preserving Information in Schema Transformations: A Constructive Perspective.” *Proceedings of the 2nd IEEE International Conference on Artificial Intelligence and Knowledge Engineering (AIKE 2019)*, 57–64. https://doi.org/10.1109/AIKE.2019.00019
+2. Ndefo, N. O. S. (2019). “A Framework for Testing Information Preservation in Schema Transformations.” Poster listed in the womENcourage 2019 poster programme. https://womencourage.acm.org/2019/posters/
+3. Dyck, J., Giese, H., & Lambers, L. (2019). “Automatic verification of behavior preservation at the transformation level for relational model transformation.” *Software and Systems Modeling*, 18, 2937–2972. https://doi.org/10.1007/s10270-018-00706-9
+4. Coelati Rama, S. “Identity as Information-Preserving Morphism.” PhilArchive manuscript. https://philarchive.org/archive/COEIAI
+5. Silva, R. J. (2026). “Beyond Entropy: Organization as the Preservation of Structural Identity.” *Entropy*, 28(8), 876. https://doi.org/10.3390/e28080876
 
 ## Related project records
 
