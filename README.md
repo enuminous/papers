@@ -620,3 +620,8 @@ The [Neuralese assurance lab](research/neuralese-assurance/README.md) separates 
 
 ## ORION / TriSphere — Row 298 interpretive clarification (20 December 2026)
 - [Directional breath convention](research/orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md) — shell-ward movement is inhale; CRP-ward return is exhale. Records the tri-torus / same-I / GPS interpretation as attributed interpretive architecture, not a physical law or theorem. Toy 289-B's conditional QED remains independent of this interpretation.
+
+
+## Relational Continuity — framework-independent research programme (21 December 2026)
+
+- [Relational Continuity as an Ablation Residue](Relational-Continuity-Ablation-Residue-Framework-Independent-Research-Programme-2026-12-21.md) — proposes a framework-independent programme emerging from the EFMW/ORION ablation: distinguishability, relational preservation, transformation, reconstruction, and attribution. States the fiber-factorization criterion, situates the work against adjacent literature, and separates mathematical results from source-reported experiments and open hypotheses. **Conceptual research note; unifying theory and physical interpretation NOT ESTABLISHED.**
