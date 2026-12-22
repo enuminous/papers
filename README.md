@@ -1,3 +1,7 @@
+## Emergentology — EMG-000 (22 December 2026)
+
+- [Emergentology: A Unified Research Architecture for Emergence, Physical Dynamics, and Identity](Emergentology-Unified-Research-Architecture-EMG-000-2026-12-22.md) — establishes the unified research architecture connecting mathematical emergence, physical emergence, the emergent-force hypothesis, and emergent identity. Defines a relational-system core, reconstructs five conditional Wright's Law axioms, specifies seven analytical layers, six research programmes, the EMG-I1 Informeter vector, EMG-001 computational experiment, and EMG-C001 representation-fiber obstruction. **Foundational proposal; no universal law, new fundamental force, completed EMG-001 experiment, or cross-domain empirical validation is claimed.**
+
 ## Toy 289-B — Homological persistence under assimilation (20 December 2026)
 
 - [Toy 289-B paper](TOY-289-B-Homological-Persistence-Under-Assimilation-2026-12-20.md) — formalizes the string–knot–bead–bubble architecture as a substrate cycle plus local state labels; proves conditional homology persistence under boundary-equivalent assimilation; distinguishes total from individual-loop persistence, topology from energy and stability, and records the quadratic toy energy lower bound. Conceptual architecture attributed to A. Beth Jones / TGS:ATE; mathematical formalization by Matthew Chenoweth Wright. **Toy mathematical model; physical interpretation unresolved; no Yang–Mills or mass-gap claim.**
