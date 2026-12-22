@@ -1,3 +1,7 @@
+## Case Zero — Relational Identity (CZ-001) — 22 December 2026
+
+- [Case Zero: Relational Identity — A Formal Framework and First Experimental Design](Case-Zero-Relational-Identity-CZ-001-2026-12-22.md) — defines observation-relative distinction, relational equivalence and identity, operational boundaries, and the I AM / I DO / I THINK architecture; states six methodological axioms, the conditional Relational Identity Conjecture (CZ-C001), and the proposed CZ-EXP-001 experiment. **FORMALIZED / UNTESTED; experiment not run; no universal law or empirical result claimed.** Conceptual triad attributed to Beth Jones; downstream formalization and experimental design by Matthew Chenoweth Wright, with AI assistance.
+
 ## Emergentology — EMG-000 (22 December 2026)
 
 - [Emergentology: A Unified Research Architecture for Emergence, Physical Dynamics, and Identity](Emergentology-Unified-Research-Architecture-EMG-000-2026-12-22.md) — establishes the unified research architecture connecting mathematical emergence, physical emergence, the emergent-force hypothesis, and emergent identity. Defines a relational-system core, reconstructs five conditional Wright's Law axioms, specifies seven analytical layers, six research programmes, the EMG-I1 Informeter vector, EMG-001 computational experiment, and EMG-C001 representation-fiber obstruction. **Foundational proposal; no universal law, new fundamental force, completed EMG-001 experiment, or cross-domain empirical validation is claimed.**
