@@ -1,6 +1,6 @@
-## Case Zero — Relational Identity (CZ-001) — 22 December 2026
+## Case Zero — Relational Identity (CZ-001), revised after Row 332 review — 22 December 2026
 
-- [Case Zero: Relational Identity — A Formal Framework and First Experimental Design](Case-Zero-Relational-Identity-CZ-001-2026-12-22.md) — defines observation-relative distinction, relational equivalence and identity, operational boundaries, and the I AM / I DO / I THINK architecture; states six methodological axioms, the conditional Relational Identity Conjecture (CZ-C001), and the proposed CZ-EXP-001 experiment. **FORMALIZED / UNTESTED; experiment not run; no universal law or empirical result claimed.** Conceptual triad attributed to Beth Jones; downstream formalization and experimental design by Matthew Chenoweth Wright, with AI assistance.
+- [Case Zero: Relational Identity — A Formal Framework and First Experimental Design](Case-Zero-Relational-Identity-CZ-001-2026-12-22.md) — v1.1 addresses the circularity in defining identity as relational equivalence and then inferring identity from relational preservation. Revises CZ-C001 into an independently testable predictive hypothesis with a held-out identity outcome; expands the identity-bearing representation, models observer-to-action feedback, and adds joint-change, sham-replacement, and degree-preserving-rewiring conditions plus preregistration requirements. **FORMALIZED / UNTESTED; experiment not run.** Triad, non-hierarchical framing, membrane and Filter attributed to Beth Jones; downstream formalization and experiment design by Matthew Chenoweth Wright; Row 332 review diagnosis credited separately.
 
 ## Emergentology — EMG-000 (22 December 2026)
 
