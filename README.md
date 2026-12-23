@@ -1,3 +1,7 @@
+## Biological Emergence — 23 December 2026
+
+- [Biological Emergence: How life makes new individuals without erasing the old ones](Biological-Emergence-2026-12-23.md) — journalistic essay based on Case Zero CZ-002. Explains cellular boundaries, mitochondrial endosymbiosis, multicellularity, cooperation and cancer, and scale-relative individuality. Distinguishes biological evidence from interpretation and proposed AI research; includes checked primary literature references.
+
 ## Case Zero — Nested Individuality (CZ-002) — 23 December 2026
 
 - [Nested Individuality: Biological Mechanisms of Identity Across Scales](Case-Zero-Nested-Individuality-Biological-Mechanisms-CZ-002-2026-12-23.md) — literature-grounded synthesis of selective cellular boundaries, intracellular compartments, mitochondrial endosymbiosis, multicellular integration, conflict regulation, and scale-relative individuality. Connects the biological evidence cautiously to the Beth Jones / TGS:ATE / ORION Bubble Architecture and proposes CZ-002 comparative tests. **Literature synthesis; architectural correspondences interpretive; CZ-002 experiment proposed/not run.**
