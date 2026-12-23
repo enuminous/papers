@@ -1,7 +1,7 @@
 # Case Zero: Relational Identity — A Formal Framework and First Experimental Design
 
 **Research designation:** CZ-001  
-**Version:** 1.0  
+**Version:** 1.1  
 **Date:** 22 December 2026  
 **Status:** FORMALIZED / UNTESTED  
 **Programme:** Emergentology — emergent identity
@@ -267,3 +267,134 @@ The I AM / I DO / I THINK framing and its non-hierarchical conceptual architectu
 **CZ-EXP-001 — PROPOSED / NOT RUN.**
 
 No empirical result, universal law, or validated physical theory is claimed.
+
+
+## 11. Independent review amendment — circularity and experimental discrimination
+
+**Amendment:** v1.1, 22 December 2026  
+**Trigger:** Independent conceptual review recorded in the ORION/TGS:ATE Capture Log, Row 332.  
+**Status:** Accepted as a methodological correction; no experiment has been run.
+
+### 11.1 Circularity in the initial identity definition
+
+The initial Definition 3 defined identity as an equivalence class of relational structures, while CZ-C001 then inferred identity preservation from preservation of relational structure. If the equivalence rule is selected so that relational preservation itself constitutes identity preservation, the conjecture is true by construction. Such a formulation is not empirically discriminating.
+
+The initial experiment also risked importing the same circularity through evaluator instructions: if evaluators classify systems as identical because their relational organization is preserved, Condition B only confirms the definition.
+
+**Correction:** relational structure and constituent continuity are predictors. The identity outcome must be measured by a criterion held out from both predictors. Candidate held-out outcomes include independently specified task performance, functional behaviour on unseen inputs, or a separately established causal-lineage criterion. The target domain must select and justify one outcome before data collection. Evaluators must not be told that relational preservation is the identity criterion.
+
+Accordingly, CZ-C001 is revised as an empirical predictive hypothesis:
+
+> For a specified system class and predeclared held-out identity outcome, relational-organization features provide predictive information about identity continuity beyond a matched constituent-only model, under controlled transformations.
+
+This is a claim about incremental predictive value in a defined domain, not a metaphysical definition of identity. It can fail.
+
+### 11.2 Scope of relational equivalence
+
+The initial relational structure \(\mathcal R=(V,E,\rho)\) does not explicitly include constituent states, constraints, rules, or boundary conditions. Two systems with identical wiring but different states or governing rules could therefore be classed as relationally equivalent under a narrow graph-only interpretation.
+
+The revised protocol must define an identity-bearing representation:
+
+\[
+\mathcal I_t=(V_t,E_t,\rho_t,X_t,\Theta_t,B_t),
+\]
+
+or explicitly justify excluding any of these components. Equivalence must preserve exactly the declared fields and invariants. The graph-only structure remains a possible restricted model, not the default complete identity representation.
+
+### 11.3 Exact equivalence, graded similarity, and cumulative drift
+
+Exact isomorphism and graded structural similarity are different mathematical objects. A threshold relation derived from a distance, such as \(d(A,B)\leq\epsilon\), is generally not transitive. A sequence of individually small changes can therefore accumulate into a large total change.
+
+The revised experiment must:
+- freeze the distance metric, normalization, and threshold before outcomes are inspected;
+- report sensitivity to reasonable alternative metrics;
+- test long sequences of small constituent replacements and relational changes;
+- compare local stepwise similarity with end-to-end similarity;
+- report cumulative drift and any threshold-crossing point.
+
+No transitivity claim may be inferred from a graded similarity threshold unless separately proved for the chosen relation.
+
+### 11.4 Coupled dynamics and observer feedback
+
+The initial equations described state, relation, and representation updates, but did not make the feedback from representation into action explicit. They also treated constraints and boundaries as fixed and left external inputs unexplained.
+
+A more complete schematic model is:
+
+\[
+\begin{aligned}
+X_{t+1}&=F(X_t,E_t,\Theta_t,B_t,U_t,A_t),\\
+E_{t+1}&=G(E_t,X_t,\Theta_t,B_t,U_t,A_t),\\
+\widehat{\mathcal S}_{t+1}&=H(\widehat{\mathcal S}_t,Y_{\leq t+1},M_t),\\
+A_{t+1}&=\Pi(\widehat{\mathcal S}_{t+1},C_t),\\
+\Theta_{t+1}&=K(\Theta_t,X_t,E_t,A_t,U_t),\\
+B_{t+1}&=J(B_t,X_t,E_t,A_t,U_t).
+\end{aligned}
+\]
+
+Here \(U_t\) is an explicitly modelled environmental input, \(M_t\) a measurement or observation channel, \(A_t\) an action selected by policy \(\Pi\), and \(C_t\) the action constraints or authorization context. \(K\) and \(J\) are optional update laws for constraints and boundaries; they may be fixed identity maps in a domain where those quantities are invariant. This is a schematic interface, not a validated dynamical theory.
+
+The representation-to-action path makes observer influence explicit and provides a formal place to study observer fidelity. Non-hierarchy remains a modelling objective, not a theorem established merely by writing coupled equations.
+
+### 11.5 Revised experimental conditions and controls
+
+CZ-EXP-001 is expanded to four principal conditions:
+
+| Condition | Constituents | Relations | Purpose |
+|---|---|---|---|
+| A — Stable | Preserved | Preserved | Baseline |
+| B — Replacement | Replaced in a controlled fraction | Preserved as closely as possible | Test relational prediction under constituent turnover |
+| C — Reorganization | Preserved | Altered | Test relational prediction under organizational disruption |
+| D — Joint change | Replaced | Altered | Test interaction between constituent and relational change |
+
+Add two controls:
+- **Sham replacement:** perform the replacement procedure without changing the relevant constituent identity or functional properties, to estimate procedural effects.
+- **Degree-preserving rewiring:** alter relational organization while preserving the selected degree sequence, to distinguish higher-order organization from simple degree-distribution changes.
+
+The final implementation must specify how replacement and rewiring are generated, randomized, and checked for unintended changes.
+
+### 11.6 Explicit predictive baselines and decision rules
+
+At minimum, compare:
+1. a constituent-only model;
+2. a relational-feature model;
+3. a combined constituent-plus-relational model.
+
+A simple predeclared baseline may be a regularized logistic regression for a binary held-out outcome, with identical data splits and tuning budgets across models. More expressive models may be added only as separately declared comparisons. All preprocessing, feature construction, hyperparameter selection, and evaluation splits must avoid leakage.
+
+Before execution, the protocol must freeze:
+- target population and independent unit of analysis;
+- sample-size calculation based on a stated effect size, variance assumptions, and power target;
+- train/validation/test or cross-validation strategy, including grouping to prevent leakage;
+- primary performance metric and uncertainty interval;
+- minimum practically meaningful improvement margin \(\delta\);
+- multiplicity and secondary-analysis handling;
+- evaluator agreement statistic and acceptance threshold, if human ratings are used.
+
+The relational model supports the conjecture only if its out-of-sample improvement over the constituent-only baseline exceeds the predeclared margin, with uncertainty reported and the result robust to the registered sensitivity checks. No numerical sample size or margin is asserted in this amendment; those values must be justified and frozen in the executable protocol before data collection.
+
+Evaluator agreement must be reported. If evaluators score a held-out functional or task outcome, the scoring instructions must not disclose the relational or constituent predictor values.
+
+### 11.7 Boundary and Filter remain open
+
+The initial boundary indicator presupposes an internal/external partition. It therefore does not yet explain how a boundary emerges. This is explicitly retained as an open primitive and assigned to CZ-002 and CZ-003.
+
+The membrane/Filter concept in the source architecture is richer than a static partition: it is proposed as a mechanism governing what crosses, is retained, transformed, or admitted. A future formalization must distinguish:
+- a **boundary** as a partition or interface;
+- a **Filter** as a transformation or selection mechanism acting on flows across that interface;
+- the **membrane** as the organized mechanism that maintains, updates, or regulates the interface.
+
+These are source-attributed conceptual distinctions, not yet mathematical results. Their formalization must not be silently collapsed into the indicator \(B(v)\).
+
+## 12. Revised evidence and attribution ledger
+
+- Standard system, graph, mapping, and isomorphism language: established mathematical tools used here in a domain-specific proposal.
+- Observation-relative distinguishability: a formal discipline whose practical content depends on the declared observation class.
+- Relational identity as an explanatory account: speculative and untested.
+- I AM / I DO / I THINK translation: interpretive formalization of Beth Jones's conceptual architecture, not an independently established physical decomposition.
+- Membrane and Filter: conceptual architecture attributed to Beth Jones; formal mechanism remains open.
+- CZ-EXP-001: proposed experiment, not run.
+- No claim is made about life, consciousness, personhood, or a fundamental physical law.
+
+**Attribution update:** Beth Jones's conceptual contributions include the triad, non-hierarchical framing, membrane, and Filter. Matthew Chenoweth Wright's downstream contributions include the CZ-001 formal scaffold, methodological axioms, conjecture, and experimental design. The Row 332 examination and circularity diagnosis are attributed to the reviewing contribution recorded by Beth. Relay of this amendment does not imply adoption by any external party, contact, implementation, or experimental execution.
+
+**Revised disposition:** CZ-001 — FORMALIZED / UNTESTED; CZ-C001 — REVISED EMPIRICAL HYPOTHESIS / UNTESTED; CZ-EXP-001 — PROPOSED / NOT RUN.
