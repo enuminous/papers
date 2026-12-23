@@ -1,3 +1,7 @@
+## External Formal Contributions — 23 December 2026
+
+- [CirculationHaarness and Omega, Gate 0: A Provenance-Controlled Review of Lucien V. Lavictoire's V3.8 Formalization](Lavictoire-CirculationHaarness-Omega-Gate0-Formal-Intake-Review-2026-12-23.md) — documents Lucien V. Lavictoire's gated circulation and Omega formalization, theorem inventory, conditional non-negativity, involution invariance, author-stated matching and commutator limitations, V3.8/V4.0 discrepancy, and the requirements for independent Lean reproduction. **Source-documented; independent reproduction unresolved; no physical interpretation or EFMW equivalence claimed.**
+
 ## Biological Emergence — 23 December 2026
 
 - [Biological Emergence: How life makes new individuals without erasing the old ones](Biological-Emergence-2026-12-23.md) — journalistic essay based on Case Zero CZ-002. Explains cellular boundaries, mitochondrial endosymbiosis, multicellularity, cooperation and cancer, and scale-relative individuality. Distinguishes biological evidence from interpretation and proposed AI research; includes checked primary literature references.
