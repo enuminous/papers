@@ -1,3 +1,7 @@
+## Foundations and Recursive Systems — 23 December 2026
+
+- [Faithful Recursive Closure: A Candidate Mathematical Architecture for Coherence, Distinction, and Validity Preservation](EFMW-Recursive-Coherence-Faithful-Closure-2026-12-23.md) — proposes a formal architecture separating admissibility, invariants, distinguishability, gates, and provenance; states a finite-iteration theorem; gives a counterexample to invariant-implies-faithfulness; and specifies Lean 4 research obligations. **Proposal; Lean formalization pending; application correspondences hypothetical.**
+
 ## Biological Emergence — 23 December 2026
 
 - [Biological Emergence: How life makes new individuals without erasing the old ones](Biological-Emergence-2026-12-23.md) — journalistic essay based on Case Zero CZ-002. Explains cellular boundaries, mitochondrial endosymbiosis, multicellularity, cooperation and cancer, and scale-relative individuality. Distinguishes biological evidence from interpretation and proposed AI research; includes checked primary literature references.
