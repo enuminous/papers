@@ -1,3 +1,7 @@
+## Foundations and Recursive Systems — 24 December 2026
+
+- [OM-I × EFMW: The Zero-Point Intersection Conjecture](OM-I-EFMW-Zero-Point-Intersection-Conjecture-2026-12-24.md) — proposes a complementary invariant/dynamics interpretation and a four-condition ablation benchmark. Defines the independent-residual requirement, parameter-independence and stability targets, falsification criteria, and Lean 4 obligations. **Conceptual conjecture; no independent operationalization, experiment, numerical result, or proof claimed.**
+
 ## Hardware Architecture — 23 December 2026
 
 - [EFMW-256: Direct-Registry Memory Addressing](EFMW-256-Direct-Registry-Memory-Addressing-2026-12-23.md) — proposes 256-bit logical object identities resolved through an authoritative hardware registry, with explicit location bindings, authority checks, generation safety, revocation, and provenance; deliberately excludes paging. **Architectural proposal; no RTL, FPGA synthesis, benchmark, security proof, or silicon validation claimed.**
