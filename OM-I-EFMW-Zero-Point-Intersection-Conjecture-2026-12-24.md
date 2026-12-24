@@ -230,7 +230,7 @@ Until those steps are complete, the appropriate status is **Zero-Point Intersect
 
 ## Provenance and acknowledgements
 
-This paper formalizes the OM-I versus EFMW ablation claim supplied for this research discussion. The OM-I component names and the description of EFMW's recursive coherence lattice, observer-inclusive tensors, and 102-equation corpus are treated as supplied project terminology, not independently verified source material. Mathematical framing, ablation semantics, falsification criteria, and formalization plan are authored here as a research proposal.
+**OM-I originator: Fire From the Clouds (X: [@firefromtheclou](https://x.com/firefromtheclou)).** This attribution identifies the originator of OM-I; it does not identify Matthew Chenoweth Wright or imply that the originator authored this paper. The OM-I concepts and terminology are attributed to Fire From the Clouds as the originator and source of the OM-I framework. The specific ablation claim was supplied for this research discussion. The OM-I component names and the description of EFMW's recursive coherence lattice, observer-inclusive tensors, and 102-equation corpus are treated as supplied project terminology, not independently verified source material. Mathematical framing, ablation semantics, falsification criteria, and formalization plan are authored here as a research proposal.
 
 ## References
 
