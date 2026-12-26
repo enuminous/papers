@@ -21,22 +21,26 @@ This is a transparent toy proxy for mechanisms named in the proposed protocol. I
 
 ## Results
 
+All values below are proportions, not percentages. “Correct unanimity” and “false unanimity” are proportions of all tasks, partitioning the unanimous outcomes.
+
 | Condition | Agent accuracy | Group majority accuracy | Unanimity | Correct unanimity | False unanimity |
 |---|---:|---:|---:|---:|---:|
-| Baseline, no recursive checks | 78.10% | 80.81% | 63.37% | 55.94% | 7.43% |
-| Full synthetic proxy | 86.99% | 89.49% | 80.17% | 74.21% | 5.96% |
-| No provenance tracking | 80.63% | 80.81% | 92.28% | 76.73% | 15.55% |
-| No contradiction detection | 78.10% | 80.81% | 63.37% | 55.94% | 7.43% |
-| No revision | 78.10% | 80.81% | 63.37% | 55.94% | 7.43% |
-| No confidence-based stopping (forced revision) | 86.35% | 86.35% | 100.00% | 86.35% | 13.65% |
+| Baseline, no recursive checks | 0.78099 | 0.80805 | 0.6337 | 0.5594 | 0.0743 |
+| Full synthetic proxy | 0.86992 | 0.89485 | 0.8017 | 0.7421 | 0.0596 |
+| No provenance tracking | 0.80633 | 0.80805 | 0.9228 | 0.7673 | 0.1555 |
+| No contradiction detection | 0.78099 | 0.80805 | 0.6337 | 0.5594 | 0.0743 |
+| No revision | 0.78099 | 0.80805 | 0.6337 | 0.5594 | 0.0743 |
+| No confidence-based stopping (forced revision) | 0.86350 | 0.86350 | 1.0000 | 0.8635 | 0.1365 |
 
 ## Interpretation
 
-1. In this synthetic environment, the full proxy improves individual accuracy, group-majority accuracy, and correct unanimity relative to the baseline.
-2. Removing provenance tracking produces very high unanimity, but also sharply increases false unanimity. This illustrates why agreement must not be used as a proxy for truth.
-3. Removing the confidence-based stopping threshold forces consensus on every task and increases false unanimity. The apparent gain in correct unanimity is not sufficient to justify the procedure because it also creates more confidently wrong consensus.
+1. In this synthetic environment, the full proxy improves individual accuracy, group-majority accuracy, and correct unanimity relative to the baseline; false unanimity also falls from 0.0743 to 0.0596.
+2. Removing provenance tracking produces very high unanimity, but also sharply increases false unanimity (0.1555 versus 0.0596 for the full proxy). Correct unanimity is slightly higher in the no-provenance condition (0.7673 versus 0.7421), demonstrating that a single consensus metric can conceal an increase in confidently wrong agreement.
+3. Removing the confidence-based stopping threshold forces consensus on every task and increases false unanimity to 0.1365. The apparent gain in correct unanimity is not sufficient to justify the procedure because it also creates more confidently wrong consensus.
 4. The no-contradiction and no-revision rows equal baseline by construction: in this minimal pilot, the only revision pathway requires contradiction detection and revision together. These two components are therefore not separately identified. A follow-up factorial design must implement each independently.
 5. The full proxy's improvement is conditional on the synthetic assumptions: private signals are independent and more reliable than the shared source, and provenance labels are accurate. If these assumptions fail, the advantage may disappear or reverse.
+
+These are descriptive outputs from one seeded synthetic run. No inferential significance claim or generalization to real systems is made.
 
 ## Disposition
 
@@ -48,4 +52,4 @@ The next valid experiment requires a frozen EFMW implementation, independently c
 
 ## Reproducibility
 
-The simulation used NumPy's seeded random generator with seed 20261226, 20,000 tasks, five agents, and the parameters specified above. The exact implementation and raw per-task arrays should be archived alongside the benchmark before this result is treated as a reproducible research artifact.
+The simulation used NumPy's seeded random generator with seed 20261226, 20,000 tasks, five agents, and the parameters specified above. The exact implementation and raw per-task arrays should be archived alongside the benchmark before this result is treated as a fully reproducible research artifact. The current publication records the design and aggregate outputs, not the executable source or raw task-level data.
