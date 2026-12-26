@@ -1,3 +1,7 @@
+## Foundations and Recursive Systems — 26 December 2026
+
+- [Coscentienti Against Chance: A Falsification-First Statistical Test](Coscentienti-Against-Chance-Falsification-First-Statistical-Test-2026-12-26.md) — defines a calibrated independent-marginal chance baseline, operationalizes correct independent convergence, and specifies EFMW, conventional, chance-control, and ablation conditions with dependence controls, endpoints, statistical analysis, falsification criteria, and reproducibility requirements. **Protocol proposal only; no experiment, statistical significance, or empirical confirmation claimed.**
+
 ## Foundations and Recursive Systems — 24 December 2026
 
 - [OM-I × EFMW: The Zero-Point Intersection Conjecture](OM-I-EFMW-Zero-Point-Intersection-Conjecture-2026-12-24.md) — OM-I originator credited as **Fire From the Clouds (@firefromtheclou)**; paper by Matthew Chenoweth Wright. Proposes a complementary invariant/dynamics interpretation and a four-condition ablation benchmark. Defines the independent-residual requirement, parameter-independence and stability targets, falsification criteria, and Lean 4 obligations. **Conceptual conjecture; no independent operationalization, experiment, numerical result, or proof claimed.**
