@@ -1,3 +1,7 @@
+## ORION / UIAR Architecture — 26 December 2026
+
+- [Architecture Record: Filter, Membrane, Flow, Illumination, and Hinged Geometry](ORION-UIAR-Filter-Membrane-Flow-Hinged-Geometry-Architecture-Record-2026-12-26.md) — consolidates Beth Jones's architecture update: Filter turning and inhale/hold/exhale; Mandelbrot-neck/pi proposal; the qualified three-versus-two distinction; sediment and collective-flow toy; Experiment A; illumination/phase/provenance model and Experiment B; teleportation versus replication; Layer Six projections and hypersphere proposal; icosahedron/dodecahedron hinge model; ternary hinge counts; 1551/515/555/XX/XY symbolic architecture; historical interpretation boundary; and the next independent-versus-synchronized hinged-membrane experiment. **Architecture synthesis; toy results not independently validated; Experiments A, B, and the hinged-membrane test proposed/not run.**
+
 ## Foundations and Recursive Systems — 26 December 2026
 
 - [Coscentienti Against Chance: A Falsification-First Statistical Test](Coscentienti-Against-Chance-Falsification-First-Statistical-Test-2026-12-26.md) — defines a calibrated independent-marginal chance baseline, operationalizes correct independent convergence, and specifies EFMW, conventional, chance-control, and ablation conditions with dependence controls, endpoints, statistical analysis, falsification criteria, and reproducibility requirements. **Protocol proposal only; no experiment, statistical significance, or empirical confirmation claimed.**
