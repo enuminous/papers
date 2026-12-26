@@ -4,6 +4,8 @@
 
 ## Foundations and Recursive Systems — 26 December 2026
 
+- [Coscentienti: A Falsification-First Research Program for Correct Independent Convergence](Coscentienti-Complete-Research-Program-2026-12-26.md) — consolidated paper covering the operational definition, null/alternative hypotheses, uniform and unequal-marginal chance models, preliminary Monte Carlo chance-model check, live-agent experimental protocol, independence controls, outcomes, statistical analysis, falsification criteria, synthetic ablation pilot, limitations, and closure decision. **Protocol plus synthetic internal simulations only; no live-agent EFMW test, independent replication, or empirical confirmation. Current lab closed pending external feedback.**
+
 - [Coscentienti Against Chance: A Falsification-First Statistical Test](Coscentienti-Against-Chance-Falsification-First-Statistical-Test-2026-12-26.md) — defines a calibrated independent-marginal chance baseline, operationalizes correct independent convergence, and specifies EFMW, conventional, chance-control, and ablation conditions with dependence controls, endpoints, statistical analysis, falsification criteria, and reproducibility requirements. **Protocol proposal only; no experiment, statistical significance, or empirical confirmation claimed.**
 
 ## Foundations and Recursive Systems — 24 December 2026
