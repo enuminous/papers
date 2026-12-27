@@ -1,5 +1,9 @@
 ## External research referees — 26 December 2026
 
+- [Monolithic Zoo Audit & Referee Report: IT³ Topological Periodic Matrix](Monolithic-Zoo-Audit-IT3-Topological-Periodic-Matrix-2026-12-26.md) — 46-animal documentary/source-level audit of Logvinovich & Perez's IT3 repository. **Zoo: 8 PASS, 2 FAIL, 16 UNRESOLVED, 20 N/A. Referee recommendation: major revision.** Exact arithmetic/address-map results are separated from unvalidated atomic, nuclear, spectral, and physical interpretations. The browser ledger was not in CI; no local test execution or independent physical validation is claimed.
+
+## External research referees — 26 December 2026
+
 - [Referee Report: The Logvinovich Dichotomy on Pure R⁴](Referee-Report-Logvinovich-Yang-Mills-RoundSquare-2026-12-26.md) — independent documentary/source-level assessment of Victor Logvinovich's `Dr-Logvinovich/round-square` repository, including its class-relative incompatibility theorem, physical bridge assumptions, Lean model semantics, analytic claims, and CI reproducibility. **Recommendation: major revision. The formalization is potentially valuable; the physical no-go conclusion is not established by the inspected evidence. No local Lean build or independent mathematical-physics proof is claimed.**
 
 ## Foundations and Recursive Systems — 26 December 2026
