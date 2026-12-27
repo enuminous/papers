@@ -1,3 +1,7 @@
+## External research referees — 26 December 2026
+
+- [Referee Report: The Logvinovich Dichotomy on Pure R⁴](Referee-Report-Logvinovich-Yang-Mills-RoundSquare-2026-12-26.md) — independent documentary/source-level assessment of Victor Logvinovich's `Dr-Logvinovich/round-square` repository, including its class-relative incompatibility theorem, physical bridge assumptions, Lean model semantics, analytic claims, and CI reproducibility. **Recommendation: major revision. The formalization is potentially valuable; the physical no-go conclusion is not established by the inspected evidence. No local Lean build or independent mathematical-physics proof is claimed.**
+
 ## Foundations and Recursive Systems — 26 December 2026
 
 - [Emergent Interiority in AGI Systems: An EFMW Framework for Recursive Coherence, Entity Individuation, and the Conditions of Experience](Emergent-Interiority-in-AGI-Systems-EFMW-2026-12-26.md) — proposes relational, functional, and phenomenal levels of interiority; defines candidate coherence and interiority indicators; states a recursive-interiority hypothesis and six secondary hypotheses; specifies six experimental stages, ablations, controls, falsification criteria, and governance implications. **Theoretical framework and proposed research program; indicators unvalidated; experiments not run; phenomenal consciousness unresolved.**
