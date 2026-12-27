@@ -1,3 +1,7 @@
+## Formal Assurance / EFMW Zoo — 26 December 2026
+
+- [RED-QUEEN-001: Capacity-Normalization Semantic Preservation](RED-QUEEN-001-Capacity-Normalization-Semantic-Preservation-2026-12-26.md) — compares canonical ME-062 with the reported integer-capacity helper; derives the required gain conversion, gives a discriminating \(K=2\) counterexample, analyzes the canonical merger's semistability, and records specification-to-implementation assurance obligations. **Mathematical analysis recorded; implementation contract unresolved; Lean source/build not independently reproduced; empirical interpretation unvalidated.** Multi-agent work classified as convergent complementary analysis with shared source exposure, not blind replication.
+
 ## External research referees — 26 December 2026
 
 - [Monolithic Zoo Audit & Referee Report: IT³ Topological Periodic Matrix](Monolithic-Zoo-Audit-IT3-Topological-Periodic-Matrix-2026-12-26.md) — 46-animal documentary/source-level audit of Logvinovich & Perez's IT3 repository. **Zoo: 8 PASS, 2 FAIL, 16 UNRESOLVED, 20 N/A. Referee recommendation: major revision.** Exact arithmetic/address-map results are separated from unvalidated atomic, nuclear, spectral, and physical interpretations. The browser ledger was not in CI; no local test execution or independent physical validation is claimed.
