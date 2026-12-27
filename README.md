@@ -1,3 +1,7 @@
+## Formal Assurance / EFMW Zoo — 27 December 2026
+
+- [COLLAPSE-IDENTIFIABILITY-001: Non-Identifiability of Loss Minimizers from a Probability-Weighted State Update](COLLAPSE-IDENTIFIABILITY-001-Non-Identifiability-Loss-Minimizers-2026-12-27.md) — analyzes ME-059–061; proves that the diagonal update yields \(Q_i\propto p_i e^{-L_i}\), gives three exact histories with distinct loss-minimizer sets but identical final state/probabilities, derives recovery via \(Q_i/p_i\) when the incoming distribution is retained, and specifies the COLLAPSE-IDENTIFIABILITY-001 Zoo benchmark. **Algebraic derivation and counterexample documented; benchmark not yet run; authorial intent OPEN; Lean reproduction and physical interpretation not claimed.**
+
 ## Formal Assurance / EFMW Zoo — 26 December 2026
 
 - [RED-QUEEN-001: Capacity-Normalization Semantic Preservation](RED-QUEEN-001-Capacity-Normalization-Semantic-Preservation-2026-12-26.md) — compares canonical ME-062 with the reported integer-capacity helper; derives the required gain conversion, gives a discriminating \(K=2\) counterexample, analyzes the canonical merger's semistability, and records specification-to-implementation assurance obligations. **Mathematical analysis recorded; implementation contract unresolved; Lean source/build not independently reproduced; empirical interpretation unvalidated.** Multi-agent work classified as convergent complementary analysis with shared source exposure, not blind replication.
