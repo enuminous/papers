@@ -1,0 +1,22 @@
+{
+  "claims": [
+    {"id":"C1","statement":"A foundational proposition P is adopted.","depends_on":[],"evidence":["E1"],"counterexamples":[]},
+    {"id":"C2","statement":"A derived proposition Q follows from P.","depends_on":["C1"],"evidence":["E2"],"counterexamples":[]},
+    {"id":"C3","statement":"A circularly supported proposition R.","depends_on":["C4"],"evidence":["E3"],"counterexamples":[]},
+    {"id":"C4","statement":"A proposition that depends back on R.","depends_on":["C3"],"evidence":["E4"],"counterexamples":[]},
+    {"id":"C5","statement":"A challenged proposition S.","depends_on":[],"evidence":["E5"],"counterexamples":["X1"]},
+    {"id":"C6","statement":"A claim with a missing dependency.","depends_on":["C404"],"evidence":[],"counterexamples":[]}
+  ],
+  "evidence": [
+    {"id":"E1","source":"Fixture source A","parent_evidence":[]},
+    {"id":"E2","source":"Derived from E1","parent_evidence":["E1"]},
+    {"id":"E3","source":"Fixture source C","parent_evidence":[]},
+    {"id":"E4","source":"Fixture source D","parent_evidence":[]},
+    {"id":"E5","source":"Fixture source E","parent_evidence":[]},
+    {"id":"E6","source":"Second report derived from E1","parent_evidence":["E1"]}
+  ],
+  "counterexamples": [
+    {"id":"X1","claim_id":"C5","description":"Admissible counterexample fixture; disposition unresolved.","disposition":"unresolved"}
+  ],
+  "independence_pairs": [["E1","E2"],["E1","E6"],["E3","E4"]]
+}
