@@ -1,7 +1,7 @@
 # EFMW-SELF-001 — Recursive Framework Integrity
 
 **Status:** Experimental protocol / initial implementation  
-**Version:** 0.1.0  
+**Version:** 0.2.0  
 **Date:** 2026-12-28
 
 ## Purpose
@@ -27,7 +27,7 @@ The experiment asks whether a framework can expose its assumptions, trace the pr
 
 - `PROTOCOL.md` — operational protocol, definitions, and acceptance criteria.
 - `benchmark/cases.json` — small, transparent benchmark suite.
-- `benchmark/run.py` — dependency-free reference evaluator.
+- `benchmark/run.py` — dependency-free reference evaluator (v0.2.0 adds reference validation, evidence-cycle detection, duplicate-ID rejection, and auditable counterexample dispositions).
 - `tests/test_runner.py` — regression tests.
 - `index.html` — static lab overview.
 
@@ -38,7 +38,7 @@ python benchmark/run.py
 python -m unittest discover -s tests -v
 ```
 
-The reference evaluator is deliberately modest. It detects explicit dependency cycles and shared evidence ancestry in supplied records. It does not prove that a real-world claim is true, that a source is genuinely independent, or that EFMW is mathematically sound.
+The reference evaluator is deliberately modest. It detects explicit dependency cycles and shared evidence ancestry in supplied records. It does not prove that a real-world claim is true, that a source is genuinely independent, or that EFMW is mathematically sound. Rejected counterexamples require a rationale, reviewer, timestamp, and supporting evidence record; this makes the disposition auditable, not automatically correct.
 
 ## Epistemic labels
 
