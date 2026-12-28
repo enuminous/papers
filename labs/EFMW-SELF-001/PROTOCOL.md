@@ -69,7 +69,7 @@ A pass is limited to these implementation properties and fixtures.
 - **Revision reset:** a new revision discards previous failures.
 - **Auditor correlation:** the auditor and framework share the same untested premise.
 
-The first implementation explicitly tests graph cycles, shared declared ancestry, unresolved counterexamples, and missing dependencies. The remaining attacks are protocol requirements for later versions.
+Version 0.2.0 additionally rejects duplicate claim/evidence identifiers; reports missing claim-evidence and evidence-parent references; reports evidence ancestry cycles; maps missing dependencies to affected claims; and retains counterexample disposition records. A rejection requires rationale, reviewer, timestamp, and at least one valid supporting evidence identifier. This is an auditability requirement, not proof that the rejection rationale is correct. Hidden or omitted provenance remains outside metadata-only detection.
 
 ## 6. Reporting template
 
