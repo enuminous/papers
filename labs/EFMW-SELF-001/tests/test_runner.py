@@ -1,5 +1,6 @@
-import json, unittest
+import json, unittest, sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parents[1] / "benchmark"))
 from run import evaluate
 
 class EFMWSelf001Tests(unittest.TestCase):
