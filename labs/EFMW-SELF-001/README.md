@@ -61,6 +61,10 @@ The protocol is inadequate if it:
 - produces materially different results from identical frozen inputs;
 - cannot disclose its own assumptions and known limitations.
 
+## Multi-agent provenance experiment
+
+SELF-004 adds a six-agent synthetic swarm benchmark. It tests shared upstream ancestry, direct agent-to-agent copying, and a lineage-truncation attack. The declared graph detects both dependent pairs and leaves both independent pairs unflagged. When an actual shared ancestor is omitted from the metadata, the evaluator misses that dependency; this is an explicit limitation, not evidence of independence. See [SELF-004 protocol](SELF-004-PROTOCOL.md), [dataset](benchmark/self004_swarm.json), and [run report](results/SELF-004-RUN-001-2026-12-28.md).
+
 ## Scope and next steps
 
 This first release establishes a protocol and executable reference checks. Next work should add a versioned claim ledger, provenance attestations, adversarial mutation tests, external blinded review, and Lean formalization of selected graph invariants. Formalization must distinguish verified implementation properties from empirical assumptions about evidence sources.
