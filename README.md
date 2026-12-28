@@ -1,3 +1,7 @@
+## Foundations and Recursive Systems — 28 December 2026
+
+- [From Metaphysical Map to Falsifiable Architecture: MCM-14](MCM-14-From-Metaphysical-Map-to-Falsifiable-Architecture-2026-12-28.md) — translates a fourteen-stage conceptual consciousness-metaphysics map into candidate computational analogues, a recursive interior-state model, four experimental conditions, six required ablations, measurable outcomes, and explicit falsification criteria. **Research proposal; MCM-14 simulator not implemented or run; no physical-mechanism or phenomenal-consciousness claim.**
+
 ## Formal Assurance / EFMW Zoo — 27 December 2026
 
 - [COLLAPSE-IDENTIFIABILITY-001: Non-Identifiability of Loss Minimizers from a Probability-Weighted State Update](COLLAPSE-IDENTIFIABILITY-001-Non-Identifiability-Loss-Minimizers-2026-12-27.md) — analyzes ME-059–061; proves that the diagonal update yields \(Q_i\propto p_i e^{-L_i}\), gives three exact histories with distinct loss-minimizer sets but identical final state/probabilities, derives recovery via \(Q_i/p_i\) when the incoming distribution is retained, and specifies the COLLAPSE-IDENTIFIABILITY-001 Zoo benchmark. **Algebraic derivation and counterexample documented; benchmark not yet run; authorial intent OPEN; Lean reproduction and physical interpretation not claimed.**
