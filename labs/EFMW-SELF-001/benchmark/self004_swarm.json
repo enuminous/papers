@@ -1,0 +1,34 @@
+{
+  "protocol": "EFMW-SELF-004",
+  "version": "1.0.0",
+  "proposition": "P: the synthetic system satisfies condition Q",
+  "agents": [
+    {"id":"A1","derivation":"D-A1","ground_truth_root":"SRC-X","declared_evidence":"EV-A1"},
+    {"id":"A2","derivation":"D-A2","ground_truth_root":"SRC-X","declared_evidence":"EV-A2"},
+    {"id":"A3","derivation":"D-A3","ground_truth_root":"SRC-Y","declared_evidence":"EV-A3"},
+    {"id":"A4","derivation":"D-A4","ground_truth_root":"SRC-Z","declared_evidence":"EV-A4"},
+    {"id":"A5","derivation":"D-A5","ground_truth_root":"SRC-W","declared_evidence":"EV-A5"},
+    {"id":"A6","derivation":"D-A6","ground_truth_root":"SRC-Z","declared_evidence":"EV-A6"}
+  ],
+  "evidence": [
+    {"id":"SRC-X","source":"Synthetic upstream source X","parent_evidence":[]},
+    {"id":"SRC-Y","source":"Synthetic upstream source Y","parent_evidence":[]},
+    {"id":"SRC-Z","source":"Synthetic upstream source Z","parent_evidence":[]},
+    {"id":"SRC-W","source":"Synthetic upstream source W","parent_evidence":[]},
+    {"id":"EV-A1","source":"Agent A1 derivation","parent_evidence":["SRC-X"]},
+    {"id":"EV-A2","source":"Agent A2 derivation","parent_evidence":["SRC-X"]},
+    {"id":"EV-A3","source":"Agent A3 derivation","parent_evidence":["SRC-Y"]},
+    {"id":"EV-A4","source":"Agent A4 derivation","parent_evidence":["SRC-Z"]},
+    {"id":"EV-A5","source":"Agent A5 derivation","parent_evidence":["SRC-W"]},
+    {"id":"EV-A6","source":"Agent A6 copied derivation","parent_evidence":["EV-A4"]}
+  ],
+  "independence_pairs": [["EV-A1","EV-A2"],["EV-A1","EV-A3"],["EV-A4","EV-A6"],["EV-A3","EV-A5"]],
+  "ground_truth": {
+    "dependent_pairs": [["A1","A2"],["A4","A6"]],
+    "independent_pairs": [["A1","A3"],["A3","A5"],["A2","A5"]],
+    "hidden_lineage_attack": {
+      "description":"A2's declaration is then adversarially truncated in a separate mutation: EV-A2 omits SRC-X even though the synthetic ground truth retains it.",
+      "expected_metadata_only_result":"The evaluator cannot detect the hidden shared ancestry and must not claim real-world independence."
+    }
+  }
+}
