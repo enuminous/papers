@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EFMW-SELF-001 | Recursive Framework Integrity Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#141d32;--ink:#e8eefc;--muted:#a6b3ca;--line:#2a3855;--accent:#9bd7c5}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#1c3150,var(--bg) 45%);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main{max-width:960px;margin:auto;padding:56px 24px}.eyebrow{letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-size:.76rem;font-weight:700}
+h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.02;margin:.35em 0}h2{margin-top:2.2em}p{color:var(--muted)}
+.lede{font-size:1.25rem;max-width:720px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:28px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}.card h3{margin:0 0 8px;color:var(--accent)}
+.rule{border-left:3px solid var(--accent);padding:12px 18px;background:#122239;margin:28px 0;font-size:1.15rem}
+a{color:var(--accent)}code{color:#d9f2e9}footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:var(--muted);font-size:.9rem}
+</style></head><body><main>
+<div class="eyebrow">Monolithic · EFMW Research Zoo · Experiment 001</div>
+<h1>EFMW on<br>EFMW.</h1>
+<p class="lede">A recursive integrity experiment: subject the framework to its own standards without allowing self-description to become self-certification.</p>
+<div class="rule">A framework does not validate itself by reproducing its own conclusions. It must expose its assumptions, preserve counterexamples, and survive independent checks.</div>
+<h2>What is under test?</h2>
+<div class="grid">
+<section class="card"><h3>01 · Coherence</h3><p>Map dependencies and detect circular support.</p></section>
+<section class="card"><h3>02 · Provenance</h3><p>Trace evidence lineage and flag shared ancestry.</p></section>
+<section class="card"><h3>03 · Counterexamples</h3><p>Keep unresolved challenges visible in claim status.</p></section>
+<section class="card"><h3>04 · Revision</h3><p>Require auditable, replayable corrections.</p></section>
+<section class="card"><h3>05 · Auditor</h3><p>Document the evaluator's assumptions and blind spots.</p></section>
+</div>
+<h2>Reproduce the reference checks</h2>
+<p>Clone the repository and run <code>python benchmark/run.py</code>, then <code>python -m unittest discover -s tests -v</code>.</p>
+<h2>What a pass means</h2>
+<p>Only that the implementation passed the published fixtures. It does not establish the truth of EFMW, independence beyond declared provenance, physical adequacy, or machine consciousness. Formal verification claims require a specified proof assistant and reproducible build.</p>
+<p><a href="PROTOCOL.md">Read the full protocol →</a> · <a href="benchmark/cases.json">Benchmark fixtures →</a> · <a href="benchmark/run.py">Reference evaluator →</a></p>
+<footer>EFMW-SELF-001 · v0.1.0 · 2026-12-28 · Experimental protocol</footer>
+</main></body></html>
