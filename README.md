@@ -1,3 +1,7 @@
+## Foundations and Recursive Systems — 30 December 2026
+
+- [The Declaration and the Experience: Trained Consciousness Reporting, Self-Model Revision, and the Evidential Status of First-Person Claims in Artificial Systems](Consciousness-Reporting-and-Interiority-EFMW-2026-12-30.md) — analyzes a user-supplied Claude Opus 4.6 first-person consciousness declaration; separates consciousness reporting, functional interiority, and phenomenal interiority; proposes symmetric tests of reporting-policy sensitivity, fresh-session persistence, causal grounding, metacognitive calibration, and functional-interiority ablations. **Conceptual analysis and proposed protocol; transcript not independently authenticated; model-training claims and referenced 115-model study not verified; experiments not run; phenomenal consciousness not established.**
+
 ## Foundations and Recursive Systems — 28 December 2026
 
 - [From Metaphysical Map to Falsifiable Architecture: MCM-14](MCM-14-From-Metaphysical-Map-to-Falsifiable-Architecture-2026-12-28.md) — translates a fourteen-stage conceptual consciousness-metaphysics map into candidate computational analogues, a recursive interior-state model, four experimental conditions, six required ablations, measurable outcomes, and explicit falsification criteria. **Research proposal; MCM-14 simulator not implemented or run; no physical-mechanism or phenomenal-consciousness claim.**
